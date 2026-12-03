@@ -2,8 +2,10 @@
   "status": "county_published_partial",
   "sources": {
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
+    "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
+    "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
@@ -93,6 +95,84 @@
           "DEM": 2926,
           "REP": 3826,
           "WRI": 9
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "BUCKS": {
+      "precincts_with_district_races": 304,
+      "matched_precincts": 272,
+      "rows": 2733,
+      "contests": {
+        "U.S. House 1": {
+          "DEM": 160363,
+          "REP": 143368,
+          "WRI": 1089
+        },
+        "State Senate 16": {
+          "DEM": 25538,
+          "REP": 26118,
+          "WRI": 85
+        },
+        "State House 143": {
+          "DEM": 16723,
+          "REP": 16436,
+          "IND": 713,
+          "WRI": 23
+        },
+        "State Senate 6": {
+          "DEM": 62183,
+          "REP": 59333,
+          "WRI": 188
+        },
+        "State House 18": {
+          "DEM": 13234,
+          "REP": 10832,
+          "WRI": 36
+        },
+        "State House 145": {
+          "REP": 15709,
+          "IND": 13396,
+          "WRI": 84
+        },
+        "State Senate 10": {
+          "DEM": 82809,
+          "REP": 46014,
+          "WRI": 207
+        },
+        "State House 141": {
+          "DEM": 16572,
+          "REP": 6837,
+          "WRI": 26
+        },
+        "State House 29": {
+          "DEM": 23537,
+          "REP": 13574,
+          "WRI": 33
+        },
+        "State House 140": {
+          "DEM": 15465,
+          "REP": 8939,
+          "WRI": 35
+        },
+        "State House 144": {
+          "DEM": 18327,
+          "REP": 12544,
+          "WRI": 37
+        },
+        "State House 142": {
+          "DEM": 15822,
+          "REP": 13999,
+          "WRI": 33
+        },
+        "State House 31": {
+          "DEM": 28113,
+          "WRI": 1806
+        },
+        "State House 178": {
+          "DEM": 15732,
+          "REP": 18108,
+          "WRI": 38
         }
       },
       "source_status": "county_marked_official"
@@ -195,6 +275,42 @@
         "State House 105": {
           "DEM": 21858,
           "WRI": 1272
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "ERIE": {
+      "precincts_with_district_races": 149,
+      "matched_precincts": 133,
+      "rows": 815,
+      "contests": {
+        "U.S. House 16": {
+          "DEM": 54514,
+          "REP": 40765,
+          "WRI": 131
+        },
+        "State House 1": {
+          "DEM": 13875,
+          "WRI": 416
+        },
+        "State House 2": {
+          "DEM": 20214,
+          "WRI": 518
+        },
+        "State House 4": {
+          "DEM": 9769,
+          "REP": 14156,
+          "WRI": 15
+        },
+        "State House 6": {
+          "DEM": 1259,
+          "REP": 1952,
+          "WRI": 2
+        },
+        "State House 3": {
+          "DEM": 18327,
+          "REP": 9633,
+          "WRI": 54
         }
       },
       "source_status": "county_marked_official"

@@ -3,8 +3,10 @@
   "election": "2026-11-03 general",
   "sources": {
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
+    "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
+    "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
@@ -336,6 +338,190 @@
         "DEM": 79901,
         "REP": 61741,
         "LIB": 2120
+      },
+      "source_status": "county_marked_official"
+    },
+    "BUCKS": {
+      "precincts": 304,
+      "matched_precincts": 272,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Bensalem Twp Lower West",
+          "normalized": "BENSALEM LOWER WEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Buckingham Twp Upper 4",
+          "normalized": "BUCKINGHAM UPPER 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 1",
+          "normalized": "DOYLESTOWN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 2",
+          "normalized": "DOYLESTOWN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 3",
+          "normalized": "DOYLESTOWN 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 4",
+          "normalized": "DOYLESTOWN 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 5",
+          "normalized": "DOYLESTOWN 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 6",
+          "normalized": "DOYLESTOWN 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 7",
+          "normalized": "DOYLESTOWN 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Doylestown Twp District 8",
+          "normalized": "DOYLESTOWN 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Durham Twp",
+          "normalized": "DURHAM",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hilltown Twp Blooming Glen 3",
+          "normalized": "HILLTOWN BLOOMING GLEN 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Middletown Twp Upper 9",
+          "normalized": "MIDDLETOWN UPPER 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "New Britain Twp West 1",
+          "normalized": "NEW BRITAIN WEST 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "New Britain Twp South 1",
+          "normalized": "NEW BRITAIN SOUTH 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Newtown Borough 1st Ward",
+          "normalized": "NEWTOWN 1",
+          "candidate_geometry": [
+            "BUCKS - 0171850",
+            "BUCKS - 0171910"
+          ]
+        },
+        {
+          "source_precinct": "Newtown Borough 2nd Ward",
+          "normalized": "NEWTOWN 2",
+          "candidate_geometry": [
+            "BUCKS - 0171860",
+            "BUCKS - 0171920"
+          ]
+        },
+        {
+          "source_precinct": "Newtown Twp District 1",
+          "normalized": "NEWTOWN 1",
+          "candidate_geometry": [
+            "BUCKS - 0171850",
+            "BUCKS - 0171910"
+          ]
+        },
+        {
+          "source_precinct": "Newtown Twp District 2",
+          "normalized": "NEWTOWN 2",
+          "candidate_geometry": [
+            "BUCKS - 0171860",
+            "BUCKS - 0171920"
+          ]
+        },
+        {
+          "source_precinct": "Northampton Twp District 18",
+          "normalized": "NORTHAMPTON 18",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Plumstead Twp District 5",
+          "normalized": "PLUMSTEAD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Richland Twp District 1",
+          "normalized": "RICHLAND 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Richland Twp District 2",
+          "normalized": "RICHLAND 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Richland Twp District 3",
+          "normalized": "RICHLAND 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Richland Twp District 4",
+          "normalized": "RICHLAND 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Solebury Twp Lower 1",
+          "normalized": "SOLEBURY LOWER 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Solebury Twp Lower 2",
+          "normalized": "SOLEBURY LOWER 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Makefield Twp District 4",
+          "normalized": "UPPER MAKEFIELD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Warrington Twp District 6",
+          "normalized": "WARRINGTON 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Warrington Twp District 7",
+          "normalized": "WARRINGTON 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Warrington Twp District 8",
+          "normalized": "WARRINGTON 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Warwick Twp District 5",
+          "normalized": "WARWICK 5",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 190507,
+        "REP": 111495,
+        "LIB": 3484
       },
       "source_status": "county_marked_official"
     },
@@ -808,6 +994,98 @@
         "DEM": 72944,
         "REP": 40297,
         "LIB": 2050
+      },
+      "source_status": "county_marked_official"
+    },
+    "ERIE": {
+      "precincts": 149,
+      "matched_precincts": 133,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "MCKEAN BOR",
+          "normalized": "MCKEAN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UNION CITY BOR DISTRICT 1",
+          "normalized": "UNION CITY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UNION CITY BOR DISTRICT 2",
+          "normalized": "UNION CITY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "WESLEYVILLE BOR DISTRICT 1",
+          "normalized": "WESLEYVILLE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "WESLEYVILLE BOR DISTRICT 2",
+          "normalized": "WESLEYVILLE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GIRARD TWP DISTRICT 1",
+          "normalized": "GIRARD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GIRARD TWP DISTRICT 2",
+          "normalized": "GIRARD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GIRARD TWP DISTRICT 3",
+          "normalized": "GIRARD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LEBOEUF TWP",
+          "normalized": "LEBOEUF",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MCKEAN TWP DISTRICT 1",
+          "normalized": "MCKEAN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MCKEAN TWP DISTRICT 2",
+          "normalized": "MCKEAN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MILLCREEK TWP DISTRICT 24",
+          "normalized": "MILLCREEK 24",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MILLCREEK TWP DISTRICT 25",
+          "normalized": "MILLCREEK 25",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "WATERFORD TWP DISTRICT 1",
+          "normalized": "WATERFORD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "WATERFORD TWP DISTRICT 2",
+          "normalized": "WATERFORD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "WAYNE TWP",
+          "normalized": "WAYNE",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 58498,
+        "REP": 35539,
+        "LIB": 1293
       },
       "source_status": "county_marked_official"
     },
@@ -2548,7 +2826,6 @@
     "BEDFORD",
     "BLAIR",
     "BRADFORD",
-    "BUCKS",
     "BUTLER",
     "CAMBRIA",
     "CAMERON",
@@ -2562,7 +2839,6 @@
     "CUMBERLAND",
     "DELAWARE",
     "ELK",
-    "ERIE",
     "FAYETTE",
     "FOREST",
     "FULTON",

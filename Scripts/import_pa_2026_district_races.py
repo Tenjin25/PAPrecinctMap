@@ -17,6 +17,8 @@ from pathlib import Path
 import pdfplumber
 from pa_2026_philadelphia import load_philadelphia
 from pa_2026_dauphin import read_dauphin
+from pa_2026_bucks import read_bucks
+from pa_2026_erie import read_erie
 from pa_2026_washington import read_washington
 
 from import_pa_2026_county_precincts import (
@@ -289,13 +291,63 @@ def washington() -> dict[str, list[dict]]:
     return result
 
 
+def bucks() -> dict[str, list[dict]]:
+    parties = {
+        "Bob Harvie": "DEM", "Brian Fitzpatrick": "REP",
+        "Eileen Hartnett Albillar": "DEM", "Frank Farry": "REP",
+        "Steve Santarsiero": "DEM", "Greg Bankos": "REP",
+        "Mark Pinsley": "DEM", "Jarrett Coleman": "REP",
+        "Bryan Allen": "DEM", "Kathleen KC Tomlinson": "REP",
+        "Tim Brennan": "DEM", "Sean Duffy": "REP",
+        "Perry Warren": "DEM", "Jim Prokopiak": "DEM", "Michael J Gettis": "REP",
+        "Tina Davis": "DEM", "Ken Velez": "REP",
+        "Kristin Egan": "DEM", "Joe Hogan": "REP",
+        "Tim Hayes": "DEM", "Shelby Labs": "REP", "Chris Gambino": "IND",
+        "Brian Munroe": "DEM", "Mike Murphy": "REP",
+        "Craig Staats": "REP", "Rebecca Prendergast": "IND",
+        "Monica Weninger": "DEM", "Kristin Marcell": "REP",
+    }
+    result = {}
+    observed = set()
+    for precinct, contests in read_bucks().items():
+        rows = []
+        for (office, district), candidates in contests.items():
+            if office == "Governor":
+                continue
+            for row in candidates:
+                name = row["candidate"]
+                if name != "Write-in" and name not in parties:
+                    raise ValueError(f"Bucks candidate missing from official candidate listing: {name}")
+                observed.add(name)
+                rows.append(dict(office=office, district=district,
+                    party="WRI" if name == "Write-in" else parties[name], **row))
+        if rows:
+            result[precinct] = rows
+    if observed != set(parties) | {"Write-in"}:
+        raise ValueError(f"Unexpected Bucks candidate coverage: {observed ^ (set(parties) | {'Write-in'})}")
+    return result
+
+
+def erie() -> dict[str, list[dict]]:
+    result = {}
+    for precinct, contests in read_erie().items():
+        rows = []
+        for (office, district), candidates in contests.items():
+            if office == "Governor":
+                continue
+            rows.extend(dict(office=office, district=district, **row) for row in candidates)
+        if rows:
+            result[precinct] = rows
+    return result
+
+
 def main() -> None:
     index = geometry_index()
     rows = []
     audit = {"status": "county_published_partial", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = philadelphia() if county == "PHILADELPHIA" else dauphin() if county == "DAUPHIN" else snyder() if county == "SNYDER" else washington() if county == "WASHINGTON" else monroe() if county == "MONROE" else lycoming(path) if county == "LYCOMING" else susquehanna(path) if county == "SUSQUEHANNA" else electionware(path, county)
+        precincts = philadelphia() if county == "PHILADELPHIA" else bucks() if county == "BUCKS" else dauphin() if county == "DAUPHIN" else erie() if county == "ERIE" else snyder() if county == "SNYDER" else washington() if county == "WASHINGTON" else monroe() if county == "MONROE" else lycoming(path) if county == "LYCOMING" else susquehanna(path) if county == "SUSQUEHANNA" else electionware(path, county)
         target_by_name = {}
         for name in precincts:
             precise = index[county].get(detailed_norm(name), [])

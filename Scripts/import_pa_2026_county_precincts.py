@@ -18,6 +18,8 @@ from pathlib import Path
 import pdfplumber
 from pa_2026_philadelphia import load_philadelphia
 from pa_2026_dauphin import read_dauphin
+from pa_2026_bucks import read_bucks
+from pa_2026_erie import read_erie
 from pa_2026_washington import read_washington
 
 
@@ -28,8 +30,10 @@ AUDIT = ROOT / "data" / "pa_2026_county_precinct_audit.json"
 MANIFEST = ROOT / "data" / "precinct_returns_manifest.json"
 SOURCES = {
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
+    "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
+    "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
@@ -72,6 +76,14 @@ CARDINALS = {"ONE": "1", "TWO": "2", "THREE": "3", "FOUR": "4", "FIVE": "5", "SI
 
 def source_norm(county: str, name: str) -> str:
     value = name.upper()
+    if county in {"BUCKS", "ERIE"}:
+        value = value.replace("DISTRICT", "DIST")
+    if county == "BUCKS":
+        value = re.sub(r"^(BRISTOL TWP|FALLS TWP|DOYLESTOWN BOROUGH) (\d+)-(\d+)$", r"\1 WD \2 DIST \3", value)
+        value = re.sub(r"\b(\d+)(?:ST|ND|RD|TH) WARD\b", r"WD \1", value)
+        value = re.sub(r"\b(PERKASIE|QUAKERTOWN|NEWTOWN) BOROUGH WD (\d+)\b", r"\1 DIST \2", value)
+    if county == "ERIE":
+        value = re.sub(r"\bBOR\b", "BORO", value)
     if county == "DAUPHIN":
         value = re.sub(r"^CITY--", "HARRISBURG--", value)
         value = re.sub(r"--(\d+)(?:ST|ND|RD|TH) WARD, (\d+)(?:ST|ND|RD|TH) PRECINCT", r" WD \1 DIST \2", value)
@@ -350,13 +362,40 @@ def extract_washington() -> dict[str, list[dict]]:
     return result
 
 
+def extract_bucks() -> dict[str, list[dict]]:
+    expected = {"Josh Shapiro/Austin Davis": ("DEM", "Josh Shapiro"),
+                "Stacy Garrity/Jason Richey": ("REP", "Stacy Garrity"),
+                "Ken Krawchuk/John Thomas": ("LIB", "Ken Krawchuk")}
+    result = {}
+    for precinct, contests in read_bucks().items():
+        candidates = contests[("Governor", "")]
+        if {row["candidate"] for row in candidates} != set(expected) | {"Write-in"}:
+            raise ValueError(f"Unexpected Bucks governor candidates: {precinct}")
+        result[precinct] = [dict(row, party=expected[row["candidate"]][0], candidate=expected[row["candidate"]][1])
+                            for row in candidates if row["candidate"] != "Write-in"]
+    return result
+
+
+def extract_erie() -> dict[str, list[dict]]:
+    result = {}
+    expected = {"DEM": "Josh Shapiro", "REP": "Stacy Garrity", "LIB": "Ken Krawchuk"}
+    for precinct, contests in read_erie().items():
+        candidates = contests[("Governor", "")]
+        if {row["party"] for row in candidates} != set(expected) | {"WRI"}:
+            raise ValueError(f"Unexpected Erie governor candidates: {precinct}")
+        result[precinct] = [row for row in candidates if row["party"] != "WRI"]
+        if any(row["candidate"] != expected[row["party"]] for row in result[precinct]):
+            raise ValueError(f"Unexpected Erie governor name: {precinct}")
+    return result
+
+
 def main() -> None:
     index = geometry_index()
     rows = []
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_philadelphia() if county == "PHILADELPHIA" else extract_dauphin() if county == "DAUPHIN" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)
