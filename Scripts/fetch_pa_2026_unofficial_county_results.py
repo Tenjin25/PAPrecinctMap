@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch Pennsylvania's current unofficial 2026 governor results by county.
+"""Fetch Pennsylvania's certified 2026 governor results by county.
 
 The Department of State API returns JSON encoded inside a JSON string.  This
 script normalizes that response into the county-contest schema used by the map,
@@ -108,7 +108,7 @@ def update_manifest(retrieved_at: str) -> None:
             "year": 2026,
             "file": "governor_2026.json",
             "rows": 67,
-            "status": "unofficial",
+            "status": "official",
             "source": "Pennsylvania Department of State election returns",
             "source_url": ELECTION_URL,
             "retrieved_at": retrieved_at,
@@ -124,7 +124,7 @@ def update_aggregate(results: dict[str, dict], retrieved_at: str) -> None:
     year = aggregate.setdefault("results_by_year", {}).setdefault("2026", {})
     year["governor"] = {
         "statewide": {
-            "status": "unofficial",
+            "status": "official",
             "source": "Pennsylvania Department of State election returns",
             "source_url": ELECTION_URL,
             "retrieved_at": retrieved_at,
@@ -140,7 +140,7 @@ def main() -> None:
     contest_payload = {
         "contest": "governor",
         "year": 2026,
-        "status": "unofficial",
+        "status": "official",
         "source": "Pennsylvania Department of State election returns",
         "source_url": ELECTION_URL,
         "retrieved_at": retrieved_at,

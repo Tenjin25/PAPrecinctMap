@@ -2,6 +2,7 @@
   "status": "county_published_partial",
   "election": "2026-11-03 general",
   "sources": {
+    "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
@@ -24,6 +25,68 @@
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf"
   },
   "counties": {
+    "ADAMS": {
+      "precincts": 53,
+      "matched_precincts": 43,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Carroll Valley 1",
+          "normalized": "CARROLL VALLEY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Carroll Valley 2",
+          "normalized": "CARROLL VALLEY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Conewago 3",
+          "normalized": "CONEWAGO 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Gettysburg 1",
+          "normalized": "GETTYSBURG 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Gettysburg 2",
+          "normalized": "GETTYSBURG 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Gettysburg 3",
+          "normalized": "GETTYSBURG 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Huntington",
+          "normalized": "HUNTINGTON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Reading 3",
+          "normalized": "READING 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Straban 3",
+          "normalized": "STRABAN 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Straban 4",
+          "normalized": "STRABAN 4",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 19075,
+        "REP": 22763,
+        "LIB": 687
+      },
+      "source_status": "county_marked_official"
+    },
     "BERKS": {
       "precincts": 202,
       "matched_precincts": 141,
@@ -2819,7 +2882,6 @@
     }
   },
   "counties_without_verified_precinct_report": [
-    "ADAMS",
     "ALLEGHENY",
     "ARMSTRONG",
     "BEAVER",

@@ -29,6 +29,7 @@ OUT = ROOT / "data" / "Openelections" / "2026" / "20261103__pa__general__precinc
 AUDIT = ROOT / "data" / "pa_2026_county_precinct_audit.json"
 MANIFEST = ROOT / "data" / "precinct_returns_manifest.json"
 SOURCES = {
+    "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
@@ -76,6 +77,9 @@ CARDINALS = {"ONE": "1", "TWO": "2", "THREE": "3", "FOUR": "4", "FIVE": "5", "SI
 
 def source_norm(county: str, name: str) -> str:
     value = name.upper()
+    if county == "ADAMS":
+        value = value.replace("MCSHERRYSTOWN", "MC SHERRYSTOWN")
+        value = re.sub(r"^LITTLESTOWN (\d+)$", r"LITTLESTOWN WD \1", value)
     if county in {"BUCKS", "ERIE"}:
         value = value.replace("DISTRICT", "DIST")
     if county == "BUCKS":
@@ -157,9 +161,10 @@ def extract_electionware(pdf_path: Path, county: str) -> dict[str, list[dict]]:
             if len(lines) < 5 or "November 3, 2026" not in lines[2]:
                 raise ValueError(f"Unexpected page header: {pdf_path.name} page {page.page_number}")
             precinct = lines[3].strip()
-            if "GOVERNOR AND LIEUTENANT GOVERNOR" not in "\n".join(lines).upper():
+            governor_headings = {"GOVERNOR AND LIEUTENANT GOVERNOR", "GOVERNOR/LIEUTENANT GOVERNOR"}
+            if not governor_headings.intersection(line.upper() for line in lines):
                 continue
-            start = next(i for i, line in enumerate(lines) if line.upper() == "GOVERNOR AND LIEUTENANT GOVERNOR")
+            start = next(i for i, line in enumerate(lines) if line.upper() in governor_headings)
             rows = []
             for line in lines[start + 1:]:
                 if line.upper().startswith("WRITE-IN") or line.upper().startswith("REPRESENTATIVE IN CONGRESS"):

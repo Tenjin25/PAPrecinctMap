@@ -1,6 +1,7 @@
 {
   "status": "county_published_partial",
   "sources": {
+    "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
@@ -23,6 +24,29 @@
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf"
   },
   "counties": {
+    "ADAMS": {
+      "precincts_with_district_races": 53,
+      "matched_precincts": 43,
+      "rows": 318,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 16747,
+          "REP": 25806,
+          "WRI": 57
+        },
+        "State House 193": {
+          "DEM": 5110,
+          "REP": 9945,
+          "WRI": 22
+        },
+        "State House 91": {
+          "DEM": 11303,
+          "REP": 16167,
+          "WRI": 48
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "BERKS": {
       "precincts_with_district_races": 202,
       "matched_precincts": 141,
