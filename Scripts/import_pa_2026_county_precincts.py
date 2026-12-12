@@ -27,6 +27,7 @@ from pa_2026_erie import read_erie
 from pa_2026_lehigh import read_lehigh
 from pa_2026_montgomery import read_montgomery
 from pa_2026_washington import read_washington
+from pa_2026_westmoreland import read_westmoreland
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,6 +63,7 @@ SOURCES = {
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
 }
 FIELDNAMES = ["county", "precinct", "office", "district", "party", "candidate", "votes", "election_day", "mail", "provisional"]
@@ -99,6 +101,18 @@ CARDINALS = {"ONE": "1", "TWO": "2", "THREE": "3", "FOUR": "4", "FIVE": "5", "SI
 
 def source_norm(county: str, name: str) -> str:
     value = name.upper()
+    if county == "WESTMORELAND":
+        value = re.sub(r"^(ALLEGHENY TOWNSHIP) #(\d+) .+$", r"\1 \2", value)
+        value = re.sub(r"^(HEMPFIELD TOWNSHIP) #\d+ ", r"\1 ", value)
+        value = re.sub(r"^(ARNOLD|GREENSBURG|JEANNETTE|LOWER BURRELL|MONESSEN|NEW KENSINGTON|NORTH HUNTINGDON TOWNSHIP|PENN TOWNSHIP) (\d+)-(\d+)$", r"\1 WD \2 \3", value)
+        value = re.sub(r"\b(\d+)(?:ST|ND|RD|TH) WARD\b", r"WD \1", value)
+        value = re.sub(r"\b(\d+)(?:ST|ND|RD|TH) DISTRICT\b", r"\1", value)
+        value = re.sub(r"\b(NO|DISTRICT) (\d+)\b", r"\2", value)
+        value = value.replace("WENDEL-HERMINIE", "WENDEL-HERM").replace("WEAVER'S", "WEAVERS")
+        value = value.replace("LAUGHLINTOWN", "LAUGHLINSTOWN").replace("HECLA", "HECCLA")
+        value = value.replace("OAKLAND CROSS ROADS", "OAKLAND X ROADS")
+        value = value.replace("WESTMORELAND HOMESTEADS", "WESTMORELAND")
+        value = value.replace("LINCOLN HEIGHTS EAST", "LINCOLN HEIGHTS")
     if county == "ARMSTRONG":
         value = value.replace("KISKI TOWNSHIP", "KISKIMINETAS TWP")
         value = re.sub(r"\b(\d+)(?:ST|ND|RD|TH) WARD\b", r"WD \1", value)
@@ -459,7 +473,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_westmoreland() if county == "WESTMORELAND" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -476,7 +490,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "CRAWFORD", "LEHIGH", "MONTGOMERY", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "CRAWFORD", "LEHIGH", "MONTGOMERY", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)

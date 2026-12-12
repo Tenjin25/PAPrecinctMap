@@ -28,6 +28,7 @@
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
   "counties": {
@@ -1293,6 +1294,49 @@
           "DEM": 4717,
           "REP": 6733,
           "WRI": 17
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "WESTMORELAND": {
+      "precincts_with_district_races": 306,
+      "matched_precincts": 297,
+      "rows": 1182,
+      "contests": {
+        "U.S. House 12": {
+          "DEM": 20528,
+          "REP": 27696
+        },
+        "State House 57": {
+          "DEM": 11122,
+          "REP": 15382
+        },
+        "U.S. House 14": {
+          "DEM": 42063,
+          "REP": 52670
+        },
+        "State House 60": {
+          "DEM": 4156,
+          "REP": 5732
+        },
+        "State House 55": {
+          "DEM": 10772,
+          "REP": 16571
+        },
+        "State House 59": {
+          "DEM": 10341,
+          "REP": 16515
+        },
+        "State House 58": {
+          "DEM": 9795,
+          "REP": 15051
+        },
+        "State House 56": {
+          "REP": 19256
+        },
+        "State Senate 32": {
+          "DEM": 636,
+          "REP": 957
         }
       },
       "source_status": "county_marked_official"

@@ -29,6 +29,7 @@
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
   "counties": {
@@ -3762,6 +3763,63 @@
       },
       "source_status": "county_marked_official"
     },
+    "WESTMORELAND": {
+      "precincts": 306,
+      "matched_precincts": 297,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "HEMPFIELD TOWNSHIP WEST HEMPFIELD",
+          "normalized": "HEMPFIELD WEST HEMPFIELD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LIGONIER BORO",
+          "normalized": "LIGONIER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MURRYSVILLE NEWLONSBURG 1",
+          "normalized": "MURRYSVILLE NEWLONSBURG 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MURRYSVILLE NEWLONSBURG 2",
+          "normalized": "MURRYSVILLE NEWLONSBURG 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MURRYSVILLE SARDIS 1",
+          "normalized": "MURRYSVILLE SARDIS 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MURRYSVILLE SARDIS 2",
+          "normalized": "MURRYSVILLE SARDIS 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PENN TOWNSHIP 3-1",
+          "normalized": "PENN WD 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PENN TOWNSHIP 4-1",
+          "normalized": "PENN WD 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PENN TOWNSHIP 5-3",
+          "normalized": "PENN WD 5 3",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 68941,
+        "REP": 72620,
+        "LIB": 2005
+      },
+      "source_status": "county_marked_official"
+    },
     "YORK": {
       "precincts": 162,
       "matched_precincts": 156,
@@ -3843,7 +3901,6 @@
     "VENANGO",
     "WARREN",
     "WAYNE",
-    "WESTMORELAND",
     "WYOMING"
   ]
 }
