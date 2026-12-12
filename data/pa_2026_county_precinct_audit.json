@@ -3,6 +3,7 @@
   "election": "2026-11-03 general",
   "sources": {
     "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
+    "ALLEGHENY": "https://results.enr.clarityelections.com/PA/Allegheny/127287/387389/reports/detailtxt.zip",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
@@ -25,7 +26,8 @@
     "SUSQUEHANNA": "https://susqco.com/getmedia/d90196d5-9afb-4774-a131-fad9b0bd961b/2026-General-Official-Precinct-Report.pdf",
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
-    "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf"
+    "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
   "counties": {
     "ADAMS": {
@@ -87,6 +89,285 @@
         "DEM": 19075,
         "REP": 22763,
         "LIB": 687
+      },
+      "source_status": "county_marked_official"
+    },
+    "ALLEGHENY": {
+      "precincts": 1327,
+      "matched_precincts": 1276,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Aspinwall Dist 3",
+          "normalized": "ASPINWALL 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Baldwin Br Dist 1",
+          "normalized": "BALDWIN 1",
+          "candidate_geometry": [
+            "ALLEGHENY - 003151",
+            "ALLEGHENY - 003130"
+          ]
+        },
+        {
+          "source_precinct": "Baldwin Br Dist 2",
+          "normalized": "BALDWIN 2",
+          "candidate_geometry": [
+            "ALLEGHENY - 003161",
+            "ALLEGHENY - 003140"
+          ]
+        },
+        {
+          "source_precinct": "Baldwin Tp Dist 1",
+          "normalized": "BALDWIN 1",
+          "candidate_geometry": [
+            "ALLEGHENY - 003151",
+            "ALLEGHENY - 003130"
+          ]
+        },
+        {
+          "source_precinct": "Baldwin Tp Dist 2",
+          "normalized": "BALDWIN 2",
+          "candidate_geometry": [
+            "ALLEGHENY - 003161",
+            "ALLEGHENY - 003140"
+          ]
+        },
+        {
+          "source_precinct": "Blawnox",
+          "normalized": "BLAWNOX",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Chalfant Dist 1",
+          "normalized": "CHALFANT 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collier Dist 1",
+          "normalized": "COLLIER 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collier Dist 2",
+          "normalized": "COLLIER 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collier Dist 3",
+          "normalized": "COLLIER 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collier Dist 4",
+          "normalized": "COLLIER 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collier Dist 5",
+          "normalized": "COLLIER 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collier Dist 6",
+          "normalized": "COLLIER 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Coraopolis Ward 2",
+          "normalized": "CORAOPOLIS WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Elizabeth Tp Ward 3",
+          "normalized": "ELIZABETH WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Elizabeth Tp Ward 5 Dist 1",
+          "normalized": "ELIZABETH WD 5 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Elizabeth Tp Ward 5 Dist 2",
+          "normalized": "ELIZABETH WD 5 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Elizabeth Tp Ward 6 Dist 1",
+          "normalized": "ELIZABETH WD 6 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Elizabeth Tp Ward 6 Dist 2",
+          "normalized": "ELIZABETH WD 6 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franklin Pk Ward 2 Dist 3",
+          "normalized": "FRANKLIN PARK WD 2 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Frazer",
+          "normalized": "FRAZER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Heidelberg",
+          "normalized": "HEIDELBERG",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jefferson Hl Dist 9",
+          "normalized": "JEFFERSON HILLS 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Leetsdale",
+          "normalized": "LEETSDALE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Marshall Dist 4",
+          "normalized": "MARSHALL 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Marshall Dist 5",
+          "normalized": "MARSHALL 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Marshall Dist 6",
+          "normalized": "MARSHALL 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Marshall Dist 7",
+          "normalized": "MARSHALL 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "McDonald",
+          "normalized": "MCDONALD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Moon Dist 14",
+          "normalized": "MOON 14",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Moon Dist 15",
+          "normalized": "MOON 15",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Moon Dist 16",
+          "normalized": "MOON 16",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Oakmont Dist 6",
+          "normalized": "OAKMONT 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Ohio Dist 3",
+          "normalized": "OHIO 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pine Dist 4",
+          "normalized": "PINE 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pine Dist 5",
+          "normalized": "PINE 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pine Dist 6",
+          "normalized": "PINE 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pine Dist 7",
+          "normalized": "PINE 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pine Dist 8",
+          "normalized": "PINE 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Rankin Ward 1",
+          "normalized": "RANKIN WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Rankin Ward 2",
+          "normalized": "RANKIN WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Rankin Ward 3",
+          "normalized": "RANKIN WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Fayette Dist 7",
+          "normalized": "SOUTH FAYETTE 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Fayette Dist 8",
+          "normalized": "SOUTH FAYETTE 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Fayette Dist 9",
+          "normalized": "SOUTH FAYETTE 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Fayette Dist 10",
+          "normalized": "SOUTH FAYETTE 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Fayette Dist 11",
+          "normalized": "SOUTH FAYETTE 11",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Fayette Dist 12",
+          "normalized": "SOUTH FAYETTE 12",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Park Dist 13",
+          "normalized": "SOUTH PARK 13",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Thornburg",
+          "normalized": "THORNBURG",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Trafford",
+          "normalized": "TRAFFORD",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 372994,
+        "REP": 143466,
+        "LIB": 5585
       },
       "source_status": "county_marked_official"
     },
@@ -3351,10 +3632,51 @@
         "LIB": 1186
       },
       "source_status": "county_marked_official"
+    },
+    "YORK": {
+      "precincts": 162,
+      "matched_precincts": 156,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Jackson Township 1-11",
+          "normalized": "JACKSON 1 11",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jackson Township 1-10",
+          "normalized": "JACKSON 1 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Manheim Township 1",
+          "normalized": "WEST MANHEIM 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Manheim Township 2",
+          "normalized": "WEST MANHEIM 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Manheim Township 3",
+          "normalized": "WEST MANHEIM 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Mount Wolf Borough",
+          "normalized": "MOUNT WOLF",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 87835,
+        "REP": 89865,
+        "LIB": 2990
+      },
+      "source_status": "county_marked_official"
     }
   },
   "counties_without_verified_precinct_report": [
-    "ALLEGHENY",
     "ARMSTRONG",
     "BEAVER",
     "BEDFORD",
@@ -3395,7 +3717,6 @@
     "WARREN",
     "WAYNE",
     "WESTMORELAND",
-    "WYOMING",
-    "YORK"
+    "WYOMING"
   ]
 }

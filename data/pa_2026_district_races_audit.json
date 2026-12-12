@@ -2,6 +2,7 @@
   "status": "county_published_partial",
   "sources": {
     "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
+    "ALLEGHENY": "https://results.enr.clarityelections.com/PA/Allegheny/127287/387389/reports/detailtxt.zip",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
@@ -24,7 +25,8 @@
     "SUSQUEHANNA": "https://susqco.com/getmedia/d90196d5-9afb-4774-a131-fad9b0bd961b/2026-General-Official-Precinct-Report.pdf",
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
-    "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf"
+    "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
   "counties": {
     "ADAMS": {
@@ -46,6 +48,131 @@
           "DEM": 11303,
           "REP": 16167,
           "WRI": 48
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "ALLEGHENY": {
+      "precincts_with_district_races": 1327,
+      "matched_precincts": 1276,
+      "rows": 7454,
+      "contests": {
+        "U.S. House 17": {
+          "DEM": 177680,
+          "REP": 90234,
+          "WRI": 367
+        },
+        "State House 44": {
+          "DEM": 15454,
+          "REP": 13520,
+          "WRI": 49
+        },
+        "State Senate 38": {
+          "DEM": 74356,
+          "REP": 42251,
+          "WRI": 124
+        },
+        "State House 33": {
+          "DEM": 16963,
+          "REP": 9318,
+          "WRI": 34
+        },
+        "State Senate 42": {
+          "DEM": 83669,
+          "WRI": 3235
+        },
+        "State House 20": {
+          "DEM": 18619,
+          "REP": 8414,
+          "WRI": 40
+        },
+        "U.S. House 12": {
+          "DEM": 176587,
+          "REP": 75284,
+          "WRI": 816
+        },
+        "State House 38": {
+          "DEM": 16494,
+          "REP": 8601,
+          "WRI": 44
+        },
+        "State House 42": {
+          "DEM": 24876,
+          "WRI": 1286
+        },
+        "State House 30": {
+          "DEM": 19637,
+          "REP": 11332,
+          "WRI": 41
+        },
+        "State House 40": {
+          "DEM": 11172,
+          "REP": 10080,
+          "WRI": 27
+        },
+        "State House 34": {
+          "DEM": 24292,
+          "WRI": 627
+        },
+        "State House 28": {
+          "REP": 16367,
+          "DEM": 14775,
+          "WRI": 31
+        },
+        "State House 36": {
+          "DEM": 17106,
+          "REP": 4886,
+          "WRI": 41
+        },
+        "State House 45": {
+          "DEM": 15510,
+          "REP": 10408,
+          "WRI": 53
+        },
+        "State House 35": {
+          "DEM": 14473,
+          "REP": 6023,
+          "WRI": 47
+        },
+        "State House 27": {
+          "DEM": 20091,
+          "WRI": 905
+        },
+        "State House 25": {
+          "DEM": 16940,
+          "REP": 8159,
+          "WRI": 43
+        },
+        "State House 39": {
+          "REP": 11622,
+          "DEM": 10328,
+          "WRI": 56
+        },
+        "State House 21": {
+          "DEM": 23188,
+          "WRI": 1333
+        },
+        "State House 46": {
+          "DEM": 4345,
+          "REP": 3791,
+          "WRI": 12
+        },
+        "State House 32": {
+          "DEM": 20166,
+          "REP": 6525,
+          "WRI": 67
+        },
+        "State House 19": {
+          "DEM": 16523,
+          "WRI": 380
+        },
+        "State House 24": {
+          "DEM": 21764,
+          "WRI": 394
+        },
+        "State House 23": {
+          "DEM": 23336,
+          "WRI": 459
         }
       },
       "source_status": "county_marked_official"
@@ -1108,6 +1235,64 @@
           "DEM": 4717,
           "REP": 6733,
           "WRI": 17
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "YORK": {
+      "precincts_with_district_races": 162,
+      "matched_precincts": 156,
+      "rows": 1167,
+      "contests": {
+        "U.S. House 10": {
+          "DEM": 46922,
+          "REP": 46949,
+          "WRI": 540
+        },
+        "State House 92": {
+          "DEM": 11257,
+          "REP": 19642,
+          "WRI": 82
+        },
+        "U.S. House 11": {
+          "DEM": 33600,
+          "REP": 53243,
+          "WRI": 226
+        },
+        "State Senate 28": {
+          "DEM": 41136,
+          "REP": 65546,
+          "WRI": 464
+        },
+        "State House 94": {
+          "DEM": 9214,
+          "REP": 15469,
+          "WRI": 176
+        },
+        "State House 169": {
+          "DEM": 9559,
+          "REP": 16468,
+          "WRI": 69
+        },
+        "State House 47": {
+          "DEM": 12159,
+          "REP": 14862,
+          "WRI": 96
+        },
+        "State House 196": {
+          "DEM": 10912,
+          "REP": 16014,
+          "WRI": 91
+        },
+        "State House 93": {
+          "DEM": 12018,
+          "REP": 16547,
+          "WRI": 58
+        },
+        "State House 95": {
+          "DEM": 11296,
+          "REP": 4871,
+          "WRI": 62
         }
       },
       "source_status": "county_marked_official"

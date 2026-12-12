@@ -19,6 +19,7 @@ import pdfplumber
 from pa_2026_philadelphia import load_philadelphia
 from pa_2026_dauphin import read_dauphin
 from pa_2026_bucks import read_bucks
+from pa_2026_clarity import read_clarity
 from pa_2026_crawford import read_crawford
 from pa_2026_erie import read_erie
 from pa_2026_lehigh import read_lehigh
@@ -33,6 +34,7 @@ AUDIT = ROOT / "data" / "pa_2026_county_precinct_audit.json"
 MANIFEST = ROOT / "data" / "precinct_returns_manifest.json"
 SOURCES = {
     "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
+    "ALLEGHENY": "https://results.enr.clarityelections.com/PA/Allegheny/127287/387389/reports/detailtxt.zip",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
@@ -56,6 +58,7 @@ SOURCES = {
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
 }
 FIELDNAMES = ["county", "precinct", "office", "district", "party", "candidate", "votes", "election_day", "mail", "provisional"]
 CRAWFORD_EXACT = {
@@ -92,6 +95,16 @@ CARDINALS = {"ONE": "1", "TWO": "2", "THREE": "3", "FOUR": "4", "FIVE": "5", "SI
 
 def source_norm(county: str, name: str) -> str:
     value = name.upper()
+    if county == "ALLEGHENY":
+        for short, full in {"BR": "BORO", "TP": "TWP", "HL": "HILLS", "PK": "PARK", "HTS": "HEIGHTS", "VILL": "VILLAGE", "UP": "UPPER"}.items():
+            value = re.sub(rf"\b{short}\b", full, value)
+        value = value.replace("MCCANDLESS", "MC CANDLESS").replace("MCKEESPORT", "MC KEESPORT")
+        value = value.replace("MCKEES ROCKS", "MC KEES ROCKS")
+        value = value.replace("GLEN OSBORNE", "OSBORNE")
+    if county == "YORK":
+        value = re.sub(r"^YORK CITY (\d+)(?:-(\d+))?$", lambda m: f"YORK WD {m[1]}" + (f" PCT {m[2]}" if m[2] else ""), value)
+        value = re.sub(r"^YORK TOWNSHIP (\d+)-(\d+)$", r"YORK TWP WD \1 PCT \2", value)
+        value = re.sub(r"^(SPRING GARDEN TOWNSHIP|HANOVER BOROUGH|WRIGHTSVILLE BOROUGH) (\d+)$", r"\1 WD \2", value)
     if county == "ADAMS":
         value = value.replace("MCSHERRYSTOWN", "MC SHERRYSTOWN")
         value = re.sub(r"^LITTLESTOWN (\d+)$", r"LITTLESTOWN WD \1", value)
@@ -430,7 +443,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -447,7 +460,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"CRAWFORD", "LEHIGH", "MONTGOMERY"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "CRAWFORD", "LEHIGH", "MONTGOMERY", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)
