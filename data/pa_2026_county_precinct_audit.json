@@ -29,6 +29,7 @@
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
@@ -3763,6 +3764,38 @@
       },
       "source_status": "county_marked_official"
     },
+    "VENANGO": {
+      "precincts": 44,
+      "matched_precincts": 40,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Franklin 2",
+          "normalized": "FRANKLIN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sugarcreek Boro 1/4",
+          "normalized": "SUGAR CREEK 1 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Cornplanter Twp",
+          "normalized": "CORNPLANTER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Rockland Twp",
+          "normalized": "ROCKLAND",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 6941,
+        "REP": 10895,
+        "LIB": 311
+      },
+      "source_status": "county_marked_official"
+    },
     "WESTMORELAND": {
       "precincts": 306,
       "matched_precincts": 297,
@@ -3898,7 +3931,6 @@
     "SULLIVAN",
     "TIOGA",
     "UNION",
-    "VENANGO",
     "WARREN",
     "WAYNE",
     "WYOMING"

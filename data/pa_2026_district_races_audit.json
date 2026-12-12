@@ -28,6 +28,7 @@
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
+    "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
@@ -1294,6 +1295,29 @@
           "DEM": 4717,
           "REP": 6733,
           "WRI": 17
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "VENANGO": {
+      "precincts_with_district_races": 44,
+      "matched_precincts": 40,
+      "rows": 267,
+      "contests": {
+        "U.S. House 16": {
+          "DEM": 2441,
+          "REP": 4649,
+          "WRI": 8
+        },
+        "State House 64": {
+          "DEM": 5602,
+          "REP": 12438,
+          "WRI": 77
+        },
+        "U.S. House 15": {
+          "DEM": 3545,
+          "REP": 7473,
+          "WRI": 24
         }
       },
       "source_status": "county_marked_official"
