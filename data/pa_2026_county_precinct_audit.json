@@ -6,16 +6,19 @@
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
+    "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
+    "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
     "LEBANON": "https://www.lebanoncountypa.gov/getmedia/2814004b-ba3a-4a28-b8de-b08595f5059e/2026-General-FINAL-PRECINCT-SUMMARY-WITH-WRITE-INS_2.pdf",
     "LYCOMING": "https://lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GEPrecinct.pdf?t=202611121357080",
     "MERCER": "https://www.mercercountypa.gov/election/Election.Results/2026/GENERAL/Precinct.pdf",
     "MIFFLIN": "https://mifflincountypa.gov/getmedia/2469c096-4771-4df5-83ec-1472c5d6aefa/2026-November-General-Election-Official-Precinct-Results",
     "MONROE": "https://agencies2.monroecountypa.gov/ElectionResults/Contest?ct=GOVERNOR+AND+LIEUTENANT+GOVERNOR&id=10",
+    "MONTGOMERY": "https://assets.montgomerycountypa.gov/files/2026-11/StatementOfVotesCastRPT%206%20%281%29.pdf",
     "NORTHAMPTON": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/GE26%20Precinct%20Level%20Summary%20Results_2938.pdf",
     "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
     "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
@@ -895,6 +898,43 @@
       },
       "source_status": "county_marked_official"
     },
+    "CRAWFORD": {
+      "precincts": 61,
+      "matched_precincts": 56,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "MEADVILLE 3-1",
+          "normalized": "MEADVILLE 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "TITUSVILLE 1",
+          "normalized": "TITUSVILLE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "TITUSVILLE 2",
+          "normalized": "TITUSVILLE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "TITUSVILLE 3",
+          "normalized": "TITUSVILLE 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "VERNON TWP 3",
+          "normalized": "VERNON 3",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 11374,
+        "REP": 17186,
+        "LIB": 476
+      },
+      "source_status": "county_marked_official"
+    },
     "DAUPHIN": {
       "precincts": 158,
       "matched_precincts": 128,
@@ -1338,6 +1378,113 @@
       },
       "source_status": "county_marked_official"
     },
+    "LEHIGH": {
+      "precincts": 158,
+      "matched_precincts": 139,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Allentown 7th Ward- 0008",
+          "normalized": "ALLENTOWN WD 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Catasauqua 1st District- 0069",
+          "normalized": "CATASAUQUA 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Catasauqua 2nd District- 0070",
+          "normalized": "CATASAUQUA 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Catasauqua 3rd District- 0071",
+          "normalized": "CATASAUQUA 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Macungie 10th District- 0099",
+          "normalized": "LOWER MACUNGIE 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Macungie 7th District- 0096",
+          "normalized": "LOWER MACUNGIE 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Macungie 8th District- 0097",
+          "normalized": "LOWER MACUNGIE 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Macungie 9th District- 0098",
+          "normalized": "LOWER MACUNGIE 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "North Whitehall 5th District- 0109",
+          "normalized": "NORTH WHITEHALL 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "North Whitehall 6th District- 0110",
+          "normalized": "NORTH WHITEHALL 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Salisbury 3rd Ward 1st Dist- 0113",
+          "normalized": "SALISBURY WD 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Salisbury 3rd Ward 2nd Dist- 0114",
+          "normalized": "SALISBURY WD 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Macungie 5th District- 0131",
+          "normalized": "UPPER MACUNGIE 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Macungie 6th District- 0132",
+          "normalized": "UPPER MACUNGIE 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Macungie 7th District- 0133",
+          "normalized": "UPPER MACUNGIE 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Macungie 8th District- 0134",
+          "normalized": "UPPER MACUNGIE 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Saucon 5th District- 0141",
+          "normalized": "UPPER SAUCON 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Saucon 6th District- 0142",
+          "normalized": "UPPER SAUCON 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Whitehall 12th District- 0158",
+          "normalized": "WHITEHALL 12",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 88485,
+        "REP": 47762,
+        "LIB": 1912
+      },
+      "source_status": "county_marked_official"
+    },
     "LEBANON": {
       "precincts": 60,
       "matched_precincts": 46,
@@ -1752,6 +1899,331 @@
         "DEM": 37246,
         "REP": 22869,
         "LIB": 1004
+      },
+      "source_status": "county_marked_official"
+    },
+    "MONTGOMERY": {
+      "precincts": 428,
+      "matched_precincts": 366,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Collegeville 1",
+          "normalized": "COLLEGEVILLE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collegeville 2",
+          "normalized": "COLLEGEVILLE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Collegeville 3",
+          "normalized": "COLLEGEVILLE 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pottstown 3",
+          "normalized": "POTTSTOWN 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pottstown 7-1",
+          "normalized": "POTTSTOWN 7 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pottstown 7-2",
+          "normalized": "POTTSTOWN 7 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Royersford 2",
+          "normalized": "ROYERSFORD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 3-3",
+          "normalized": "ABINGTON WD 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 6-2",
+          "normalized": "ABINGTON WD 6 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 9-2",
+          "normalized": "ABINGTON WD 9 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 12-2",
+          "normalized": "ABINGTON WD 12 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 13-1",
+          "normalized": "ABINGTON WD 13 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 13-2",
+          "normalized": "ABINGTON WD 13 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Abington 15-2",
+          "normalized": "ABINGTON WD 15 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Douglass 1",
+          "normalized": "DOUGLASS 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 1",
+          "normalized": "FRANCONIA 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 2",
+          "normalized": "FRANCONIA 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 3",
+          "normalized": "FRANCONIA 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 4",
+          "normalized": "FRANCONIA 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 5",
+          "normalized": "FRANCONIA 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 6",
+          "normalized": "FRANCONIA 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 7",
+          "normalized": "FRANCONIA 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franconia 8",
+          "normalized": "FRANCONIA 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 1-1",
+          "normalized": "HATFIELD 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 1-2",
+          "normalized": "HATFIELD 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 2-1",
+          "normalized": "HATFIELD 2 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 2-2",
+          "normalized": "HATFIELD 2 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 3-1",
+          "normalized": "HATFIELD 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 3-2",
+          "normalized": "HATFIELD 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 4-1",
+          "normalized": "HATFIELD 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 4-2",
+          "normalized": "HATFIELD 4 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 5-1",
+          "normalized": "HATFIELD 5 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hatfield 5-2",
+          "normalized": "HATFIELD 5 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Horsham 1-5",
+          "normalized": "HORSHAM WD 1 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Horsham 4-1",
+          "normalized": "HORSHAM WD 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Horsham 4-2",
+          "normalized": "HORSHAM WD 4 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Horsham 4-3",
+          "normalized": "HORSHAM WD 4 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Horsham 4-4",
+          "normalized": "HORSHAM WD 4 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Limerick 6",
+          "normalized": "LIMERICK WD 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Providence 1-1",
+          "normalized": "LOWER PROVIDENCE 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Providence 1-2",
+          "normalized": "LOWER PROVIDENCE 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Providence 2-4",
+          "normalized": "LOWER PROVIDENCE 2 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Providence 3-4",
+          "normalized": "LOWER PROVIDENCE 3 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "New Hanover 1",
+          "normalized": "NEW HANOVER 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Perkiomen 1",
+          "normalized": "PERKIOMEN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Perkiomen 2",
+          "normalized": "PERKIOMEN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Plymouth 3-3",
+          "normalized": "PLYMOUTH 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Skippack 3",
+          "normalized": "SKIPPACK 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Towamencin 1-1",
+          "normalized": "TOWAMENCIN 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Towamencin 1-3",
+          "normalized": "TOWAMENCIN 1 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Towamencin 3-3",
+          "normalized": "TOWAMENCIN 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Dublin 5-3",
+          "normalized": "UPPER DUBLIN 5 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Merion Candle 1",
+          "normalized": "UPPER MERION CANDLE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Merion Candle 2",
+          "normalized": "UPPER MERION CANDLE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Merion Town Center",
+          "normalized": "UPPER MERION TOWN CENTER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Norriton 1-1",
+          "normalized": "WEST NORRITON 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Norriton 2-1",
+          "normalized": "WEST NORRITON 2 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Norriton 3-1",
+          "normalized": "WEST NORRITON 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Norriton 4-1",
+          "normalized": "WEST NORRITON 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Whitpain 1",
+          "normalized": "WHITPAIN 1",
+          "candidate_geometry": [
+            "MONTGOMERY - 0913811",
+            "MONTGOMERY - 0913810"
+          ]
+        },
+        {
+          "source_precinct": "Whitpain 10",
+          "normalized": "WHITPAIN 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Whitpain 12",
+          "normalized": "WHITPAIN 12",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 286437,
+        "REP": 103829,
+        "LIB": 3645
       },
       "source_status": "county_marked_official"
     },
@@ -2897,7 +3369,6 @@
     "CLEARFIELD",
     "CLINTON",
     "COLUMBIA",
-    "CRAWFORD",
     "CUMBERLAND",
     "DELAWARE",
     "ELK",
@@ -2910,10 +3381,8 @@
     "JUNIATA",
     "LACKAWANNA",
     "LANCASTER",
-    "LEHIGH",
     "LUZERNE",
     "MCKEAN",
-    "MONTGOMERY",
     "MONTOUR",
     "NORTHUMBERLAND",
     "PERRY",

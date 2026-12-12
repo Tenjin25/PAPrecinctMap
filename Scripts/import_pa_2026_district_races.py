@@ -18,12 +18,15 @@ import pdfplumber
 from pa_2026_philadelphia import load_philadelphia
 from pa_2026_dauphin import read_dauphin
 from pa_2026_bucks import read_bucks
+from pa_2026_crawford import read_crawford
 from pa_2026_erie import read_erie
+from pa_2026_lehigh import read_lehigh
+from pa_2026_montgomery import read_montgomery
 from pa_2026_washington import read_washington
 
 from import_pa_2026_county_precincts import (
     CANDIDATE, FIELDNAMES, PDF_DIR, ROOT, SOURCES, detailed_norm,
-    geometry_index, monroe_table, source_norm,
+    geometry_index, match_targets, monroe_table, source_norm,
 )
 
 
@@ -341,17 +344,22 @@ def erie() -> dict[str, list[dict]]:
     return result
 
 
+def table_county(county: str) -> dict[str, list[dict]]:
+    source = read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    return {precinct: [row for (office, _), candidates in contests.items() if office != "Governor" for row in candidates]
+            for precinct, contests in source.items()}
+
+
 def main() -> None:
     index = geometry_index()
     rows = []
     audit = {"status": "county_published_partial", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = philadelphia() if county == "PHILADELPHIA" else bucks() if county == "BUCKS" else dauphin() if county == "DAUPHIN" else erie() if county == "ERIE" else snyder() if county == "SNYDER" else washington() if county == "WASHINGTON" else monroe() if county == "MONROE" else lycoming(path) if county == "LYCOMING" else susquehanna(path) if county == "SUSQUEHANNA" else electionware(path, county)
+        precincts = table_county(county) if county in {"CRAWFORD", "LEHIGH", "MONTGOMERY"} else philadelphia() if county == "PHILADELPHIA" else bucks() if county == "BUCKS" else dauphin() if county == "DAUPHIN" else erie() if county == "ERIE" else snyder() if county == "SNYDER" else washington() if county == "WASHINGTON" else monroe() if county == "MONROE" else lycoming(path) if county == "LYCOMING" else susquehanna(path) if county == "SUSQUEHANNA" else electionware(path, county)
         target_by_name = {}
         for name in precincts:
-            precise = index[county].get(detailed_norm(name), [])
-            target_by_name[name] = precise if len(precise) == 1 else index[county].get(source_norm(county, name), [])
+            target_by_name[name] = match_targets(index, county, name)
         counts = Counter(targets[0] for targets in target_by_name.values() if len(targets) == 1)
         matches = 0
         contests = defaultdict(lambda: defaultdict(int))

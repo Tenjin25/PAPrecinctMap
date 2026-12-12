@@ -19,7 +19,10 @@ import pdfplumber
 from pa_2026_philadelphia import load_philadelphia
 from pa_2026_dauphin import read_dauphin
 from pa_2026_bucks import read_bucks
+from pa_2026_crawford import read_crawford
 from pa_2026_erie import read_erie
+from pa_2026_lehigh import read_lehigh
+from pa_2026_montgomery import read_montgomery
 from pa_2026_washington import read_washington
 
 
@@ -33,16 +36,19 @@ SOURCES = {
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
+    "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
+    "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
     "LEBANON": "https://www.lebanoncountypa.gov/getmedia/2814004b-ba3a-4a28-b8de-b08595f5059e/2026-General-FINAL-PRECINCT-SUMMARY-WITH-WRITE-INS_2.pdf",
     "LYCOMING": "https://lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GEPrecinct.pdf?t=202611121357080",
     "MERCER": "https://www.mercercountypa.gov/election/Election.Results/2026/GENERAL/Precinct.pdf",
     "MIFFLIN": "https://mifflincountypa.gov/getmedia/2469c096-4771-4df5-83ec-1472c5d6aefa/2026-November-General-Election-Official-Precinct-Results",
     "MONROE": "https://agencies2.monroecountypa.gov/ElectionResults/Contest?ct=GOVERNOR+AND+LIEUTENANT+GOVERNOR&id=10",
+    "MONTGOMERY": "https://assets.montgomerycountypa.gov/files/2026-11/StatementOfVotesCastRPT%206%20%281%29.pdf",
     "NORTHAMPTON": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/GE26%20Precinct%20Level%20Summary%20Results_2938.pdf",
     "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
     "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
@@ -52,6 +58,15 @@ SOURCES = {
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
 }
 FIELDNAMES = ["county", "precinct", "office", "district", "party", "candidate", "votes", "election_day", "mail", "provisional"]
+CRAWFORD_EXACT = {
+    "MEADVILLE 1-1": "CRAWFORD - 039210",
+    "MEADVILLE 1-2": "CRAWFORD - 039220",
+    "MEADVILLE 2-1": "CRAWFORD - 039230",
+    "MEADVILLE 2-2": "CRAWFORD - 039240",
+    "MEADVILLE 2-3": "CRAWFORD - 039250",
+    "VENANGO BORO": "CRAWFORD - 039580",
+    "WOODCOCK BORO": "CRAWFORD - 039670",
+}
 CANDIDATE = re.compile(r"^(DEM|REP|LIB) (.+?) ([\d,]+)(?: \d+(?:\.\d+)?%)? ([\d,]+) ([\d,]+) ([\d,]+)$")
 
 
@@ -80,6 +95,15 @@ def source_norm(county: str, name: str) -> str:
     if county == "ADAMS":
         value = value.replace("MCSHERRYSTOWN", "MC SHERRYSTOWN")
         value = re.sub(r"^LITTLESTOWN (\d+)$", r"LITTLESTOWN WD \1", value)
+    if county == "LEHIGH":
+        value = re.sub(r"-\s*\d{4}$", "", value)
+        value = re.sub(r"\b(\d+)(?:ST|ND|RD|TH) WARD\b", r"WD \1", value)
+        value = value.replace("DISTRICT", "DIST")
+        value = re.sub(r"^(UPPER MILFORD|WASHINGTON) (EAST|WEST|SOUTH)$",
+                       lambda m: f"{m[1]} DIST " + {"EAST": "EASTERN", "WEST": "WESTERN", "SOUTH": "SOUTHERN"}[m[2]], value)
+    if county == "MONTGOMERY":
+        value = re.sub(r"^(ABINGTON|HORSHAM|LOWER MERION|LIMERICK) (\d+)(?:-(\d+))?$",
+                       lambda m: f"{m[1]} WD {m[2]}" + (f" DIST {m[3]}" if m[3] else ""), value)
     if county in {"BUCKS", "ERIE"}:
         value = value.replace("DISTRICT", "DIST")
     if county == "BUCKS":
@@ -148,6 +172,17 @@ def geometry_index() -> dict[str, dict[str, list[str]]]:
                 if props["precinct_norm"] not in index[county][key]:
                     index[county][key].append(props["precinct_norm"])
     return index
+
+
+def match_targets(index: dict[str, dict[str, list[str]]], county: str, name: str) -> list[str]:
+    """Return a unique geometry target only when source and map identify the same precinct."""
+    if county == "CRAWFORD" and name in CRAWFORD_EXACT:
+        target = CRAWFORD_EXACT[name]
+        if target not in {code for codes in index[county].values() for code in codes}:
+            raise ValueError(f"Crawford map target missing: {name} {target}")
+        return [target]
+    precise = index[county].get(detailed_norm(name), [])
+    return precise if len(precise) == 1 else index[county].get(source_norm(county, name), [])
 
 
 def extract_electionware(pdf_path: Path, county: str) -> dict[str, list[dict]]:
@@ -394,21 +429,31 @@ def extract_erie() -> dict[str, list[dict]]:
     return result
 
 
+def extract_table_county(county: str) -> dict[str, list[dict]]:
+    source = read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    result = {}
+    for precinct, contests in source.items():
+        candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
+        if {row["party"] for row in candidates} != {"DEM", "REP", "LIB"}:
+            raise ValueError(f"Missing {county} governor candidate: {precinct}")
+        result[precinct] = [{key: row[key] for key in ("party", "candidate", "votes", "election_day", "mail", "provisional")}
+                            for row in candidates]
+    return result
+
+
 def main() -> None:
     index = geometry_index()
     rows = []
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"CRAWFORD", "LEHIGH", "MONTGOMERY"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)
         resolved = {}
         for source_name in precincts:
-            precise = index[county].get(detailed_norm(source_name), [])
-            targets = precise if len(precise) == 1 else index[county].get(source_norm(county, source_name), [])
-            resolved[source_name] = targets
+            resolved[source_name] = match_targets(index, county, source_name)
         target_counts = defaultdict(int)
         for targets in resolved.values():
             if len(targets) == 1:

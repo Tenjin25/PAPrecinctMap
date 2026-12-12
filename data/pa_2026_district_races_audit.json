@@ -5,16 +5,19 @@
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
+    "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
+    "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
     "LEBANON": "https://www.lebanoncountypa.gov/getmedia/2814004b-ba3a-4a28-b8de-b08595f5059e/2026-General-FINAL-PRECINCT-SUMMARY-WITH-WRITE-INS_2.pdf",
     "LYCOMING": "https://lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GEPrecinct.pdf?t=202611121357080",
     "MERCER": "https://www.mercercountypa.gov/election/Election.Results/2026/GENERAL/Precinct.pdf",
     "MIFFLIN": "https://mifflincountypa.gov/getmedia/2469c096-4771-4df5-83ec-1472c5d6aefa/2026-November-General-Election-Official-Precinct-Results",
     "MONROE": "https://agencies2.monroecountypa.gov/ElectionResults/Contest?ct=GOVERNOR+AND+LIEUTENANT+GOVERNOR&id=10",
+    "MONTGOMERY": "https://assets.montgomerycountypa.gov/files/2026-11/StatementOfVotesCastRPT%206%20%281%29.pdf",
     "NORTHAMPTON": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/GE26%20Precinct%20Level%20Summary%20Results_2938.pdf",
     "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
     "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
@@ -262,6 +265,39 @@
       },
       "source_status": "county_marked_official"
     },
+    "CRAWFORD": {
+      "precincts_with_district_races": 61,
+      "matched_precincts": 56,
+      "rows": 451,
+      "contests": {
+        "U.S. House 16": {
+          "DEM": 10536,
+          "REP": 18461,
+          "WRI": 43
+        },
+        "State Senate 50": {
+          "DEM": 9099,
+          "REP": 19693,
+          "WRI": 27
+        },
+        "State House 65": {
+          "DEM": 1816,
+          "REP": 4306,
+          "WRI": 7
+        },
+        "State House 6": {
+          "DEM": 7095,
+          "REP": 12372,
+          "WRI": 47
+        },
+        "State House 64": {
+          "DEM": 1069,
+          "REP": 2324,
+          "WRI": 4
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "DAUPHIN": {
       "precincts_with_district_races": 158,
       "matched_precincts": 128,
@@ -422,6 +458,68 @@
       },
       "source_status": "county_marked_official"
     },
+    "LEHIGH": {
+      "precincts_with_district_races": 158,
+      "matched_precincts": 139,
+      "rows": 1389,
+      "contests": {
+        "U.S. House 7": {
+          "DEM": 81355,
+          "REP": 56434,
+          "WRI": 331
+        },
+        "State Senate 16": {
+          "DEM": 38620,
+          "REP": 34453,
+          "WRI": 112
+        },
+        "State House 187": {
+          "DEM": 15722,
+          "REP": 14961,
+          "WRI": 39
+        },
+        "State Senate 14": {
+          "DEM": 38800,
+          "REP": 17820,
+          "WRI": 85
+        },
+        "State House 22": {
+          "DEM": 8110,
+          "REP": 3296,
+          "WRI": 38
+        },
+        "State House 134": {
+          "DEM": 12477,
+          "REP": 5591,
+          "WRI": 33
+        },
+        "State House 132": {
+          "DEM": 18150,
+          "REP": 8947,
+          "WRI": 51
+        },
+        "State Senate 18": {
+          "DEM": 5641,
+          "REP": 1961,
+          "WRI": 24
+        },
+        "State House 133": {
+          "DEM": 18015,
+          "WRI": 962
+        },
+        "State House 131": {
+          "DEM": 8924,
+          "REP": 8111,
+          "WRI": 18
+        },
+        "State House 183": {
+          "DEM": 4343,
+          "REP": 5443,
+          "WRI": 15
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "LEBANON": {
       "precincts_with_district_races": 60,
       "matched_precincts": 46,
@@ -568,6 +666,114 @@
           "DEM": 10300,
           "REP": 4685,
           "WRI": 38
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "MONTGOMERY": {
+      "precincts_with_district_races": 428,
+      "matched_precincts": 366,
+      "rows": 3354,
+      "contests": {
+        "U.S. House 4": {
+          "DEM": 207331,
+          "REP": 86888,
+          "WRI": 435
+        },
+        "State Senate 12": {
+          "DEM": 82680,
+          "REP": 41942,
+          "WRI": 156
+        },
+        "State House 151": {
+          "DEM": 22593,
+          "REP": 9846,
+          "WRI": 45
+        },
+        "U.S. House 5": {
+          "DEM": 35567,
+          "REP": 8279,
+          "WRI": 76
+        },
+        "State House 149": {
+          "DEM": 24072,
+          "WRI": 1337
+        },
+        "State House 152": {
+          "DEM": 18325,
+          "REP": 8454,
+          "WRI": 33
+        },
+        "State Senate 24": {
+          "DEM": 53631,
+          "REP": 38770,
+          "WRI": 101
+        },
+        "State House 150": {
+          "DEM": 19476,
+          "REP": 9528,
+          "WRI": 36
+        },
+        "State House 54": {
+          "DEM": 16239,
+          "WRI": 644
+        },
+        "U.S. House 1": {
+          "DEM": 29563,
+          "REP": 25887,
+          "WRI": 206
+        },
+        "State House 131": {
+          "DEM": 5308,
+          "REP": 5785,
+          "WRI": 20
+        },
+        "State House 53": {
+          "DEM": 18827,
+          "REP": 8869,
+          "WRI": 32
+        },
+        "State Senate 4": {
+          "DEM": 49222,
+          "REP": 11992,
+          "WRI": 86
+        },
+        "State House 154": {
+          "DEM": 27565,
+          "WRI": 243
+        },
+        "State House 148": {
+          "DEM": 27551,
+          "WRI": 1196
+        },
+        "State House 61": {
+          "DEM": 22625,
+          "REP": 10307,
+          "WRI": 48
+        },
+        "State House 146": {
+          "DEM": 18026,
+          "REP": 7670,
+          "WRI": 38
+        },
+        "State House 153": {
+          "DEM": 23638,
+          "REP": 7940,
+          "WRI": 49
+        },
+        "State Senate 44": {
+          "DEM": 16324,
+          "REP": 8131,
+          "WRI": 26
+        },
+        "State House 70": {
+          "DEM": 23870,
+          "WRI": 1461
+        },
+        "State House 147": {
+          "DEM": 16017,
+          "REP": 15751,
+          "WRI": 29
         }
       },
       "source_status": "county_marked_official"
