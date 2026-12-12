@@ -358,7 +358,9 @@
       "sources": {
         "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
         "ALLEGHENY": "https://results.enr.clarityelections.com/PA/Allegheny/127287/387389/reports/detailtxt.zip",
+        "ARMSTRONG": "https://co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-official-depart-m",
         "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
+        "BEAVER": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/reports/detailtxt.zip",
         "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
         "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
         "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -384,13 +386,13 @@
         "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
       },
       "output": "data/Openelections/2026/20261103__pa__general__precinct_county_official.csv",
-      "rows": 17814,
-      "counties": 26,
-      "precincts": 5938,
-      "matched_precincts": 5283,
+      "rows": 18387,
+      "counties": 28,
+      "precincts": 6129,
+      "matched_precincts": 5454,
       "audit": "data/pa_2026_county_precinct_audit.json",
       "district_race_output": "data/Openelections/2026/20261103__pa__general__district_races_county_official.csv",
-      "district_race_rows": 37893,
+      "district_race_rows": 38829,
       "district_race_audit": "data/pa_2026_district_races_audit.json"
     }
   ]

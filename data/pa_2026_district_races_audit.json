@@ -3,7 +3,9 @@
   "sources": {
     "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
     "ALLEGHENY": "https://results.enr.clarityelections.com/PA/Allegheny/127287/387389/reports/detailtxt.zip",
+    "ARMSTRONG": "https://co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-official-depart-m",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
+    "BEAVER": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/reports/detailtxt.zip",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -177,6 +179,29 @@
       },
       "source_status": "county_marked_official"
     },
+    "ARMSTRONG": {
+      "precincts_with_district_races": 62,
+      "matched_precincts": 51,
+      "rows": 297,
+      "contests": {
+        "U.S. House 15": {
+          "REP": 16785,
+          "DEM": 7169,
+          "WRI": 35
+        },
+        "State House 60": {
+          "REP": 10030,
+          "DEM": 4131,
+          "WRI": 35
+        },
+        "State House 63": {
+          "REP": 7463,
+          "DEM": 2312,
+          "WRI": 16
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "BERKS": {
       "precincts_with_district_races": 202,
       "matched_precincts": 141,
@@ -249,6 +274,39 @@
           "DEM": 2926,
           "REP": 3826,
           "WRI": 9
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "BEAVER": {
+      "precincts_with_district_races": 129,
+      "matched_precincts": 120,
+      "rows": 639,
+      "contests": {
+        "U.S. House 17": {
+          "DEM": 32158,
+          "REP": 33186,
+          "WRI": 87
+        },
+        "State House 16": {
+          "DEM": 14606,
+          "REP": 9428,
+          "WRI": 37
+        },
+        "State House 15": {
+          "DEM": 5877,
+          "REP": 9496,
+          "WRI": 19
+        },
+        "State House 14": {
+          "DEM": 10859,
+          "REP": 14925,
+          "WRI": 27
+        },
+        "State Senate 46": {
+          "REP": 1494,
+          "IND": 796,
+          "WRI": 14
         }
       },
       "source_status": "county_marked_official"

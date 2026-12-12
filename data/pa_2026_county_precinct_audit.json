@@ -4,7 +4,9 @@
   "sources": {
     "ADAMS": "https://www.adamscountypa.gov/getmedia/0999a217-97b2-477c-ad02-1383ab2d17a5/PrecinctSummary2026General.pdf",
     "ALLEGHENY": "https://results.enr.clarityelections.com/PA/Allegheny/127287/387389/reports/detailtxt.zip",
+    "ARMSTRONG": "https://co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-official-depart-m",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
+    "BEAVER": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/reports/detailtxt.zip",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -371,6 +373,73 @@
       },
       "source_status": "county_marked_official"
     },
+    "ARMSTRONG": {
+      "precincts": 62,
+      "matched_precincts": 51,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Apollo Borough",
+          "normalized": "APOLLO",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Bradys Bend Township",
+          "normalized": "BRADYS BEND",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Ford City Borough- #1",
+          "normalized": "FORD CITY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Ford City Borough- #2",
+          "normalized": "FORD CITY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Freeport Borough",
+          "normalized": "FREEPORT",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Gilpin Township-#1",
+          "normalized": "GILPIN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Gilpin Township-#2",
+          "normalized": "GILPIN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Leechburg Borough",
+          "normalized": "LEECHBURG",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Mahoning Township",
+          "normalized": "MAHONING",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Redbank Township",
+          "normalized": "REDBANK",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Washington Township",
+          "normalized": "WASHINGTON",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "REP": 15427,
+        "DEM": 8146,
+        "LIB": 427
+      },
+      "source_status": "county_marked_official"
+    },
     "BERKS": {
       "precincts": 202,
       "matched_precincts": 141,
@@ -685,6 +754,66 @@
         "DEM": 79901,
         "REP": 61741,
         "LIB": 2120
+      },
+      "source_status": "county_marked_official"
+    },
+    "BEAVER": {
+      "precincts": 129,
+      "matched_precincts": 120,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "DARLINGTON BOROUGH",
+          "normalized": "DARLINGTON",
+          "candidate_geometry": [
+            "BEAVER - 007630",
+            "BEAVER - 007640"
+          ]
+        },
+        {
+          "source_precinct": "FRANKLIN TOWNSHIP 1",
+          "normalized": "FRANKLIN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FRANKLIN TOWNSHIP 2",
+          "normalized": "FRANKLIN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "HANOVER TOWNSHIP 1",
+          "normalized": "HANOVER 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "HANOVER TOWNSHIP 2",
+          "normalized": "HANOVER 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NEW SEWICKLEY TOWNSHIP 1",
+          "normalized": "NEW SEWICKLEY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NEW SEWICKLEY TOWNSHIP 2",
+          "normalized": "NEW SEWICKLEY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NEW SEWICKLEY TOWNSHIP 3",
+          "normalized": "NEW SEWICKLEY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NORTH SEWICKLEY TOWNSHIP 4",
+          "normalized": "NORTH SEWICKLEY 4",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 33979,
+        "REP": 29907,
+        "LIB": 1116
       },
       "source_status": "county_marked_official"
     },
@@ -3677,8 +3806,6 @@
     }
   },
   "counties_without_verified_precinct_report": [
-    "ARMSTRONG",
-    "BEAVER",
     "BEDFORD",
     "BLAIR",
     "BRADFORD",
