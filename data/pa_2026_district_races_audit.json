@@ -9,11 +9,13 @@
     "BEDFORD": "https://www.bedfordcountypa.org/Certified%20Statement%20Of%20Votes%20Cast.pdf?t=202612020804260",
     "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
+    "CAMBRIA": "https://results.enr.clarityelections.com/PA/Cambria/127572/386147/reports/detailtxt.zip",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
+    "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
     "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
@@ -443,6 +445,32 @@
       },
       "source_status": "county_marked_official"
     },
+    "CAMBRIA": {
+      "precincts_with_district_races": 125,
+      "matched_precincts": 107,
+      "rows": 605,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 17700,
+          "REP": 30763,
+          "WRI": 71
+        },
+        "State House 71": {
+          "REP": 16626,
+          "WRI": 821
+        },
+        "State House 73": {
+          "REP": 4838,
+          "WRI": 187
+        },
+        "State House 72": {
+          "DEM": 13346,
+          "REP": 9348,
+          "WRI": 157
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "CHESTER": {
       "precincts_with_district_races": 230,
       "matched_precincts": 171,
@@ -640,6 +668,34 @@
         }
       },
       "source_status": "county_marked_official"
+    },
+    "HUNTINGDON": {
+      "precincts_with_district_races": 58,
+      "matched_precincts": 58,
+      "rows": 522,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 4421,
+          "REP": 11548,
+          "WRI": 14
+        },
+        "State Senate 30": {
+          "DEM": 4280,
+          "REP": 11692,
+          "WRI": 15
+        },
+        "State House 81": {
+          "DEM": 3740,
+          "REP": 11065,
+          "WRI": 22
+        },
+        "State House 80": {
+          "DEM": 293,
+          "REP": 844,
+          "WRI": 0
+        }
+      },
+      "source_status": "county_final_pdf_labeled_unofficial_state_reconciled"
     },
     "INDIANA": {
       "precincts_with_district_races": 69,

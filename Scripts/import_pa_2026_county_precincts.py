@@ -31,6 +31,8 @@ from pa_2026_westmoreland import read_westmoreland
 from pa_2026_venango import read_venango
 from pa_2026_bedford import read_bedford
 from pa_2026_blair import read_blair
+from pa_2026_huntingdon import read_huntingdon
+from pa_2026_cambria import read_cambria
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,11 +49,13 @@ SOURCES = {
     "BEDFORD": "https://www.bedfordcountypa.org/Certified%20Statement%20Of%20Votes%20Cast.pdf?t=202612020804260",
     "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
+    "CAMBRIA": "https://results.enr.clarityelections.com/PA/Cambria/127572/386147/reports/detailtxt.zip",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
+    "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
     "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
@@ -124,6 +128,29 @@ def source_norm(county: str, name: str) -> str:
         value = re.sub(r"^ROARING SPRING BOR (\d+)$", r"ROARING SPRING PCT \1", value)
         value = re.sub(r"^MARTINSBURG BOR (\d+)$", r"MARTINSBURG DIST \1", value)
         value = re.sub(r"\bBOR\b", "BORO", value)
+    if county == "HUNTINGDON":
+        value = re.sub(r"^HUNTINGDON (\d+)$", r"HUNTINGDON WD \1", value)
+        value = re.sub(r"^MOUNT UNION (\d+)$", r"MT. UNION WD \1", value)
+        value = value.replace("SHIRLEY/MOUNT UNION", "SHIRLEY TWP DIST MT. UNION")
+        value = value.replace("SHIRLEY/VALLEY POINT", "SHIRLEY TWP DIST VALLEY PT.")
+        if value == "BROAD TOP":
+            value = "BROAD TOP CITY"
+    if county == "CAMBRIA":
+        value = re.sub(r"\bBOROUGH\b", "", value)
+        value = re.sub(r"\s+", " ", value).strip()
+        value = re.sub(r"\bNO\.?\s*(\d+)\b", r"VTD \1", value)
+        value = re.sub(r"\b(\d+)(?:ST|ND|RD|TH) WARD\b", r"WD \1", value)
+        value = re.sub(r"\bWARD (\d+)\b", r"VTD \1", value)
+        value = re.sub(r"^(LILLY|PATTON|PORTAGE|NANTY GLO) -?\s*WD (\d+)$", r"\1 WD \2", value)
+        value = re.sub(r"^EBENSBURG - (CENTER|EAST|WEST)$", r"EBENSBURG WD \1", value)
+        value = re.sub(r"^ADAMS TOWNSHIP - GRAMLINGTOWN$", "ADAMS TWP VTD GRAMLINGTON", value)
+        value = re.sub(r"^ADAMS TOWNSHIP - (DUNLO|ST\. MICHAEL)$", r"ADAMS TWP VTD \1", value)
+        value = re.sub(r"^RICHLAND TOWNSHIP VTD (\d+)$", r"RICHLAND TWP VTD \1", value)
+        value = re.sub(r"^JOHNSTOWN (SEVENTEENTH|EIGHTEENTH|NINETEENTH|TWENTIETH|TWENTY-FIRST|SEVENTH|EIGHTH) WARD(?: VTD (\d+))?$",
+                       lambda m: "JOHNSTOWN WD " + {"SEVENTH": "07", "EIGHTH": "08", "SEVENTEENTH": "17", "EIGHTEENTH": "18", "NINETEENTH": "19", "TWENTIETH": "20", "TWENTY-FIRST": "21"}[m[1]] + (f" ED {m[2]}" if m[2] else ""), value)
+        value = value.replace("JOHNSTOWN CAMBRIA CITY", "JOHNSTOWN WD CAMBRIA CITY")
+        value = value.replace("JOHNSTOWN CENTER TOWN", "JOHNSTOWN WD CENTER TOWN ED 01")
+        value = value.replace("JOHNSTOWN OLD CONEMAUGH WOODVALE", "JOHNSTOWN WD OLD CONEMAUGH")
     if county == "VENANGO":
         value = value.replace("SUGARCREEK", "SUGAR CREEK").replace("OILCREEK", "OIL CREEK")
     if county == "WESTMORELAND":
@@ -503,7 +530,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -520,7 +547,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CRAWFORD", "LEHIGH", "MONTGOMERY", "VENANGO", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CRAWFORD", "HUNTINGDON", "LEHIGH", "MONTGOMERY", "VENANGO", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)
@@ -543,7 +570,7 @@ def main() -> None:
                 county_votes[candidate["party"]] += candidate["votes"]
                 rows.append({"county": county, "precinct": output_name, "office": "Governor", "district": "", **candidate})
         audit["counties"][county] = {"precincts": len(precincts), "matched_precincts": matched, "unmatched_precincts": unmatched, "votes_by_party": dict(county_votes),
-            "source_status": "county_archive_without_explicit_certification_label" if county == "PHILADELPHIA" else "county_marked_official"}
+            "source_status": "county_archive_without_explicit_certification_label" if county == "PHILADELPHIA" else "county_final_pdf_labeled_unofficial_state_reconciled" if county == "HUNTINGDON" else "county_marked_official"}
     county_rows = {row["county"]: row for row in json.loads((ROOT / "data" / "contests" / "governor_2026.json").read_text(encoding="utf-8"))["rows"]}
     audit["counties_without_verified_precinct_report"] = sorted(set(county_rows) - set(SOURCES))
     for county, info in audit["counties"].items():
