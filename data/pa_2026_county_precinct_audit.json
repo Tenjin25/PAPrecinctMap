@@ -7,6 +7,8 @@
     "ARMSTRONG": "https://co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-official-depart-m",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BEAVER": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/reports/detailtxt.zip",
+    "BEDFORD": "https://www.bedfordcountypa.org/Certified%20Statement%20Of%20Votes%20Cast.pdf?t=202612020804260",
+    "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -816,6 +818,65 @@
         "DEM": 33979,
         "REP": 29907,
         "LIB": 1116
+      },
+      "source_status": "county_marked_official"
+    },
+    "BEDFORD": {
+      "precincts": 40,
+      "matched_precincts": 39,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Broad Top Township",
+          "normalized": "BROAD TOP",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 4570,
+        "REP": 14075,
+        "LIB": 266
+      },
+      "source_status": "county_marked_official"
+    },
+    "BLAIR": {
+      "precincts": 93,
+      "matched_precincts": 87,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "ALTOONA 1",
+          "normalized": "ALTOONA WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BLAIR TWP 1",
+          "normalized": "BLAIR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BLAIR TWP 2",
+          "normalized": "BLAIR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BLAIR TWP 3",
+          "normalized": "BLAIR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FRANKSTOWN TWP 4",
+          "normalized": "FRANKSTOWN 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FRANKSTOWN TWP 5",
+          "normalized": "FRANKSTOWN 5",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 16539,
+        "REP": 26880,
+        "LIB": 586
       },
       "source_status": "county_marked_official"
     },
@@ -3897,8 +3958,6 @@
     }
   },
   "counties_without_verified_precinct_report": [
-    "BEDFORD",
-    "BLAIR",
     "BRADFORD",
     "BUTLER",
     "CAMBRIA",

@@ -29,6 +29,8 @@ from pa_2026_montgomery import read_montgomery
 from pa_2026_washington import read_washington
 from pa_2026_westmoreland import read_westmoreland
 from pa_2026_venango import read_venango
+from pa_2026_bedford import read_bedford
+from pa_2026_blair import read_blair
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,6 +44,8 @@ SOURCES = {
     "ARMSTRONG": "https://co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-official-depart-m",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BEAVER": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/reports/detailtxt.zip",
+    "BEDFORD": "https://www.bedfordcountypa.org/Certified%20Statement%20Of%20Votes%20Cast.pdf?t=202612020804260",
+    "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -78,6 +82,13 @@ CRAWFORD_EXACT = {
     "VENANGO BORO": "CRAWFORD - 039580",
     "WOODCOCK BORO": "CRAWFORD - 039670",
 }
+BEDFORD_EXACT = {
+    "HOPEWELL BOROUGH": "BEDFORD - 009160",
+    "WOODBURY BOROUGH": "BEDFORD - 009420",
+    # Source code 3003 identifies the third Southampton district; the map
+    # also contains a distinct South Hampton VTD 01.
+    "SOUTHAMPTON TOWNSHIP": "BEDFORD - 009360",
+}
 CANDIDATE = re.compile(r"^(DEM|REP|LIB) (.+?) ([\d,]+)(?: \d+(?:\.\d+)?%)? ([\d,]+) ([\d,]+) ([\d,]+)$")
 
 
@@ -103,6 +114,16 @@ CARDINALS = {"ONE": "1", "TWO": "2", "THREE": "3", "FOUR": "4", "FIVE": "5", "SI
 
 def source_norm(county: str, name: str) -> str:
     value = name.upper()
+    if county == "BEDFORD":
+        value = re.sub(r"^BEDFORD BOROUGH (EAST|WEST) WARD$", r"BEDFORD WD \1", value)
+        value = re.sub(r"^BEDFORD TOWNSHIP NO (\d+)$", r"BEDFORD TWP VTD 0\1", value)
+    if county == "BLAIR":
+        value = re.sub(r"^ALTOONA (\d+)(?: DIV (\d+))?$",
+                       lambda m: f"ALTOONA WD {m[1]}" + (f" PCT {m[2]}" if m[2] else ""), value)
+        value = re.sub(r"^(HOLLIDAYSBURG|TYRONE) BOR (\d+)$", r"\1 WD \2", value)
+        value = re.sub(r"^ROARING SPRING BOR (\d+)$", r"ROARING SPRING PCT \1", value)
+        value = re.sub(r"^MARTINSBURG BOR (\d+)$", r"MARTINSBURG DIST \1", value)
+        value = re.sub(r"\bBOR\b", "BORO", value)
     if county == "VENANGO":
         value = value.replace("SUGARCREEK", "SUGAR CREEK").replace("OILCREEK", "OIL CREEK")
     if county == "WESTMORELAND":
@@ -227,6 +248,11 @@ def match_targets(index: dict[str, dict[str, list[str]]], county: str, name: str
         target = CRAWFORD_EXACT[name]
         if target not in {code for codes in index[county].values() for code in codes}:
             raise ValueError(f"Crawford map target missing: {name} {target}")
+        return [target]
+    if county == "BEDFORD" and name.upper() in BEDFORD_EXACT:
+        target = BEDFORD_EXACT[name.upper()]
+        if target not in {code for codes in index[county].values() for code in codes}:
+            raise ValueError(f"Bedford map target missing: {name} {target}")
         return [target]
     precise = index[county].get(detailed_norm(name), [])
     return precise if len(precise) == 1 else index[county].get(source_norm(county, name), [])
@@ -477,7 +503,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -494,7 +520,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "CRAWFORD", "LEHIGH", "MONTGOMERY", "VENANGO", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CRAWFORD", "LEHIGH", "MONTGOMERY", "VENANGO", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)

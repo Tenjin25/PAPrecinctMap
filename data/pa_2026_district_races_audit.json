@@ -6,6 +6,8 @@
     "ARMSTRONG": "https://co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-official-depart-m",
     "BERKS": "https://www.berkspa.gov/getmedia/f2dde727-efd0-4e9e-b86f-ce73da4d7e05/GE2026-Precinct-Report.pdf",
     "BEAVER": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/reports/detailtxt.zip",
+    "BEDFORD": "https://www.bedfordcountypa.org/Certified%20Statement%20Of%20Votes%20Cast.pdf?t=202612020804260",
+    "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -309,6 +311,56 @@
           "REP": 1494,
           "IND": 796,
           "WRI": 14
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "BEDFORD": {
+      "precincts_with_district_races": 40,
+      "matched_precincts": 39,
+      "rows": 320,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 3667,
+          "REP": 15235,
+          "WRI": 15
+        },
+        "State Senate 32": {
+          "DEM": 3526,
+          "REP": 15141,
+          "WRI": 6
+        },
+        "State House 78": {
+          "REP": 16896,
+          "WRI": 247
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "BLAIR": {
+      "precincts_with_district_races": 93,
+      "matched_precincts": 87,
+      "rows": 837,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 14689,
+          "REP": 29310,
+          "WRI": 55
+        },
+        "State Senate 30": {
+          "DEM": 13665,
+          "REP": 30307,
+          "WRI": 53
+        },
+        "State House 79": {
+          "DEM": 8495,
+          "REP": 12068,
+          "WRI": 40
+        },
+        "State House 80": {
+          "DEM": 6291,
+          "REP": 17017,
+          "WRI": 35
         }
       },
       "source_status": "county_marked_official"
