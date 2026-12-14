@@ -35,6 +35,7 @@
     "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
     "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
     "SUSQUEHANNA": "https://susqco.com/getmedia/d90196d5-9afb-4774-a131-fad9b0bd961b/2026-General-Official-Precinct-Report.pdf",
+    "TIOGA": "https://www.tiogacountypa.us/getmedia/89deb223-31ad-4a42-a464-e27b6b77eef0/2026-November-Official-Results.pdf",
     "SOMERSET": "https://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
@@ -3684,6 +3685,42 @@
       },
       "source_status": "county_marked_official"
     },
+    "TIOGA": {
+      "precincts": 41,
+      "matched_precincts": 37,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Charleston Township",
+          "normalized": "CHARLESTON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Union Township",
+          "normalized": "UNION",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Westfield Township",
+          "normalized": "WESTFIELD",
+          "candidate_geometry": [
+            "TIOGA - 117460"
+          ]
+        },
+        {
+          "source_precinct": "Westfield Borough",
+          "normalized": "WESTFIELD",
+          "candidate_geometry": [
+            "TIOGA - 117460"
+          ]
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 4604,
+        "REP": 9867,
+        "LIB": 271
+      },
+      "source_status": "county_marked_official"
+    },
     "SOMERSET": {
       "precincts": 67,
       "matched_precincts": 41,
@@ -4219,7 +4256,6 @@
     "PIKE",
     "SCHUYLKILL",
     "SULLIVAN",
-    "TIOGA",
     "UNION",
     "WARREN",
     "WAYNE",
