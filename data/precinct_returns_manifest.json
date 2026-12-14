@@ -375,6 +375,7 @@
         "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
         "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
         "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
+        "JUNIATA": "https://www.juniatacountypa.gov/DocumentCenter/View/571/2026-General-Election-Official-Precinct-results-PDF",
         "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
         "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
         "LEBANON": "https://www.lebanoncountypa.gov/getmedia/2814004b-ba3a-4a28-b8de-b08595f5059e/2026-General-FINAL-PRECINCT-SUMMARY-WITH-WRITE-INS_2.pdf",
@@ -383,6 +384,7 @@
         "MIFFLIN": "https://mifflincountypa.gov/getmedia/2469c096-4771-4df5-83ec-1472c5d6aefa/2026-November-General-Election-Official-Precinct-Results",
         "MONROE": "https://agencies2.monroecountypa.gov/ElectionResults/Contest?ct=GOVERNOR+AND+LIEUTENANT+GOVERNOR&id=10",
         "MONTGOMERY": "https://assets.montgomerycountypa.gov/files/2026-11/StatementOfVotesCastRPT%206%20%281%29.pdf",
+        "MONTOUR": "https://www.montourcounty.gov/getmedia/4988367e-9ba1-4500-a202-6fa93ddf668a/Official-Results-Precinct-Summary-03-November-2026.pdf",
         "NORTHAMPTON": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/GE26%20Precinct%20Level%20Summary%20Results_2938.pdf",
         "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
         "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
@@ -395,13 +397,13 @@
         "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
       },
       "output": "data/Openelections/2026/20261103__pa__general__precinct_county_official.csv",
-      "rows": 20859,
-      "counties": 37,
-      "precincts": 6953,
-      "matched_precincts": 6228,
+      "rows": 20958,
+      "counties": 39,
+      "precincts": 6986,
+      "matched_precincts": 6261,
       "audit": "data/pa_2026_county_precinct_audit.json",
       "district_race_output": "data/Openelections/2026/20261103__pa__general__district_races_county_official.csv",
-      "district_race_rows": 43636,
+      "district_race_rows": 43886,
       "district_race_audit": "data/pa_2026_district_races_audit.json"
     }
   ]

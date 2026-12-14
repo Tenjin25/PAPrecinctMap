@@ -20,6 +20,7 @@
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
+    "JUNIATA": "https://www.juniatacountypa.gov/DocumentCenter/View/571/2026-General-Election-Official-Precinct-results-PDF",
     "LAWRENCE": "https://www.lawrencecountypa.gov/getmedia/99327a61-5f14-4ab3-a690-cbc1884ef242/2026-General-Election-Official-Precinct-Report.pdf",
     "LEHIGH": "https://www.livevoterturnout.com/ENR/lehighpaenr/13/Precincts_13.csv",
     "LEBANON": "https://www.lebanoncountypa.gov/getmedia/2814004b-ba3a-4a28-b8de-b08595f5059e/2026-General-FINAL-PRECINCT-SUMMARY-WITH-WRITE-INS_2.pdf",
@@ -28,6 +29,7 @@
     "MIFFLIN": "https://mifflincountypa.gov/getmedia/2469c096-4771-4df5-83ec-1472c5d6aefa/2026-November-General-Election-Official-Precinct-Results",
     "MONROE": "https://agencies2.monroecountypa.gov/ElectionResults/Contest?ct=GOVERNOR+AND+LIEUTENANT+GOVERNOR&id=10",
     "MONTGOMERY": "https://assets.montgomerycountypa.gov/files/2026-11/StatementOfVotesCastRPT%206%20%281%29.pdf",
+    "MONTOUR": "https://www.montourcounty.gov/getmedia/4988367e-9ba1-4500-a202-6fa93ddf668a/Official-Results-Precinct-Summary-03-November-2026.pdf",
     "NORTHAMPTON": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/GE26%20Precinct%20Level%20Summary%20Results_2938.pdf",
     "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
     "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
@@ -797,6 +799,33 @@
       },
       "source_status": "county_marked_official"
     },
+    "JUNIATA": {
+      "precincts_with_district_races": 18,
+      "matched_precincts": 18,
+      "rows": 160,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 1934,
+          "REP": 6275,
+          "WRI": 11
+        },
+        "State Senate 30": {
+          "DEM": 1816,
+          "REP": 6394,
+          "WRI": 11
+        },
+        "State House 86": {
+          "DEM": 1418,
+          "REP": 4799,
+          "WRI": 28
+        },
+        "State House 85": {
+          "REP": 1761,
+          "WRI": 50
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "LAWRENCE": {
       "precincts_with_district_races": 74,
       "matched_precincts": 67,
@@ -1141,6 +1170,24 @@
           "DEM": 16017,
           "REP": 15751,
           "WRI": 29
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "MONTOUR": {
+      "precincts_with_district_races": 15,
+      "matched_precincts": 15,
+      "rows": 90,
+      "contests": {
+        "U.S. House 9": {
+          "DEM": 3205,
+          "REP": 3779,
+          "WRI": 9
+        },
+        "State House 108": {
+          "DEM": 3057,
+          "REP": 3900,
+          "WRI": 18
         }
       },
       "source_status": "county_marked_official"
