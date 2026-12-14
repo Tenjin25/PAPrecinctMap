@@ -14,6 +14,8 @@
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
+    "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
+    "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
@@ -1674,6 +1676,50 @@
         "DEM": 72944,
         "REP": 40297,
         "LIB": 2050
+      },
+      "source_status": "county_marked_official"
+    },
+    "ELK": {
+      "precincts": 29,
+      "matched_precincts": 27,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "JAY TWP",
+          "normalized": "JAY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SPRING CREEK TWP",
+          "normalized": "SPRING CREEK",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 4291,
+        "REP": 7184,
+        "LIB": 210
+      },
+      "source_status": "county_marked_official"
+    },
+    "GREENE": {
+      "precincts": 42,
+      "matched_precincts": 40,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Dunkard Township #1",
+          "normalized": "DUNKARD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dunkard Township #2",
+          "normalized": "DUNKARD 2",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 4578,
+        "REP": 6176,
+        "LIB": 243
       },
       "source_status": "county_marked_official"
     },
@@ -4084,11 +4130,9 @@
     "COLUMBIA",
     "CUMBERLAND",
     "DELAWARE",
-    "ELK",
     "FAYETTE",
     "FOREST",
     "FULTON",
-    "GREENE",
     "JEFFERSON",
     "JUNIATA",
     "LACKAWANNA",

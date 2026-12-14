@@ -13,6 +13,8 @@
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
+    "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
+    "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
@@ -602,6 +604,47 @@
         "State House 105": {
           "DEM": 21858,
           "WRI": 1272
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "ELK": {
+      "precincts_with_district_races": 29,
+      "matched_precincts": 27,
+      "rows": 174,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 3632,
+          "REP": 8056,
+          "WRI": 17
+        },
+        "State House 75": {
+          "DEM": 3332,
+          "REP": 8361,
+          "WRI": 14
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "GREENE": {
+      "precincts_with_district_races": 42,
+      "matched_precincts": 40,
+      "rows": 378,
+      "contests": {
+        "U.S. House 14": {
+          "DEM": 4129,
+          "REP": 6763,
+          "WRI": 22
+        },
+        "State Senate 46": {
+          "REP": 6562,
+          "IND": 3897,
+          "WRI": 105
+        },
+        "State House 50": {
+          "DEM": 3401,
+          "REP": 7495,
+          "WRI": 39
         }
       },
       "source_status": "county_marked_official"

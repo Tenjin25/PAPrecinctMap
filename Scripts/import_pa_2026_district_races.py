@@ -26,6 +26,8 @@ from pa_2026_bedford import read_bedford
 from pa_2026_blair import read_blair
 from pa_2026_huntingdon import read_huntingdon
 from pa_2026_cambria import read_cambria
+from pa_2026_elk import read_elk
+from pa_2026_greene import read_greene
 from pa_2026_clarity import read_clarity
 from pa_2026_crawford import read_crawford
 from pa_2026_erie import read_erie
@@ -354,7 +356,7 @@ def erie() -> dict[str, list[dict]]:
 
 
 def table_county(county: str) -> dict[str, list[dict]]:
-    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_greene() if county == "GREENE" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     return {precinct: [row for (office, _), candidates in contests.items() if office != "Governor" for row in candidates]
             for precinct, contests in source.items()}
 
@@ -365,7 +367,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CRAWFORD", "HUNTINGDON", "LEHIGH", "MONTGOMERY", "VENANGO", "WESTMORELAND", "YORK"} else philadelphia() if county == "PHILADELPHIA" else bucks() if county == "BUCKS" else dauphin() if county == "DAUPHIN" else erie() if county == "ERIE" else snyder() if county == "SNYDER" else washington() if county == "WASHINGTON" else monroe() if county == "MONROE" else lycoming(path) if county == "LYCOMING" else susquehanna(path) if county == "SUSQUEHANNA" else electionware(path, county)
+        precincts = table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CRAWFORD", "ELK", "GREENE", "HUNTINGDON", "LEHIGH", "MONTGOMERY", "VENANGO", "WESTMORELAND", "YORK"} else philadelphia() if county == "PHILADELPHIA" else bucks() if county == "BUCKS" else dauphin() if county == "DAUPHIN" else erie() if county == "ERIE" else snyder() if county == "SNYDER" else washington() if county == "WASHINGTON" else monroe() if county == "MONROE" else lycoming(path) if county == "LYCOMING" else susquehanna(path) if county == "SUSQUEHANNA" else electionware(path, county)
         target_by_name = {}
         for name in precincts:
             target_by_name[name] = match_targets(index, county, name)
