@@ -13,6 +13,7 @@
     "CAMBRIA": "https://results.enr.clarityelections.com/PA/Cambria/127572/386147/reports/detailtxt.zip",
     "CENTRE": "https://centrecountypa.gov/DocumentCenter/View/45244/Final-Official-Precinct-Results",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
+    "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
@@ -33,6 +34,7 @@
     "MONTOUR": "https://www.montourcounty.gov/getmedia/4988367e-9ba1-4500-a202-6fa93ddf668a/Official-Results-Precinct-Summary-03-November-2026.pdf",
     "NORTHAMPTON": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/GE26%20Precinct%20Level%20Summary%20Results_2938.pdf",
     "PHILADELPHIA": "https://vote.phila.gov/media/26_General_Totals.xlsx",
+    "PERRY": "https://perryco.org/wp-content/uploads/2026/11/Official-Precinct-by-Precinct-Report.pdf",
     "POTTER": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210",
     "SUSQUEHANNA": "https://susqco.com/getmedia/d90196d5-9afb-4774-a131-fad9b0bd961b/2026-General-Official-Precinct-Report.pdf",
     "TIOGA": "https://www.tiogacountypa.us/getmedia/89deb223-31ad-4a42-a464-e27b6b77eef0/2026-November-Official-Results.pdf",
@@ -1530,6 +1532,88 @@
         "DEM": 165916,
         "REP": 76120,
         "LIB": 2552
+      },
+      "source_status": "county_marked_official"
+    },
+    "CLEARFIELD": {
+      "precincts": 63,
+      "matched_precincts": 49,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "DUBOIS CITY - 1ST PRECINCT",
+          "normalized": "DUBOIS CITY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - 2ND PRECINCT",
+          "normalized": "DUBOIS CITY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - 3RD PRECINCT",
+          "normalized": "DUBOIS CITY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - CLEAR RUN",
+          "normalized": "DUBOIS CITY CLEAR RUN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - OKLAHOMA",
+          "normalized": "DUBOIS CITY OKLAHOMA",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - SABULA",
+          "normalized": "DUBOIS CITY SABULA",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - TREASURE LAKE",
+          "normalized": "DUBOIS CITY TREASURE LAKE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DUBOIS CITY - WEST SANDY",
+          "normalized": "DUBOIS CITY WEST SANDY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BECCARIA TOWNSHIP",
+          "normalized": "BECCARIA",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COOPER TOWNSHIP",
+          "normalized": "COOPER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LAWRENCE TOWNSHIP - GOLDEN ROD",
+          "normalized": "LAWRENCE GOLDEN ROD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LAWRENCE TOWNSHIP - HYDE",
+          "normalized": "LAWRENCE HYDE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MORRIS TOWNSHIP",
+          "normalized": "MORRIS",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "WOODWARD TOWNSHIP",
+          "normalized": "WOODWARD",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 9247,
+        "REP": 17242,
+        "LIB": 474
       },
       "source_status": "county_marked_official"
     },
@@ -3576,6 +3660,38 @@
       },
       "source_status": "county_archive_without_explicit_certification_label"
     },
+    "PERRY": {
+      "precincts": 31,
+      "matched_precincts": 27,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "DUNCANNON BOROUGH",
+          "normalized": "DUNCANNON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MADISON TOWNSHIP",
+          "normalized": "MADISON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NEWPORT BOROUGH",
+          "normalized": "NEWPORT",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SANDY HILL DISTRICT",
+          "normalized": "SANDY HILL DISTRICT",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 6425,
+        "REP": 11116,
+        "LIB": 407
+      },
+      "source_status": "county_marked_official"
+    },
     "POTTER": {
       "precincts": 32,
       "matched_precincts": 28,
@@ -4238,7 +4354,6 @@
     "CAMERON",
     "CARBON",
     "CLARION",
-    "CLEARFIELD",
     "CLINTON",
     "COLUMBIA",
     "CUMBERLAND",
@@ -4252,7 +4367,6 @@
     "LUZERNE",
     "MCKEAN",
     "NORTHUMBERLAND",
-    "PERRY",
     "PIKE",
     "SCHUYLKILL",
     "SULLIVAN",
