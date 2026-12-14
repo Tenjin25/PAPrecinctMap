@@ -373,6 +373,7 @@
         "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
         "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
         "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
+        "FAYETTE": "https://results.enr.clarityelections.com/PA/Fayette/127583/387448/reports/detailtxt.zip",
         "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
         "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
         "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
@@ -396,17 +397,18 @@
         "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
         "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
         "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
+        "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
         "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
         "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
       },
       "output": "data/Openelections/2026/20261103__pa__general__precinct_county_official.csv",
-      "rows": 21363,
-      "counties": 42,
-      "precincts": 7121,
-      "matched_precincts": 6374,
+      "rows": 21660,
+      "counties": 44,
+      "precincts": 7220,
+      "matched_precincts": 6433,
       "audit": "data/pa_2026_county_precinct_audit.json",
       "district_race_output": "data/Openelections/2026/20261103__pa__general__district_races_county_official.csv",
-      "district_race_rows": 44749,
+      "district_race_rows": 45352,
       "district_race_audit": "data/pa_2026_district_races_audit.json"
     }
   ]

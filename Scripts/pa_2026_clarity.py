@@ -11,7 +11,7 @@ from zipfile import ZipFile
 
 
 BASE = Path(__file__).resolve().parents[1] / "data/source_reports/2026_general"
-EXPECTED_PRECINCTS = {"ALLEGHENY": 1327, "YORK": 162}
+EXPECTED_PRECINCTS = {"ALLEGHENY": 1327, "FAYETTE": 66, "YORK": 162}
 
 
 def contest_key(label: str) -> tuple[str, str] | None:
@@ -32,6 +32,8 @@ def contest_key(label: str) -> tuple[str, str] | None:
 
 
 def cells(line: str) -> list[str]:
+    if line.startswith("South Connellsville Borough - 66-01"):
+        return [line[:35]] + cells(line[35:])
     if len(line) % 30:
         raise ValueError(f"Clarity report has unexpected row width: {len(line)}")
     return [line[i:i + 30].strip() for i in range(0, len(line), 30)]

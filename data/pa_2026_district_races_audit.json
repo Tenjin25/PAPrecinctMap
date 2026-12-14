@@ -18,6 +18,7 @@
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
+    "FAYETTE": "https://results.enr.clarityelections.com/PA/Fayette/127583/387448/reports/detailtxt.zip",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
@@ -41,6 +42,7 @@
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
+    "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
@@ -737,6 +739,32 @@
           "DEM": 18327,
           "REP": 9633,
           "WRI": 54
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "FAYETTE": {
+      "precincts_with_district_races": 66,
+      "matched_precincts": 26,
+      "rows": 447,
+      "contests": {
+        "U.S. House 14": {
+          "DEM": 16168,
+          "REP": 22980,
+          "WRI": 68
+        },
+        "State Senate 32": {
+          "DEM": 14706,
+          "REP": 24402,
+          "WRI": 90
+        },
+        "State House 52": {
+          "REP": 14885,
+          "WRI": 1023
+        },
+        "State House 51": {
+          "REP": 13434,
+          "WRI": 1269
         }
       },
       "source_status": "county_marked_official"
@@ -1611,6 +1639,24 @@
           "DEM": 3545,
           "REP": 7473,
           "WRI": 24
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "WARREN": {
+      "precincts_with_district_races": 33,
+      "matched_precincts": 33,
+      "rows": 156,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 4790,
+          "REP": 9035,
+          "WRI": 7
+        },
+        "State House 65": {
+          "DEM": 4755,
+          "REP": 8940,
+          "WRI": 44
         }
       },
       "source_status": "county_marked_official"

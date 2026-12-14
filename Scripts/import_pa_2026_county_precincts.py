@@ -40,6 +40,7 @@ from pa_2026_montour_juniata import read_juniata, read_montour
 from pa_2026_tioga import read_tioga
 from pa_2026_perry import read_perry
 from pa_2026_clearfield import read_clearfield
+from pa_2026_warren import read_warren
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,6 +66,7 @@ SOURCES = {
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
+    "FAYETTE": "https://results.enr.clarityelections.com/PA/Fayette/127583/387448/reports/detailtxt.zip",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
@@ -88,10 +90,17 @@ SOURCES = {
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
+    "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
 }
 FIELDNAMES = ["county", "precinct", "office", "district", "party", "candidate", "votes", "election_day", "mail", "provisional"]
+FAYETTE_SAFE_MUNICIPALITIES = {
+    "BELLE VERNON", "BULLSKIN", "DAWSON", "EVERSON", "FAIRCHANCE", "FAYETTE",
+    "FRANKLIN", "HENRY CLAY", "LOWER TYRONE", "MARKLEYSBURG", "NEWELL",
+    "OHIOPYLE", "PERRYOPOLIS", "POINT MARION", "SMITHFIELD",
+    "SOUTH CONNELLSVILLE", "SOUTH UNION", "SPRINGFIELD", "STEWART", "VANDERBILT",
+}
 CRAWFORD_EXACT = {
     "MEADVILLE 1-1": "CRAWFORD - 039210",
     "MEADVILLE 1-2": "CRAWFORD - 039220",
@@ -206,6 +215,9 @@ def source_norm(county: str, name: str) -> str:
         value = re.sub(r"^(KISKIMINETAS TWP)-(HORRELL|SPRING CHURCH|ORCHARD HILLS NORTH|ORCHARD HILLS SOUTH)$",
                        lambda m: f"{m[1]} VTD " + m[2].replace("ORCHARD HILLS", "ORCH.HILLS-"), value)
         value = value.replace("SOUTHERN #", "SOUTHERN ")
+    if county == "FAYETTE":
+        value = re.sub(r"\s*-?\s*\d{2}-\d{2}$", "", value)
+        value = re.sub(r"^(BROWNSVILLE BOROUGH|CONNELLSVILLE CITY|UNIONTOWN CITY) (\d+)$", lambda m: f"{m[1].split()[0]} WD {m[2]}", value)
     if county == "ALLEGHENY":
         for short, full in {"BR": "BORO", "TP": "TWP", "HL": "HILLS", "PK": "PARK", "HTS": "HEIGHTS", "VILL": "VILLAGE", "UP": "UPPER"}.items():
             value = re.sub(rf"\b{short}\b", full, value)
@@ -303,6 +315,18 @@ def geometry_index() -> dict[str, dict[str, list[str]]]:
 
 def match_targets(index: dict[str, dict[str, list[str]]], county: str, name: str) -> list[str]:
     """Return a unique geometry target only when source and map identify the same precinct."""
+    if county == "WARREN":
+        if name == "SUGAR GROVE BORO":
+            return index[county].get("SUGAR GROVE|", [])
+        if name.startswith("WARREN "):
+            ward = name.removeprefix("WARREN ").replace("SOUTHEAST", "SOUTH EAST")
+            return index[county].get("WARREN WD " + ward, [])
+    if county == "FAYETTE":
+        municipality = re.sub(r"\s*-?\s*\d{2}-\d{2}$", "", name.upper())
+        municipality = re.sub(r"\s+\d+$", "", municipality)
+        municipality = re.sub(r"\b(TOWNSHIP|TWP|BOROUGH|BORO|CITY|WD|DIST)\b", "", municipality).strip()
+        if municipality not in FAYETTE_SAFE_MUNICIPALITIES:
+            return []
     if county == "CLEARFIELD":
         if name == "BURNSIDE BOROUGH":
             return index[county].get("BURNSIDE|", [])
@@ -576,7 +600,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "FAYETTE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -593,7 +617,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CRAWFORD", "ELK", "GREENE", "HUNTINGDON", "JUNIATA", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CRAWFORD", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JUNIATA", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)

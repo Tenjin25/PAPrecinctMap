@@ -19,6 +19,7 @@
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
     "ERIE": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/049083_2026_general_election_results_by_precinct.xlsx",
+    "FAYETTE": "https://results.enr.clarityelections.com/PA/Fayette/127583/387448/reports/detailtxt.zip",
     "FRANKLIN": "https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf",
     "HUNTINGDON": "https://www.huntingdoncountypa.gov/getmedia/6a63a8a6-f077-4dbe-90c8-71f8df50c6ae/2026-FINAL-Precinct-Summary.pdf",
     "INDIANA": "https://www.indianacountypa.gov/wp-content/uploads/2026-GENERAL-PRECINCT-SUMMARY.pdf",
@@ -42,6 +43,7 @@
     "SNYDER": "https://www.snydercounty.org/wp-content/uploads/2026/11/Official-Precinct-Summary.pdf",
     "WASHINGTON": "https://cms.washingtoncopa.gov/uploads/2026_Election_Precinct_Summary_Official_d9293c21ae.pdf",
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
+    "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
     "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
@@ -1952,6 +1954,218 @@
         "DEM": 58498,
         "REP": 35539,
         "LIB": 1293
+      },
+      "source_status": "county_marked_official"
+    },
+    "FAYETTE": {
+      "precincts": 66,
+      "matched_precincts": 26,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Brownsville Township - 04-01",
+          "normalized": "BROWNSVILLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Brownsville Borough 1 - 06-01",
+          "normalized": "BROWNSVILLE WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Brownsville Borough 2 - 06-02",
+          "normalized": "BROWNSVILLE WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Connellsville City 1- 10-01",
+          "normalized": "CONNELLSVILLE WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Connellsville City 2- 10-02",
+          "normalized": "CONNELLSVILLE WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Connellsville City 3- 10-03",
+          "normalized": "CONNELLSVILLE WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Connellsville Township - 12-01",
+          "normalized": "CONNELLSVILLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dunbar Township 1 - 16-01",
+          "normalized": "DUNBAR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dunbar Township 2 - 16-02",
+          "normalized": "DUNBAR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dunbar  Borough - 18-01",
+          "normalized": "DUNBAR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Georges Township 1 - 28-01",
+          "normalized": "GEORGES 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Georges Township 2 - 28-02",
+          "normalized": "GEORGES 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Georges Township 3 - 28-03",
+          "normalized": "GEORGES 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "German Township 1 - 30-01",
+          "normalized": "GERMAN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "German Township 2 - 30-02",
+          "normalized": "GERMAN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jefferson Township - 34-01",
+          "normalized": "JEFFERSON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Luzerne Township 1 - 38-01",
+          "normalized": "LUZERNE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Luzerne Township 2 - 38-02",
+          "normalized": "LUZERNE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Luzerne Township 3 - 38-03",
+          "normalized": "LUZERNE 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Masontown Borough - 42-01",
+          "normalized": "MASONTOWN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Menallen Township 1 - 44-01",
+          "normalized": "MENALLEN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Menallen Township 2 - 44-02",
+          "normalized": "MENALLEN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nicholson Township - 48-01",
+          "normalized": "NICHOLSON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "North Union Township 1 - 50-01",
+          "normalized": "NORTH UNION 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "North Union Township 2 - 50-02",
+          "normalized": "NORTH UNION 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "North Union Township 3 - 50-03",
+          "normalized": "NORTH UNION 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "North Union Township 4 - 50-04",
+          "normalized": "NORTH UNION 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Perry Township - 54-01",
+          "normalized": "PERRY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Redstone Township 1 - 60-01",
+          "normalized": "REDSTONE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Redstone Township 2 - 60-02",
+          "normalized": "REDSTONE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Saltlick Township - 62-01",
+          "normalized": "SALTLICK",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Springhill Township - 72-01",
+          "normalized": "SPRINGHILL",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Uniontown City 1 - 76-01",
+          "normalized": "UNIONTOWN WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Uniontown City 2 - 76-02",
+          "normalized": "UNIONTOWN WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Uniontown City 3 - 76-03",
+          "normalized": "UNIONTOWN WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Uniontown City 4 - 76-04",
+          "normalized": "UNIONTOWN WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Uniontown City 5 - 76-05",
+          "normalized": "UNIONTOWN WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Upper Tyrone Township - 78-01",
+          "normalized": "UPPER TYRONE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Washington Township - 82-01",
+          "normalized": "WASHINGTON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wharton Township - 84-01",
+          "normalized": "WHARTON",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 17300,
+        "REP": 21476,
+        "LIB": 501
       },
       "source_status": "county_marked_official"
     },
@@ -4248,6 +4462,17 @@
       },
       "source_status": "county_marked_official"
     },
+    "WARREN": {
+      "precincts": 33,
+      "matched_precincts": 33,
+      "unmatched_precincts": [],
+      "votes_by_party": {
+        "DEM": 5390,
+        "REP": 8231,
+        "LIB": 237
+      },
+      "source_status": "county_marked_official"
+    },
     "WESTMORELAND": {
       "precincts": 306,
       "matched_precincts": 297,
@@ -4358,7 +4583,6 @@
     "COLUMBIA",
     "CUMBERLAND",
     "DELAWARE",
-    "FAYETTE",
     "FOREST",
     "FULTON",
     "JEFFERSON",
@@ -4371,7 +4595,6 @@
     "SCHUYLKILL",
     "SULLIVAN",
     "UNION",
-    "WARREN",
     "WAYNE",
     "WYOMING"
   ]
