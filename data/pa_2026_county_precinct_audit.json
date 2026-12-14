@@ -11,6 +11,7 @@
     "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CAMBRIA": "https://results.enr.clarityelections.com/PA/Cambria/127572/386147/reports/detailtxt.zip",
+    "CENTRE": "https://centrecountypa.gov/DocumentCenter/View/45244/Final-Official-Precinct-Results",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
@@ -1167,6 +1168,58 @@
         "DEM": 20582,
         "REP": 27082,
         "LIB": 806
+      },
+      "source_status": "county_marked_official"
+    },
+    "CENTRE": {
+      "precincts": 87,
+      "matched_precincts": 79,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "RUSH NORTH CENTRAL",
+          "normalized": "RUSH NORTH CENTRAL",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "HALFMOON PROPER",
+          "normalized": "HALFMOON PROPER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SPRING EAST",
+          "normalized": "SPRING EAST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SPRING SOUTHWEST",
+          "normalized": "SPRING SOUTHWEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FERGUSON NORTH 3",
+          "normalized": "FERGUSON NORTH 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FERGUSON WEST CENTRAL",
+          "normalized": "FERGUSON WEST CENTRAL",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "HALFMOON EAST CENTRAL",
+          "normalized": "HALFMOON EAST CENTRAL",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FERGUSON NORTH CENTRAL",
+          "normalized": "FERGUSON NORTH CENTRAL",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 34580,
+        "REP": 21680,
+        "LIB": 801
       },
       "source_status": "county_marked_official"
     },
@@ -4123,7 +4176,6 @@
     "BUTLER",
     "CAMERON",
     "CARBON",
-    "CENTRE",
     "CLARION",
     "CLEARFIELD",
     "CLINTON",

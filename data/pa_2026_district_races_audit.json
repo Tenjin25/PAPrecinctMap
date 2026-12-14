@@ -10,6 +10,7 @@
     "BLAIR": "https://www.blaircountypa.gov/getmedia/e75d66fc-f7d6-481c-98bf-ebb70c525873/Official-Precinct-Summary-Results-Report.pdf",
     "BUCKS": "https://www.buckscounty.gov/DocumentCenter/View/29341/2026-General-Election-Certified-Returns---Precinct-Totals-PDF?bidId=",
     "CAMBRIA": "https://results.enr.clarityelections.com/PA/Cambria/127572/386147/reports/detailtxt.zip",
+    "CENTRE": "https://centrecountypa.gov/DocumentCenter/View/45244/Final-Official-Precinct-Results",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
@@ -469,6 +470,34 @@
           "DEM": 13346,
           "REP": 9348,
           "WRI": 157
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "CENTRE": {
+      "precincts_with_district_races": 87,
+      "matched_precincts": 79,
+      "rows": 522,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 32634,
+          "REP": 24582,
+          "WRI": 68
+        },
+        "State House 171": {
+          "DEM": 5438,
+          "REP": 8335,
+          "WRI": 18
+        },
+        "State House 82": {
+          "DEM": 13224,
+          "REP": 8085,
+          "WRI": 21
+        },
+        "State House 77": {
+          "DEM": 14854,
+          "REP": 7104,
+          "WRI": 27
         }
       },
       "source_status": "county_marked_official"
