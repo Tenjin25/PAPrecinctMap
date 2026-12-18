@@ -15,6 +15,7 @@
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
+    "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
@@ -1653,6 +1654,173 @@
         "DEM": 11374,
         "REP": 17186,
         "LIB": 476
+      },
+      "source_status": "county_marked_official"
+    },
+    "CUMBERLAND": {
+      "precincts": 118,
+      "matched_precincts": 87,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "EAST PENNSBORO 1",
+          "normalized": "EAST PENNSBORO 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 2",
+          "normalized": "EAST PENNSBORO 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 3",
+          "normalized": "EAST PENNSBORO 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 4",
+          "normalized": "EAST PENNSBORO 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 5",
+          "normalized": "EAST PENNSBORO 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 6",
+          "normalized": "EAST PENNSBORO 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 7",
+          "normalized": "EAST PENNSBORO 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 8",
+          "normalized": "EAST PENNSBORO 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 9",
+          "normalized": "EAST PENNSBORO 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST PENNSBORO 10",
+          "normalized": "EAST PENNSBORO 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LOWER ALLEN 1 ANNEX",
+          "normalized": "LOWER ALLEN 1 ANNEX",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 1",
+          "normalized": "SILVER SPRING 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 3",
+          "normalized": "SILVER SPRING 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 4",
+          "normalized": "SILVER SPRING 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 5",
+          "normalized": "SILVER SPRING 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 6",
+          "normalized": "SILVER SPRING 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 7",
+          "normalized": "SILVER SPRING 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 8",
+          "normalized": "SILVER SPRING 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SILVER SPRING 9",
+          "normalized": "SILVER SPRING 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SOUTH MIDDLETON 4",
+          "normalized": "SOUTH MIDDLETON 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SOUTH MIDDLETON 5",
+          "normalized": "SOUTH MIDDLETON 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SOUTH MIDDLETON 6",
+          "normalized": "SOUTH MIDDLETON 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SOUTH MIDDLETON 7",
+          "normalized": "SOUTH MIDDLETON 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SOUTH MIDDLETON 8",
+          "normalized": "SOUTH MIDDLETON 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SOUTH MIDDLETON 9",
+          "normalized": "SOUTH MIDDLETON 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER ALLEN 5",
+          "normalized": "UPPER ALLEN 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER ALLEN 6",
+          "normalized": "UPPER ALLEN 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER ALLEN 7",
+          "normalized": "UPPER ALLEN 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER ALLEN 8",
+          "normalized": "UPPER ALLEN 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER ALLEN 9",
+          "normalized": "UPPER ALLEN 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER ALLEN 10",
+          "normalized": "UPPER ALLEN 10",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 64917,
+        "REP": 47976,
+        "LIB": 2102
       },
       "source_status": "county_marked_official"
     },
@@ -4581,7 +4749,6 @@
     "CLARION",
     "CLINTON",
     "COLUMBIA",
-    "CUMBERLAND",
     "DELAWARE",
     "FOREST",
     "FULTON",

@@ -14,6 +14,7 @@
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
+    "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
@@ -621,6 +622,54 @@
           "DEM": 1069,
           "REP": 2324,
           "WRI": 4
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "CUMBERLAND": {
+      "precincts_with_district_races": 118,
+      "matched_precincts": 87,
+      "rows": 969,
+      "contests": {
+        "U.S. House 10": {
+          "DEM": 58858,
+          "REP": 49618,
+          "WRI": 265
+        },
+        "State House 103": {
+          "DEM": 9540,
+          "REP": 6969,
+          "WRI": 41
+        },
+        "State Senate 34": {
+          "DEM": 41372,
+          "REP": 44581,
+          "WRI": 119
+        },
+        "State House 199": {
+          "DEM": 12564,
+          "REP": 13972,
+          "WRI": 61
+        },
+        "State House 193": {
+          "DEM": 3739,
+          "REP": 5485,
+          "WRI": 10
+        },
+        "State House 88": {
+          "DEM": 17431,
+          "REP": 13200,
+          "WRI": 70
+        },
+        "U.S. House 13": {
+          "DEM": 2998,
+          "REP": 4997,
+          "WRI": 12
+        },
+        "State House 87": {
+          "DEM": 15124,
+          "REP": 17982,
+          "WRI": 37
         }
       },
       "source_status": "county_marked_official"
