@@ -370,6 +370,7 @@
         "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
         "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
         "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
+        "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
         "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
         "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
         "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
@@ -403,13 +404,13 @@
         "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
       },
       "output": "data/Openelections/2026/20261103__pa__general__precinct_county_official.csv",
-      "rows": 22014,
-      "counties": 45,
-      "precincts": 7338,
-      "matched_precincts": 6520,
+      "rows": 22737,
+      "counties": 46,
+      "precincts": 7579,
+      "matched_precincts": 6724,
       "audit": "data/pa_2026_county_precinct_audit.json",
       "district_race_output": "data/Openelections/2026/20261103__pa__general__district_races_county_official.csv",
-      "district_race_rows": 46321,
+      "district_race_rows": 48185,
       "district_race_audit": "data/pa_2026_district_races_audit.json"
     }
   ]

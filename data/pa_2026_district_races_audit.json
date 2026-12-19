@@ -15,6 +15,7 @@
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
+    "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
@@ -631,20 +632,20 @@
       "matched_precincts": 87,
       "rows": 969,
       "contests": {
-        "U.S. House 10": {
-          "DEM": 58858,
-          "REP": 49618,
-          "WRI": 265
+        "State Senate 34": {
+          "DEM": 41372,
+          "REP": 44581,
+          "WRI": 119
         },
         "State House 103": {
           "DEM": 9540,
           "REP": 6969,
           "WRI": 41
         },
-        "State Senate 34": {
-          "DEM": 41372,
-          "REP": 44581,
-          "WRI": 119
+        "U.S. House 10": {
+          "DEM": 58858,
+          "REP": 49618,
+          "WRI": 265
         },
         "State House 199": {
           "DEM": 12564,
@@ -670,6 +671,75 @@
           "DEM": 15124,
           "REP": 17982,
           "WRI": 37
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "LANCASTER": {
+      "precincts_with_district_races": 241,
+      "matched_precincts": 204,
+      "rows": 1864,
+      "contests": {
+        "U.S. House 11": {
+          "DEM": 101625,
+          "REP": 114651,
+          "WRI": 233
+        },
+        "State House 96": {
+          "DEM": 19411,
+          "REP": 9089,
+          "WRI": 27
+        },
+        "State House 49": {
+          "DEM": 12308,
+          "REP": 4265,
+          "WRI": 23
+        },
+        "State Senate 48": {
+          "DEM": 4245,
+          "REP": 9842,
+          "WRI": 14
+        },
+        "State House 99": {
+          "DEM": 4299,
+          "REP": 11485,
+          "WRI": 31
+        },
+        "State Senate 36": {
+          "DEM": 54579,
+          "REP": 65326,
+          "WRI": 148
+        },
+        "State House 43": {
+          "DEM": 7595,
+          "REP": 13877,
+          "WRI": 21
+        },
+        "State House 100": {
+          "REP": 12575,
+          "INT": 6076,
+          "WRI": 61
+        },
+        "State House 41": {
+          "DEM": 14295,
+          "REP": 14265,
+          "WRI": 21
+        },
+        "State House 98": {
+          "DEM": 9601,
+          "REP": 12941,
+          "INT": 1517,
+          "WRI": 28
+        },
+        "State House 37": {
+          "DEM": 11828,
+          "REP": 19357,
+          "WRI": 25
+        },
+        "State House 97": {
+          "DEM": 13544,
+          "REP": 16898,
+          "WRI": 21
         }
       },
       "source_status": "county_marked_official"

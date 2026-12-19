@@ -42,6 +42,7 @@ from pa_2026_perry import read_perry
 from pa_2026_clearfield import read_clearfield
 from pa_2026_warren import read_warren
 from pa_2026_cumberland import read_cumberland
+from pa_2026_lancaster import read_lancaster
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -64,6 +65,7 @@ SOURCES = {
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
+    "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
@@ -321,6 +323,73 @@ def geometry_index() -> dict[str, dict[str, list[str]]]:
 
 def match_targets(index: dict[str, dict[str, list[str]]], county: str, name: str) -> list[str]:
     """Return a unique geometry target only when source and map identify the same precinct."""
+    if county == "LANCASTER":
+        name = name.split(" ", 1)[1]
+        name = re.sub(r"^City (\d+)(?:-(\d+))?$", lambda m: f"LANCASTER WD {m[1]}" + (f" PCT {m[2]}" if m[2] else ""), name)
+        simple = {
+            "Adamstwn": "ADAMSTOWN", "Christia": "CHRISTIANA", "Mt-ville": "MOUNTVILLE",
+            "Q-ville": "QUARRYVILLE", "Terre HI": "TERRE HILL", "Canarvon": "CAERNARVON TWP",
+            "E Drumor": "EAST DRUMORE TWP", "Eden": "EDEN TWP", "Elizabeth": "ELIZABETH TWP",
+            "LitBrit": "LITTLE BRITAIN TWP", "Strasburg": "STRASBURG TWP",
+        }
+        name = simple.get(name, name)
+        patterns = (
+            (r"Columb-(\d+)", "COLUMBIA WD {}"),
+            (r"Etown (\d+)-(\d+)", "ELIZABETHTOWN WD {} PCT {}"),
+            (r"Etown (\d+)", "ELIZABETHTOWN WD {}"),
+            (r"Eph-(\d+)", "EPHRATA WD {}"),
+            (r"Litz (\d+)-(\d+)", "LITITZ WD {} PCT {}"),
+            (r"Mheim B(\d+)", "MANHEIM WD {}"),
+            (r"Mariet-(\d+)", "MARIETTA WD {}"),
+            (r"Mville-(\d+)", "MILLERSVILLE DIST {}"),
+            (r"Strasbg(\d+)", "STRASBURG WD {}"),
+            (r"E Lamp-(\d+)", "EAST LAMPETER TWP DIST {}"),
+            (r"LncTwp-(\d+)", "LANCASTER TWP DIST {}"),
+            (r"ManTwp-(\d+)", "MANHEIM TWP DIST {}"),
+            (r"ManTw-(\d+)", "MANHEIM TWP DIST {}"),
+            (r"W Dongl-(\d+)", "WEST DONEGAL TWP DIST {}"),
+        )
+        for pattern, template in patterns:
+            if match := re.fullmatch(pattern, name):
+                name = template.format(*match.groups())
+                break
+        directional = {
+            "N": "NORTH", "S": "SOUTH", "W": "WEST", "E": "EAST",
+        }
+        if match := re.fullmatch(r"E Pete-([NSW])", name):
+            name = "EAST PETERSBURG VTD " + directional[match[1]]
+        if match := re.fullmatch(r"MtJoy-(E|Fl|W)", name):
+            name = "MT. JOY WD " + {"E": "EAST", "Fl": "FLORIN", "W": "WEST"}[match[1]]
+        if match := re.fullmatch(r"B-nock-([BM])", name):
+            name = "BRECKNOCK TWP DIST " + {"B": "BOWMANSVILLE", "M": "MUDDY CREEK"}[match[1]]
+        if match := re.fullmatch(r"W Coc-(Rein|Sch)", name):
+            name = "WEST COCALICO TWP VTD " + {"Rein": "REINHOLDS", "Sch": "SCHOENECK"}[match[1]]
+        if match := re.fullmatch(r"E Don-(May|Spr)", name):
+            name = "EAST DONEGAL TWP VTD " + {"May": "MAYTOWN", "Spr": "SPRINGVILLE"}[match[1]]
+        if match := re.fullmatch(r"Eph-(Linc|Murr)", name):
+            name = "EPHRATA TWP DIST " + {"Linc": "LINCOLN", "Murr": "MURRELL"}[match[1]]
+        lancaster_groups = {
+            "Earl": ("EARL TWP DIST ", {"Mdl": "MARTINDALE", "NH": "NEW HOLLAND"}),
+            "E Earl": ("EAST EARL TWP VTD ", {"BB": "BLUE BALL", "TH": "TERRE HILL"}),
+            "W Earl": ("WEST EARL TWP VTD ", {"Er": "EARLVILLE", "Fr": "FARMERSVILLE"}),
+            "E Hemp": ("EAST HEMPFIELD TWP VTD ", {"Bar": "BARRCREST", "Cnt": "CENTERVILLE", "Chr": "CHERRY HILL", "Chs": "CHESTNUT RIDGE", "Fri": "FRIENDLY", "Hmp": "HEMPLAND", "Ind": "INDIAN SPRINGS", "Kng": "KINGS", "Mil": "MILLCREEK", "Pet": "PETERSBURG", "Ple": "PLEASANT VIEW", "Rhr": "ROHRERSTOWN", "Sct": "SCOTLAND"}),
+            "W Hemp": ("WEST HEMPFIELD TWP VTD ", {"Chs": "CHESTNUT HILL", "Frm": "FARMDALE", "Irn": "IRONVILLE", "Slv": "SILVER SPRING", "Oys": "OYSTER POINT", "Hgh": "HIGHLAND PARK", "Sal": "SALUNGA"}),
+            "W Lamp": ("WEST LAMPETER TWP VTD ", {"Lmp": "LAMPETER", "Lyn": "LYNDON", "Wil": "WILLOW ST.", "Loc": "LOCUST", "Mil": "MILLPORT", "Lak": "LAKES"}),
+            "UppLea": ("UPPER LEACOCK TWP DIST ", {"Bar": "BAREVILLE", "Lea": "LEACOCK", "Leo": "LEOLA"}),
+            "Manr": ("MANOR TWP VTD ", {"Bth": "BETHEL", "Ham": "HAMBRIGHT", "Ind": "INDIANTOWN", "Lei": "LEISURE", "New": "NEW MANOR", "Wsh": "WASHINGTON BORO", "WLn": "WEST LANCASTER"}),
+            "MtJy": ("MT. JOY TWP DIST ", {"Mil": "MILTON GROVE", "Fai": "FAIRVIEW", "Clv": "CLOVERLEAF", "Her": "HERSHEY ROAD"}),
+            "Penn": ("PENN TWP DIST ", {"Jun": "JUNCTION", "SPn": "SOUTH PENN", "Pnr": "PENRYN"}),
+            "Prvidn": ("PROVIDENCE TWP VTD ", {"E": "EAST", "W": "WEST"}),
+            "Rapho": ("RAPHO TWP VTD ", {"SH": "SPORTING HILL", "ETI": "ELM TREE ED I", "US": "UNION SQUARE"}),
+            "Rap": ("RAPHO TWP VTD ", {"ETII": "ELM TREE ED II"}),
+            "Sali": ("SALISBURY TWP DIST ", {"Cam": "CAMBRIDGE", "Gap": "GAP", "Wh": "WHITE HORSE"}),
+            "Wwck": ("WARWICK TWP DIST ", {"Bru": "BRUNNERVILLE", "KHi": "KISSEL HILL", "Rth": "ROTHSVILLE", "Wd": "WOODCREST", "Cly": "CLAY NEWPORT", "HMn": "HILLTOP MANOR", "Mil": "MILLPORT", "NwW": "NEWPORT WEST", "Sws": "SOUTHWEST"}),
+        }
+        if "-" in name:
+            prefix, suffix = name.split("-", 1)
+            if prefix in lancaster_groups:
+                base, suffixes = lancaster_groups[prefix]
+                name = base + suffixes[suffix] if suffix in suffixes else name
     if county == "WARREN":
         if name == "SUGAR GROVE BORO":
             return index[county].get("SUGAR GROVE|", [])
@@ -606,7 +675,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "FAYETTE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "FAYETTE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -623,7 +692,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CRAWFORD", "CUMBERLAND", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JUNIATA", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CRAWFORD", "CUMBERLAND", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JUNIATA", "LANCASTER", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)

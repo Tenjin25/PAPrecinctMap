@@ -16,6 +16,7 @@
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
+    "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
     "DAUPHIN": "https://elections.dauphincounty.gov/PreceinctByBallot?key=42&race=GOVERNOR+AND+LT+GOVERNOR",
     "ELK": "https://countyofelkpa.gov/wp-content/uploads/2026M_Precinct.pdf",
     "GREENE": "https://greenecountypa.gov/Elections/Default.aspx?Election=30069&PageLayout=PRECINCTS",
@@ -1821,6 +1822,203 @@
         "DEM": 64917,
         "REP": 47976,
         "LIB": 2102
+      },
+      "source_status": "county_marked_official"
+    },
+    "LANCASTER": {
+      "precincts": 241,
+      "matched_precincts": 204,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "0300 City 3",
+          "normalized": "300 CITY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "0702 City 7-2",
+          "normalized": "702 CITY 7 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "0707 City 7-7",
+          "normalized": "707 CITY 7 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "0708-2 CV",
+          "normalized": "708 2 CV",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "0708-3 LS",
+          "normalized": "708 3 LS",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "2501 N Holld1",
+          "normalized": "2501 NORTH HOLLD1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "2502 N Holld2",
+          "normalized": "2502 NORTH HOLLD2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "2503 N Holld3",
+          "normalized": "2503 NORTH HOLLD3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3201 Clay T-N",
+          "normalized": "3201 CLAY T NORTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3202 Clay T-S",
+          "normalized": "3202 CLAY T SOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3301 E Coc-Smk",
+          "normalized": "3301 EAST COC SMK",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3302 E Coc-Swrt",
+          "normalized": "3302 EAST COC SWRT",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3303 E Coc-Stv",
+          "normalized": "3303 EAST COC STV",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3304 E Coc-Rms",
+          "normalized": "3304 EAST COC RMS",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3803 E Don-MW",
+          "normalized": "3803 EAST DON MW",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "3904 W Dongl-4",
+          "normalized": "3904 WEST DONGL 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "4403 W Earl-No",
+          "normalized": "4403 WEST EARL NO",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "4703 Eph-TRun",
+          "normalized": "4703 EPH TRUN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "4906 E Hemp-Spr",
+          "normalized": "4906 EAST HEMP SPR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "4911 E Hemp-Ldv",
+          "normalized": "4911 EAST HEMP LDV",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5104 E Lamp-4",
+          "normalized": "5104 EAST LAMP 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5105 E Lamp-5",
+          "normalized": "5105 EAST LAMP 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5106 E Lamp-6",
+          "normalized": "5106 EAST LAMP 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5107 E Lamp-7",
+          "normalized": "5107 EAST LAMP 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5108 E Lamp-8",
+          "normalized": "5108 EAST LAMP 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5207 W Lamp-WHi",
+          "normalized": "5207 WEST LAMP WHI",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5720 ManTw-20",
+          "normalized": "5720 MANTW 20",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5721 ManTw-21",
+          "normalized": "5721 MANTW 21",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5722 ManTw-22",
+          "normalized": "5722 MANTW 22",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5723 ManTw-23",
+          "normalized": "5723 MANTW 23",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5807 Manr-Est",
+          "normalized": "5807 MANR EST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5808 Manr-HMi",
+          "normalized": "5808 MANR HMI",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5900 Mart-Mar",
+          "normalized": "5900 MART MAR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "5901 Mart-Hol",
+          "normalized": "5901 MART HOL",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "6300 Peque-WW",
+          "normalized": "6300 PEQUE WW",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "6301 Peque-ND",
+          "normalized": "6301 PEQUE ND",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "6505 Rapho-WC",
+          "normalized": "6505 RAPHO WC",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 111637,
+        "REP": 101640,
+        "LIB": 2979
       },
       "source_status": "county_marked_official"
     },
@@ -4754,7 +4952,6 @@
     "FULTON",
     "JEFFERSON",
     "LACKAWANNA",
-    "LANCASTER",
     "LUZERNE",
     "MCKEAN",
     "NORTHUMBERLAND",
