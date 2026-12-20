@@ -48,7 +48,8 @@
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
     "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
-    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
+    "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/"
   },
   "counties": {
     "ADAMS": {
@@ -4960,6 +4961,73 @@
         "LIB": 2990
       },
       "source_status": "county_marked_official"
+    },
+    "JEFFERSON": {
+      "precincts": 38,
+      "matched_precincts": 27,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Brockway Borough",
+          "normalized": "BROCKWAY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Falls Creek Borough 2",
+          "normalized": "FALLS CREEK 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Oliver Township",
+          "normalized": "OLIVER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Perry Township",
+          "normalized": "PERRY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Punxsutawney Borough 1",
+          "normalized": "PUNXSUTAWNEY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Punxsutawney Borough 2",
+          "normalized": "PUNXSUTAWNEY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Punxsutawney Borough 3",
+          "normalized": "PUNXSUTAWNEY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Reynoldsville Borough",
+          "normalized": "REYNOLDSVILLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Washington Township",
+          "normalized": "WASHINGTON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Winslow Township",
+          "normalized": "WINSLOW",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Young Township",
+          "normalized": "YOUNG",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 4722,
+        "REP": 10073,
+        "LIB": 287
+      },
+      "source_status": "county_marked_official"
     }
   },
   "counties_without_verified_precinct_report": [
@@ -4972,7 +5040,6 @@
     "DELAWARE",
     "FOREST",
     "FULTON",
-    "JEFFERSON",
     "LACKAWANNA",
     "LUZERNE",
     "MCKEAN",

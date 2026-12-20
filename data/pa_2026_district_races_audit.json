@@ -47,7 +47,8 @@
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
     "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
-    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
+    "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/"
   },
   "counties": {
     "ADAMS": {
@@ -1896,6 +1897,29 @@
           "DEM": 11296,
           "REP": 4871,
           "WRI": 62
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "JEFFERSON": {
+      "precincts_with_district_races": 38,
+      "matched_precincts": 27,
+      "rows": 228,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 3782,
+          "REP": 11322,
+          "WRI": 29
+        },
+        "State House 66": {
+          "DEM": 3792,
+          "REP": 11293,
+          "WRI": 15
+        },
+        "State House 75": {
+          "DEM": 4,
+          "REP": 9,
+          "WRI": 0
         }
       },
       "source_status": "county_marked_official"
