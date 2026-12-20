@@ -43,6 +43,7 @@ from pa_2026_clearfield import read_clearfield
 from pa_2026_warren import read_warren
 from pa_2026_cumberland import read_cumberland
 from pa_2026_lancaster import read_lancaster
+from pa_2026_clinton import read_clinton
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,6 +64,7 @@ SOURCES = {
     "CENTRE": "https://centrecountypa.gov/DocumentCenter/View/45244/Final-Official-Precinct-Results",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
+    "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
@@ -323,6 +325,12 @@ def geometry_index() -> dict[str, dict[str, list[str]]]:
 
 def match_targets(index: dict[str, dict[str, list[str]]], county: str, name: str) -> list[str]:
     """Return a unique geometry target only when source and map identify the same precinct."""
+    if county == "CLINTON":
+        if name == "BEECH CREEK BOROUGH":
+            return index[county].get("BEECH CREEK|", [])
+        name = re.sub(r"^LOCK HAVEN (FIRST|SECOND|THIRD|FOURTH|FIFTH) WARD$",
+                      lambda m: "LOCK HAVEN WD " + {"FIRST": "1", "SECOND": "2", "THIRD": "3", "FOURTH": "4", "FIFTH": "5"}[m[1]], name)
+        name = re.sub(r"^PINE CREEK TOWNSHIP (I|II)$", lambda m: "PINE CREEK TWP VTD " + {"I": "1", "II": "2"}[m[1]], name)
     if county == "LANCASTER":
         name = name.split(" ", 1)[1]
         name = re.sub(r"^City (\d+)(?:-(\d+))?$", lambda m: f"LANCASTER WD {m[1]}" + (f" PCT {m[2]}" if m[2] else ""), name)
@@ -675,7 +683,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "FAYETTE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_clinton() if county == "CLINTON" else read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "FAYETTE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -692,7 +700,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CRAWFORD", "CUMBERLAND", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JUNIATA", "LANCASTER", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CLINTON", "CRAWFORD", "CUMBERLAND", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JUNIATA", "LANCASTER", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)

@@ -13,6 +13,7 @@
     "CENTRE": "https://centrecountypa.gov/DocumentCenter/View/45244/Final-Official-Precinct-Results",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
+    "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
@@ -594,6 +595,24 @@
       },
       "source_status": "county_marked_official"
     },
+    "CLINTON": {
+      "precincts_with_district_races": 33,
+      "matched_precincts": 31,
+      "rows": 198,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 4496,
+          "REP": 8155,
+          "WRI": 25
+        },
+        "State House 76": {
+          "DEM": 4917,
+          "REP": 7735,
+          "WRI": 31
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "CRAWFORD": {
       "precincts_with_district_races": 61,
       "matched_precincts": 56,
@@ -632,11 +651,6 @@
       "matched_precincts": 87,
       "rows": 969,
       "contests": {
-        "State Senate 34": {
-          "DEM": 41372,
-          "REP": 44581,
-          "WRI": 119
-        },
         "State House 103": {
           "DEM": 9540,
           "REP": 6969,
@@ -646,6 +660,11 @@
           "DEM": 58858,
           "REP": 49618,
           "WRI": 265
+        },
+        "State Senate 34": {
+          "DEM": 41372,
+          "REP": 44581,
+          "WRI": 119
         },
         "State House 199": {
           "DEM": 12564,

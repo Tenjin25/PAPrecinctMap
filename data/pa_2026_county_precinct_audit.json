@@ -14,6 +14,7 @@
     "CENTRE": "https://centrecountypa.gov/DocumentCenter/View/45244/Final-Official-Precinct-Results",
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
+    "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
@@ -1618,6 +1619,28 @@
         "DEM": 9247,
         "REP": 17242,
         "LIB": 474
+      },
+      "source_status": "county_marked_official"
+    },
+    "CLINTON": {
+      "precincts": 33,
+      "matched_precincts": 31,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "NOYES TOWNSHIP",
+          "normalized": "NOYES",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RENOVO BOROUGH",
+          "normalized": "RENOVO",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 5127,
+        "REP": 7387,
+        "LIB": 173
       },
       "source_status": "county_marked_official"
     },
@@ -4945,7 +4968,6 @@
     "CAMERON",
     "CARBON",
     "CLARION",
-    "CLINTON",
     "COLUMBIA",
     "DELAWARE",
     "FOREST",
