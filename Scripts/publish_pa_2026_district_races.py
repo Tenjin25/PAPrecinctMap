@@ -12,6 +12,8 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from candidate_name_normalizer import normalize_node
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -148,6 +150,7 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(rows)
     for filename, payload in outputs.items():
+        normalize_node(payload)
         (TARGET / filename).write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print({name: len(payload["general"]["results"]) for name, payload in outputs.items()})
