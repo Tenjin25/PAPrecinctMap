@@ -35,7 +35,7 @@ def allocations(votes: int, weights: dict[str, int]) -> dict[str, int]:
 
 
 def main() -> None:
-    source = json.loads((WORK / "governor_district_rollup.json").read_text(encoding="utf-8"))
+    source = json.loads((WORK / "governor_allocation_audit.json").read_text(encoding="utf-8"))
     features = json.loads((DATA / "pa_current_voting_districts.geojson").read_text(encoding="utf-8"))["features"]
     precinct_vtds = defaultdict(set)
     for feature in features:
@@ -108,7 +108,7 @@ def main() -> None:
     result = {
         "status": "estimated_not_certified_district_totals",
         "weight_source": "2020 Census block voting-age population and Pennsylvania 2022 district block assignments",
-        "exact_source": "governor_district_rollup.json",
+        "exact_source": "governor_allocation_audit.json",
         "districts": [{"scope": scope, "district": district, "votes": dict(sorted(votes.items())),
                        "total_votes": sum(votes.values())}
                       for (scope, district), votes in sorted(estimate.items(), key=lambda item: (item[0][0], int(item[0][1])))],
@@ -119,7 +119,66 @@ def main() -> None:
             for scope in SCOPES
         },
     }
-    (WORK / "governor_district_block_estimate.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    (WORK / "governor_block_estimate_audit.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    controls = json.loads((DATA / "contests/governor_2026.json").read_text(encoding="utf-8"))
+    statewide = {
+        "DEM": sum(row["dem_votes"] for row in controls["rows"]),
+        "REP": sum(row["rep_votes"] for row in controls["rows"]),
+        "LIB": sum(row["other_votes"] for row in controls["rows"]),
+    }
+    for scope, expected_districts in (("congressional", 17), ("state_house", 203), ("state_senate", 50)):
+        scope_rows = [row for row in result["districts"] if row["scope"] == scope]
+        if len(scope_rows) != expected_districts:
+            raise ValueError(f"{scope}: expected {expected_districts} districts, got {len(scope_rows)}")
+        unassigned = result["still_unresolved_votes"][scope]
+        assigned_total = sum(row["total_votes"] for row in scope_rows)
+        if assigned_total + sum(unassigned.values()) != sum(statewide.values()):
+            raise ValueError(f"{scope}: vote conservation failed")
+        formatted = {}
+        for row in scope_rows:
+            dem = row["votes"].get("DEM", 0)
+            rep = row["votes"].get("REP", 0)
+            other = row["votes"].get("LIB", 0)
+            total = dem + rep + other
+            margin = abs(dem - rep)
+            formatted[row["district"]] = {
+                "dem_votes": dem,
+                "rep_votes": rep,
+                "other_votes": other,
+                "total_votes": total,
+                "dem_candidate": "Josh Shapiro",
+                "rep_candidate": "Stacy Garrity",
+                "winner": "D" if dem > rep else "R" if rep > dem else "",
+                "margin": float(margin),
+                "margin_pct": margin / total * 100 if total else 0.0,
+            }
+        payload = {
+            "scope": scope,
+            "contest_type": "governor",
+            "year": 2026,
+            "meta": {
+                "districts_observed": len(formatted),
+                "districts_expected": expected_districts,
+                "coverage_percent": len(formatted) / expected_districts * 100,
+                "vote_coverage_percent": assigned_total / sum(statewide.values()) * 100,
+                "status": "partial_block_estimate",
+                "source": "verified 2026 precinct returns + certified whole-county governor controls + 2020 block VAP estimate",
+                "allocation_audit": {
+                    "source_votes": sum(statewide.values()),
+                    "allocated_votes": assigned_total,
+                    "unallocated_votes": sum(unassigned.values()),
+                    "unallocated_votes_by_party": unassigned,
+                    "estimated_vote_contributions": sum(
+                        row["votes"] for row in estimated_rows if row["scope"] == scope
+                    ),
+                    "detail_file": "governor_block_estimate_audit.json",
+                },
+            },
+            "general": {"results": formatted},
+        }
+        (WORK / f"{scope}_governor_2026.json").write_text(
+            json.dumps(payload, indent=2) + "\n", encoding="utf-8"
+        )
     print("Estimated precincts by scope:", {scope: len({(r["county"], r["precinct"]) for r in estimated_rows
                                                         if r["scope"] == scope and r["precinct"]}) for scope in SCOPES})
     print("Still unresolved:", {scope: len(still_unresolved[scope]) for scope in SCOPES})

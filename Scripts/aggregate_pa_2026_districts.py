@@ -176,7 +176,7 @@ def main() -> None:
             (("DEM", "dem_votes"), ("REP", "rep_votes"), ("LIB", "other_votes"))
         },
     }
-    (OUT / "governor_district_rollup.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    (OUT / "governor_allocation_audit.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 
     race_totals = defaultdict(int)
     for row in rows(BASE / "2026/20261103__pa__general__district_races_county_official.csv"):
