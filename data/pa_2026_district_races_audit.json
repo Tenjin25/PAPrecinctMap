@@ -16,6 +16,7 @@
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -698,6 +699,49 @@
       },
       "source_status": "county_marked_official"
     },
+    "LACKAWANNA": {
+      "precincts_with_district_races": 163,
+      "matched_precincts": 151,
+      "rows": 1467,
+      "contests": {
+        "U.S. House 8": {
+          "DEM": 52341,
+          "REP": 34205,
+          "WRI": 262
+        },
+        "State Senate 22": {
+          "DEM": 39568,
+          "REP": 19587,
+          "WRI": 304
+        },
+        "State House 114": {
+          "DEM": 17537,
+          "REP": 8362,
+          "WRI": 43
+        },
+        "State Senate 40": {
+          "DEM": 13930,
+          "REP": 12393,
+          "WRI": 72
+        },
+        "State House 112": {
+          "DEM": 18256,
+          "REP": 8717,
+          "WRI": 87
+        },
+        "State House 113": {
+          "DEM": 13667,
+          "REP": 6566,
+          "WRI": 56
+        },
+        "State House 118": {
+          "DEM": 7767,
+          "REP": 5151,
+          "WRI": 18
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "DELAWARE": {
       "precincts_with_district_races": 383,
       "matched_precincts": 153,
@@ -869,15 +913,15 @@
       "matched_precincts": 87,
       "rows": 969,
       "contests": {
-        "U.S. House 10": {
-          "DEM": 58858,
-          "REP": 49618,
-          "WRI": 265
-        },
         "State House 103": {
           "DEM": 9540,
           "REP": 6969,
           "WRI": 41
+        },
+        "U.S. House 10": {
+          "DEM": 58858,
+          "REP": 49618,
+          "WRI": 265
         },
         "State Senate 34": {
           "DEM": 41372,

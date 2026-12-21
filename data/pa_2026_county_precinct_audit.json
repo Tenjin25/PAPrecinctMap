@@ -17,6 +17,7 @@
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -2307,6 +2308,78 @@
         "DEM": 60178,
         "REP": 50072,
         "LIB": 1414
+      },
+      "source_status": "county_marked_official"
+    },
+    "LACKAWANNA": {
+      "precincts": 163,
+      "matched_precincts": 151,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Waverly Township W-00 P-00",
+          "normalized": "WAVERLY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Carbondale W-03 P-03",
+          "normalized": "CARBONDALE WD 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Moosic W-04 P-00",
+          "normalized": "MOOSIC WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Olyphant W-02 P-00",
+          "normalized": "OLYPHANT WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Olyphant W-03 P-02",
+          "normalized": "OLYPHANT WD 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Scranton W-07 P-01",
+          "normalized": "SCRANTON WD 7 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Scranton W-17 P-01",
+          "normalized": "SCRANTON WD 17 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Abington Twp. W-00 P-1-1",
+          "normalized": "SOUTH ABINGTON 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Abington Twp. W-00 P-1-2",
+          "normalized": "SOUTH ABINGTON 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Abington Twp. W-00 P-3-1",
+          "normalized": "SOUTH ABINGTON 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "South Abington Twp. W-00 P-3-2",
+          "normalized": "SOUTH ABINGTON 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Springbrook Twp. W-00 P-00",
+          "normalized": "SPRINGBROOK",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 56748,
+        "REP": 28385,
+        "LIB": 1221
       },
       "source_status": "county_marked_official"
     },
@@ -7152,7 +7225,6 @@
     "COLUMBIA",
     "FOREST",
     "FULTON",
-    "LACKAWANNA",
     "MCKEAN",
     "NORTHUMBERLAND",
     "SULLIVAN",
