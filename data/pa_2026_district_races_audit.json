@@ -15,6 +15,8 @@
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
+    "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
@@ -638,6 +640,91 @@
       },
       "source_status": "county_marked_official"
     },
+    "LUZERNE": {
+      "precincts_with_district_races": 186,
+      "matched_precincts": 71,
+      "rows": 1331,
+      "contests": {
+        "U.S. House 8": {
+          "DEM": 48914,
+          "REP": 45693,
+          "WRI": 208
+        },
+        "State Senate 20": {
+          "DEM": 20077,
+          "REP": 27373,
+          "WRI": 128
+        },
+        "State House 119": {
+          "DEM": 8858,
+          "REP": 12627,
+          "WRI": 26
+        },
+        "State Senate 22": {
+          "DEM": 18892,
+          "REP": 11023,
+          "WRI": 70
+        },
+        "State House 118": {
+          "DEM": 9120,
+          "REP": 5312,
+          "WRI": 22
+        },
+        "State House 121": {
+          "DEM": 9382,
+          "REP": 6712,
+          "WRI": 47
+        },
+        "U.S. House 9": {
+          "DEM": 5836,
+          "REP": 11138,
+          "WRI": 39
+        },
+        "State House 117": {
+          "DEM": 8237,
+          "REP": 16617,
+          "WRI": 44
+        },
+        "State House 120": {
+          "DEM": 11855,
+          "REP": 13963,
+          "WRI": 58
+        },
+        "State House 116": {
+          "REP": 6369,
+          "WRI": 305
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "PIKE": {
+      "precincts_with_district_races": 17,
+      "matched_precincts": 11,
+      "rows": 148,
+      "contests": {
+        "U.S. House 8": {
+          "DEM": 11009,
+          "REP": 13287,
+          "WRI": 41
+        },
+        "State Senate 20": {
+          "DEM": 10117,
+          "REP": 13914,
+          "WRI": 77
+        },
+        "State House 139": {
+          "DEM": 6803,
+          "REP": 10919,
+          "WRI": 56
+        },
+        "State House 189": {
+          "DEM": 3640,
+          "REP": 2924,
+          "WRI": 19
+        }
+      },
+      "source_status": "county_clarity_export_state_county_total_reconciled"
+    },
     "SCHUYLKILL": {
       "precincts_with_district_races": 125,
       "matched_precincts": 67,
@@ -713,15 +800,15 @@
           "REP": 49618,
           "WRI": 265
         },
-        "State Senate 34": {
-          "DEM": 41372,
-          "REP": 44581,
-          "WRI": 119
-        },
         "State House 103": {
           "DEM": 9540,
           "REP": 6969,
           "WRI": 41
+        },
+        "State Senate 34": {
+          "DEM": 41372,
+          "REP": 44581,
+          "WRI": 119
         },
         "State House 199": {
           "DEM": 12564,

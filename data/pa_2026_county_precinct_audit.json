@@ -16,6 +16,8 @@
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
+    "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
@@ -1712,6 +1714,645 @@
         "LIB": 287
       },
       "source_status": "county_marked_official"
+    },
+    "LUZERNE": {
+      "precincts": 186,
+      "matched_precincts": 71,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Black Creek Township",
+          "normalized": "BLACK CREEK",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Butler Township Dist 02",
+          "normalized": "BUTLER 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Butler Township Dist 04",
+          "normalized": "BUTLER 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Butler Township Dist 05",
+          "normalized": "BUTLER 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Conyngham Boro",
+          "normalized": "CONYNGHAM",
+          "candidate_geometry": [
+            "LUZERNE - 079180"
+          ]
+        },
+        {
+          "source_precinct": "Conyngham Township",
+          "normalized": "CONYNGHAM",
+          "candidate_geometry": [
+            "LUZERNE - 079180"
+          ]
+        },
+        {
+          "source_precinct": "Dallas Boro Ward 01",
+          "normalized": "DALLAS WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dallas Boro Ward 02",
+          "normalized": "DALLAS WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dallas Township Dist 01",
+          "normalized": "DALLAS 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dallas Township Dist 02",
+          "normalized": "DALLAS 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dallas Township Dist 03",
+          "normalized": "DALLAS 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dallas Township Dist 04",
+          "normalized": "DALLAS 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Dallas Township Dist 05",
+          "normalized": "DALLAS 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Fairview Township Dist 01",
+          "normalized": "FAIRVIEW 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Fairview Township Dist 02",
+          "normalized": "FAIRVIEW 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Forty Fort Boro Ward 01",
+          "normalized": "FORTY FORT WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Forty Fort Boro Ward 02",
+          "normalized": "FORTY FORT WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Forty Fort Boro Ward 03",
+          "normalized": "FORTY FORT WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Foster Township Dist 01",
+          "normalized": "FOSTER 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Foster Township Dist 02",
+          "normalized": "FOSTER 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Freeland Boro",
+          "normalized": "FREELAND",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hanover Township Ward 02",
+          "normalized": "HANOVER WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hanover Township Ward 04",
+          "normalized": "HANOVER WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hanover Township Ward 05",
+          "normalized": "HANOVER WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazle Township Dist 01",
+          "normalized": "HAZLE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazle Township Dist 02",
+          "normalized": "HAZLE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazle Township Dist 03",
+          "normalized": "HAZLE 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazle Township Dist 04",
+          "normalized": "HAZLE 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazle Township Dist 05",
+          "normalized": "HAZLE 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 01",
+          "normalized": "HAZLETON CITY WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 02",
+          "normalized": "HAZLETON CITY WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 03",
+          "normalized": "HAZLETON CITY WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 04",
+          "normalized": "HAZLETON CITY WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 05",
+          "normalized": "HAZLETON CITY WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 06",
+          "normalized": "HAZLETON CITY WD 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 07",
+          "normalized": "HAZLETON CITY WD 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 08",
+          "normalized": "HAZLETON CITY WD 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 09",
+          "normalized": "HAZLETON CITY WD 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 10",
+          "normalized": "HAZLETON CITY WD 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hazleton City Ward 11",
+          "normalized": "HAZLETON CITY WD 11",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Hughestown Boro",
+          "normalized": "HUGHESTOWN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jenkins Township Dist 01",
+          "normalized": "JENKINS 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jenkins Township Dist 02",
+          "normalized": "JENKINS 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jenkins Township Dist 03",
+          "normalized": "JENKINS 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Boro Ward 05",
+          "normalized": "KINGSTON WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Boro Ward 06",
+          "normalized": "KINGSTON WD 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Boro Ward 07",
+          "normalized": "KINGSTON WD 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Boro Ward 08",
+          "normalized": "KINGSTON WD 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Township Dist 01",
+          "normalized": "KINGSTON 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Township Dist 02",
+          "normalized": "KINGSTON 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Township Dist 03",
+          "normalized": "KINGSTON 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Kingston Township Dist 04",
+          "normalized": "KINGSTON 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lehman Township Dist 01",
+          "normalized": "LEHMAN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lehman Township Dist 02",
+          "normalized": "LEHMAN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lehman Township Dist 03",
+          "normalized": "LEHMAN 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Luzerne Boro",
+          "normalized": "LUZERNE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nanticoke City Ward 01",
+          "normalized": "NANTICOKE CITY WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nanticoke City Ward 02",
+          "normalized": "NANTICOKE CITY WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nanticoke City Ward 03",
+          "normalized": "NANTICOKE CITY WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nanticoke City Ward 04",
+          "normalized": "NANTICOKE CITY WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nanticoke City Ward 05",
+          "normalized": "NANTICOKE CITY WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nanticoke City Ward 06",
+          "normalized": "NANTICOKE CITY WD 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Nescopeck Boro",
+          "normalized": "NESCOPECK",
+          "candidate_geometry": [
+            "LUZERNE - 0791740",
+            "LUZERNE - 0791750"
+          ]
+        },
+        {
+          "source_precinct": "Pittston City Ward 01",
+          "normalized": "PITTSTON CITY WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pittston City Ward 02",
+          "normalized": "PITTSTON CITY WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pittston City Ward 03",
+          "normalized": "PITTSTON CITY WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pittston City Ward 04",
+          "normalized": "PITTSTON CITY WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pittston Township 01",
+          "normalized": "PITTSTON 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pittston Township 02",
+          "normalized": "PITTSTON 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Plains Township Ward 02",
+          "normalized": "PLAINS WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Plains Township Ward 04",
+          "normalized": "PLAINS WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Plymouth Township",
+          "normalized": "PLYMOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Pringle Boro",
+          "normalized": "PRINGLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Rice Township Dist 01",
+          "normalized": "RICE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Rice Township Dist 02",
+          "normalized": "RICE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Salem Township Dist 01",
+          "normalized": "SALEM 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Salem Township Dist 02",
+          "normalized": "SALEM 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Shickshinny Boro",
+          "normalized": "SHICKSHINNY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sugarloaf Township Dist 01",
+          "normalized": "SUGARLOAF 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sugarloaf Township Dist 02",
+          "normalized": "SUGARLOAF 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sugarloaf Township Dist 03",
+          "normalized": "SUGARLOAF 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Swoyersville Boro Ward 01",
+          "normalized": "SWOYERSVILLE WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Swoyersville Boro Ward 02",
+          "normalized": "SWOYERSVILLE WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Hazleton Boro Ward 01",
+          "normalized": "WEST HAZLETON WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Hazleton Boro Ward 02",
+          "normalized": "WEST HAZLETON WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Pittston Boro Ward 01",
+          "normalized": "WEST PITTSTON WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Pittston Boro Ward 02",
+          "normalized": "WEST PITTSTON WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Pittston Boro Ward 03",
+          "normalized": "WEST PITTSTON WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Wyoming Boro Ward 01",
+          "normalized": "WEST WYOMING WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Wyoming Boro Ward 02",
+          "normalized": "WEST WYOMING WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 01",
+          "normalized": "WILKES BARRE CITY WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 02",
+          "normalized": "WILKES BARRE CITY WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 03",
+          "normalized": "WILKES BARRE CITY WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 04",
+          "normalized": "WILKES BARRE CITY WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 05",
+          "normalized": "WILKES BARRE CITY WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 06",
+          "normalized": "WILKES BARRE CITY WD 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 07",
+          "normalized": "WILKES BARRE CITY WD 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 08",
+          "normalized": "WILKES BARRE CITY WD 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 09",
+          "normalized": "WILKES BARRE CITY WD 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 10",
+          "normalized": "WILKES BARRE CITY WD 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 11",
+          "normalized": "WILKES BARRE CITY WD 11",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 12",
+          "normalized": "WILKES BARRE CITY WD 12",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 13",
+          "normalized": "WILKES BARRE CITY WD 13",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 14",
+          "normalized": "WILKES BARRE CITY WD 14",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 15",
+          "normalized": "WILKES BARRE CITY WD 15",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 16",
+          "normalized": "WILKES BARRE CITY WD 16",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 17",
+          "normalized": "WILKES BARRE CITY WD 17",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 18",
+          "normalized": "WILKES BARRE CITY WD 18",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 19",
+          "normalized": "WILKES BARRE CITY WD 19",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre City Ward 20",
+          "normalized": "WILKES BARRE CITY WD 20",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre Township Ward 01",
+          "normalized": "WILKES BARRE WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wilkes-Barre Township Ward 02",
+          "normalized": "WILKES BARRE WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wright Township Dist 03",
+          "normalized": "WRIGHT 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wright Township Dist 04",
+          "normalized": "WRIGHT 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Wyoming Boro Ward 03",
+          "normalized": "WYOMING WD 3",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 60178,
+        "REP": 50072,
+        "LIB": 1414
+      },
+      "source_status": "county_marked_official"
+    },
+    "PIKE": {
+      "precincts": 17,
+      "matched_precincts": 11,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "DELAWARE TWP #1",
+          "normalized": "DELAWARE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DELAWARE TWP #2",
+          "normalized": "DELAWARE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LACKAWAXEN TWP #1",
+          "normalized": "LACKAWAXEN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LACKAWAXEN TWP #2",
+          "normalized": "LACKAWAXEN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MATAMORAS  BORO",
+          "normalized": "MATAMORAS",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MILFORD BORO",
+          "normalized": "MILFORD",
+          "candidate_geometry": [
+            "PIKE - 103090",
+            "PIKE - 103100"
+          ]
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 11699,
+        "REP": 12208,
+        "LIB": 346
+      },
+      "source_status": "county_clarity_export_state_county_total_reconciled"
     },
     "SCHUYLKILL": {
       "precincts": 125,
@@ -5350,10 +5991,8 @@
     "FOREST",
     "FULTON",
     "LACKAWANNA",
-    "LUZERNE",
     "MCKEAN",
     "NORTHUMBERLAND",
-    "PIKE",
     "SULLIVAN",
     "UNION",
     "WAYNE",

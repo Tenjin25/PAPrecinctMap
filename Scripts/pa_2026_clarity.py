@@ -1,4 +1,4 @@
-"""Read official Allegheny and York Clarity precinct exports."""
+"""Read county Clarity precinct exports and reconcile their county totals."""
 
 from __future__ import annotations
 
@@ -11,13 +11,13 @@ from zipfile import ZipFile
 
 
 BASE = Path(__file__).resolve().parents[1] / "data/source_reports/2026_general"
-EXPECTED_PRECINCTS = {"ALLEGHENY": 1327, "FAYETTE": 66, "YORK": 162}
+EXPECTED_PRECINCTS = {"ALLEGHENY": 1327, "FAYETTE": 66, "LUZERNE": 186, "PIKE": 17, "YORK": 162}
 
 
 def contest_key(label: str) -> tuple[str, str] | None:
     label = re.sub(r"\s*\((?:Vote For )?\s*1\s*\)$", "", label.strip(), flags=re.I)
     upper = label.upper()
-    if upper == "GOVERNOR AND LIEUTENANT GOVERNOR":
+    if upper in {"GOVERNOR AND LIEUTENANT GOVERNOR", "GOVERNOR/LIEUTENANT GOVERNOR"}:
         return "Governor", ""
     match = re.search(r"\b(\d+)(?:ST|ND|RD|TH)?\b", upper)
     if not match:
@@ -45,7 +45,7 @@ def read_clarity(county: str) -> dict[str, dict[tuple[str, str], list[dict]]]:
     stem = county.lower()
     with ZipFile(BASE / f"{stem}_summary.zip") as archive:
         summary = list(csv.DictReader(io.StringIO(archive.read("summary.csv").decode("utf-8-sig"))))
-    with ZipFile(BASE / f"{stem}_detail.zip") as archive:
+    with ZipFile(BASE / f"{stem}_detailtxt.zip" if county in {"LUZERNE", "PIKE"} else BASE / f"{stem}_detail.zip") as archive:
         lines = archive.read("detail.txt").decode("utf-8-sig").splitlines()
     expected = defaultdict(list)
     for row in summary:
@@ -95,7 +95,8 @@ def read_clarity(county: str) -> dict[str, dict[tuple[str, str], list[dict]]]:
                 raise ValueError(f"Duplicate {county} precinct contest: {contest} {precinct}")
             write_in = [0, 0, 0, 0]
             for i, name in enumerate(names):
-                election_day, mail, provisional, votes = values[4 * i:4 * i + 4]
+                election_day, second, third, votes = values[4 * i:4 * i + 4]
+                mail, provisional = (third, second) if county == "LUZERNE" else (second, third)
                 if votes != election_day + mail + provisional:
                     raise ValueError(f"{county} vote split differs: {contest} {precinct} {name}")
                 party = expected[contest][i][1]
