@@ -1,0 +1,7515 @@
+{
+  "source": "2026 official precinct CSV plus certified governor county totals for six whole-county fallbacks",
+  "assignment_reference": "2026 contest labels, then 2024/2022 precinct labels, then unambiguous current VTD block memberships; 2022 PA district plan for six missing whole counties",
+  "status": "partial_where_unresolved_votes_remain",
+  "governor_districts": [
+    {
+      "scope": "congressional",
+      "district": "1",
+      "votes": {
+        "DEM": 225704,
+        "LIB": 4087,
+        "REP": 131087
+      },
+      "total_votes": 360878
+    },
+    {
+      "scope": "congressional",
+      "district": "2",
+      "votes": {
+        "DEM": 154969,
+        "LIB": 1787,
+        "REP": 33137
+      },
+      "total_votes": 189893
+    },
+    {
+      "scope": "congressional",
+      "district": "3",
+      "votes": {
+        "DEM": 271458,
+        "LIB": 2069,
+        "REP": 13764
+      },
+      "total_votes": 287291
+    },
+    {
+      "scope": "congressional",
+      "district": "4",
+      "votes": {
+        "DEM": 241170,
+        "LIB": 3461,
+        "REP": 101896
+      },
+      "total_votes": 346527
+    },
+    {
+      "scope": "congressional",
+      "district": "5",
+      "votes": {
+        "DEM": 224466,
+        "LIB": 2629,
+        "REP": 72607
+      },
+      "total_votes": 299702
+    },
+    {
+      "scope": "congressional",
+      "district": "6",
+      "votes": {
+        "DEM": 208127,
+        "LIB": 3505,
+        "REP": 99750
+      },
+      "total_votes": 311382
+    },
+    {
+      "scope": "congressional",
+      "district": "7",
+      "votes": {
+        "DEM": 181078,
+        "LIB": 4370,
+        "REP": 110972
+      },
+      "total_votes": 296420
+    },
+    {
+      "scope": "congressional",
+      "district": "8",
+      "votes": {
+        "DEM": 165945,
+        "LIB": 3976,
+        "REP": 112555
+      },
+      "total_votes": 282476
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "votes": {
+        "DEM": 113162,
+        "LIB": 4373,
+        "REP": 151192
+      },
+      "total_votes": 268727
+    },
+    {
+      "scope": "congressional",
+      "district": "10",
+      "votes": {
+        "DEM": 184121,
+        "LIB": 5581,
+        "REP": 126221
+      },
+      "total_votes": 315923
+    },
+    {
+      "scope": "congressional",
+      "district": "11",
+      "votes": {
+        "DEM": 149749,
+        "LIB": 4405,
+        "REP": 148854
+      },
+      "total_votes": 303008
+    },
+    {
+      "scope": "congressional",
+      "district": "12",
+      "votes": {
+        "DEM": 214290,
+        "LIB": 3278,
+        "REP": 84351
+      },
+      "total_votes": 301919
+    },
+    {
+      "scope": "congressional",
+      "district": "13",
+      "votes": {
+        "DEM": 105561,
+        "LIB": 4537,
+        "REP": 170958
+      },
+      "total_votes": 281056
+    },
+    {
+      "scope": "congressional",
+      "district": "14",
+      "votes": {
+        "DEM": 128238,
+        "LIB": 4238,
+        "REP": 146022
+      },
+      "total_votes": 278498
+    },
+    {
+      "scope": "congressional",
+      "district": "15",
+      "votes": {
+        "DEM": 109170,
+        "LIB": 4291,
+        "REP": 154949
+      },
+      "total_votes": 268410
+    },
+    {
+      "scope": "congressional",
+      "district": "16",
+      "votes": {
+        "DEM": 143464,
+        "LIB": 4283,
+        "REP": 139516
+      },
+      "total_votes": 287263
+    },
+    {
+      "scope": "congressional",
+      "district": "17",
+      "votes": {
+        "DEM": 215761,
+        "LIB": 4034,
+        "REP": 113133
+      },
+      "total_votes": 332928
+    },
+    {
+      "scope": "state_house",
+      "district": "1",
+      "votes": {
+        "DEM": 12591,
+        "LIB": 276,
+        "REP": 4101
+      },
+      "total_votes": 16968
+    },
+    {
+      "scope": "state_house",
+      "district": "2",
+      "votes": {
+        "DEM": 15198,
+        "LIB": 288,
+        "REP": 7629
+      },
+      "total_votes": 23115
+    },
+    {
+      "scope": "state_house",
+      "district": "3",
+      "votes": {
+        "DEM": 17706,
+        "LIB": 301,
+        "REP": 10070
+      },
+      "total_votes": 28077
+    },
+    {
+      "scope": "state_house",
+      "district": "4",
+      "votes": {
+        "DEM": 11542,
+        "LIB": 361,
+        "REP": 12061
+      },
+      "total_votes": 23964
+    },
+    {
+      "scope": "state_house",
+      "district": "5",
+      "votes": {
+        "DEM": 12173,
+        "LIB": 376,
+        "REP": 13141
+      },
+      "total_votes": 25690
+    },
+    {
+      "scope": "state_house",
+      "district": "6",
+      "votes": {
+        "DEM": 9452,
+        "LIB": 369,
+        "REP": 12898
+      },
+      "total_votes": 22719
+    },
+    {
+      "scope": "state_house",
+      "district": "7",
+      "votes": {
+        "DEM": 11777,
+        "LIB": 337,
+        "REP": 10407
+      },
+      "total_votes": 22521
+    },
+    {
+      "scope": "state_house",
+      "district": "8",
+      "votes": {
+        "DEM": 11755,
+        "LIB": 468,
+        "REP": 17244
+      },
+      "total_votes": 29467
+    },
+    {
+      "scope": "state_house",
+      "district": "9",
+      "votes": {
+        "DEM": 10735,
+        "LIB": 343,
+        "REP": 11274
+      },
+      "total_votes": 22352
+    },
+    {
+      "scope": "state_house",
+      "district": "10",
+      "votes": {
+        "DEM": 18147,
+        "LIB": 177,
+        "REP": 572
+      },
+      "total_votes": 18896
+    },
+    {
+      "scope": "state_house",
+      "district": "11",
+      "votes": {
+        "DEM": 11113,
+        "LIB": 425,
+        "REP": 14267
+      },
+      "total_votes": 25805
+    },
+    {
+      "scope": "state_house",
+      "district": "12",
+      "votes": {
+        "DEM": 17221,
+        "LIB": 403,
+        "REP": 15133
+      },
+      "total_votes": 32757
+    },
+    {
+      "scope": "state_house",
+      "district": "13",
+      "votes": {
+        "DEM": 15729,
+        "LIB": 284,
+        "REP": 11076
+      },
+      "total_votes": 27089
+    },
+    {
+      "scope": "state_house",
+      "district": "14",
+      "votes": {
+        "DEM": 12443,
+        "LIB": 447,
+        "REP": 12837
+      },
+      "total_votes": 25727
+    },
+    {
+      "scope": "state_house",
+      "district": "15",
+      "votes": {
+        "DEM": 11873,
+        "LIB": 458,
+        "REP": 13368
+      },
+      "total_votes": 25699
+    },
+    {
+      "scope": "state_house",
+      "district": "16",
+      "votes": {
+        "DEM": 14229,
+        "LIB": 405,
+        "REP": 9310
+      },
+      "total_votes": 23944
+    },
+    {
+      "scope": "state_house",
+      "district": "17",
+      "votes": {
+        "DEM": 8246,
+        "LIB": 413,
+        "REP": 14340
+      },
+      "total_votes": 22999
+    },
+    {
+      "scope": "state_house",
+      "district": "18",
+      "votes": {
+        "DEM": 15435,
+        "LIB": 280,
+        "REP": 8388
+      },
+      "total_votes": 24103
+    },
+    {
+      "scope": "state_house",
+      "district": "19",
+      "votes": {
+        "DEM": 16338,
+        "LIB": 200,
+        "REP": 1767
+      },
+      "total_votes": 18305
+    },
+    {
+      "scope": "state_house",
+      "district": "20",
+      "votes": {
+        "DEM": 19276,
+        "LIB": 297,
+        "REP": 7598
+      },
+      "total_votes": 27171
+    },
+    {
+      "scope": "state_house",
+      "district": "21",
+      "votes": {
+        "DEM": 21863,
+        "LIB": 321,
+        "REP": 7151
+      },
+      "total_votes": 29335
+    },
+    {
+      "scope": "state_house",
+      "district": "22",
+      "votes": {
+        "DEM": 8597,
+        "LIB": 204,
+        "REP": 2773
+      },
+      "total_votes": 11574
+    },
+    {
+      "scope": "state_house",
+      "district": "23",
+      "votes": {
+        "DEM": 22909,
+        "LIB": 166,
+        "REP": 2143
+      },
+      "total_votes": 25218
+    },
+    {
+      "scope": "state_house",
+      "district": "24",
+      "votes": {
+        "DEM": 21973,
+        "LIB": 171,
+        "REP": 1199
+      },
+      "total_votes": 23343
+    },
+    {
+      "scope": "state_house",
+      "district": "25",
+      "votes": {
+        "DEM": 16840,
+        "LIB": 268,
+        "REP": 8104
+      },
+      "total_votes": 25212
+    },
+    {
+      "scope": "state_house",
+      "district": "26",
+      "votes": {
+        "DEM": 20016,
+        "LIB": 382,
+        "REP": 9603
+      },
+      "total_votes": 30001
+    },
+    {
+      "scope": "state_house",
+      "district": "27",
+      "votes": {
+        "DEM": 17692,
+        "LIB": 306,
+        "REP": 6371
+      },
+      "total_votes": 24369
+    },
+    {
+      "scope": "state_house",
+      "district": "28",
+      "votes": {
+        "DEM": 18038,
+        "LIB": 348,
+        "REP": 12796
+      },
+      "total_votes": 31182
+    },
+    {
+      "scope": "state_house",
+      "district": "29",
+      "votes": {
+        "DEM": 25213,
+        "LIB": 362,
+        "REP": 11637
+      },
+      "total_votes": 37212
+    },
+    {
+      "scope": "state_house",
+      "district": "30",
+      "votes": {
+        "DEM": 20095,
+        "LIB": 303,
+        "REP": 10683
+      },
+      "total_votes": 31081
+    },
+    {
+      "scope": "state_house",
+      "district": "31",
+      "votes": {
+        "DEM": 25929,
+        "LIB": 364,
+        "REP": 11652
+      },
+      "total_votes": 37945
+    },
+    {
+      "scope": "state_house",
+      "district": "32",
+      "votes": {
+        "DEM": 19988,
+        "LIB": 265,
+        "REP": 6632
+      },
+      "total_votes": 26885
+    },
+    {
+      "scope": "state_house",
+      "district": "33",
+      "votes": {
+        "DEM": 17166,
+        "LIB": 328,
+        "REP": 8887
+      },
+      "total_votes": 26381
+    },
+    {
+      "scope": "state_house",
+      "district": "34",
+      "votes": {
+        "DEM": 23734,
+        "LIB": 204,
+        "REP": 3141
+      },
+      "total_votes": 27079
+    },
+    {
+      "scope": "state_house",
+      "district": "35",
+      "votes": {
+        "DEM": 14333,
+        "LIB": 260,
+        "REP": 6075
+      },
+      "total_votes": 20668
+    },
+    {
+      "scope": "state_house",
+      "district": "36",
+      "votes": {
+        "DEM": 17342,
+        "LIB": 289,
+        "REP": 4570
+      },
+      "total_votes": 22201
+    },
+    {
+      "scope": "state_house",
+      "district": "37",
+      "votes": {
+        "DEM": 14450,
+        "LIB": 389,
+        "REP": 16444
+      },
+      "total_votes": 31283
+    },
+    {
+      "scope": "state_house",
+      "district": "38",
+      "votes": {
+        "DEM": 16596,
+        "LIB": 330,
+        "REP": 8360
+      },
+      "total_votes": 25286
+    },
+    {
+      "scope": "state_house",
+      "district": "39",
+      "votes": {
+        "DEM": 14836,
+        "LIB": 349,
+        "REP": 12258
+      },
+      "total_votes": 27443
+    },
+    {
+      "scope": "state_house",
+      "district": "40",
+      "votes": {
+        "DEM": 19086,
+        "LIB": 304,
+        "REP": 13436
+      },
+      "total_votes": 32826
+    },
+    {
+      "scope": "state_house",
+      "district": "41",
+      "votes": {
+        "DEM": 16417,
+        "LIB": 420,
+        "REP": 11747
+      },
+      "total_votes": 28584
+    },
+    {
+      "scope": "state_house",
+      "district": "42",
+      "votes": {
+        "DEM": 23964,
+        "LIB": 317,
+        "REP": 7233
+      },
+      "total_votes": 31514
+    },
+    {
+      "scope": "state_house",
+      "district": "43",
+      "votes": {
+        "DEM": 9178,
+        "LIB": 314,
+        "REP": 12084
+      },
+      "total_votes": 21576
+    },
+    {
+      "scope": "state_house",
+      "district": "44",
+      "votes": {
+        "DEM": 17402,
+        "LIB": 321,
+        "REP": 11315
+      },
+      "total_votes": 29038
+    },
+    {
+      "scope": "state_house",
+      "district": "45",
+      "votes": {
+        "DEM": 16939,
+        "LIB": 330,
+        "REP": 8884
+      },
+      "total_votes": 26153
+    },
+    {
+      "scope": "state_house",
+      "district": "46",
+      "votes": {
+        "DEM": 15892,
+        "LIB": 374,
+        "REP": 12185
+      },
+      "total_votes": 28451
+    },
+    {
+      "scope": "state_house",
+      "district": "47",
+      "votes": {
+        "DEM": 14163,
+        "LIB": 426,
+        "REP": 12500
+      },
+      "total_votes": 27089
+    },
+    {
+      "scope": "state_house",
+      "district": "48",
+      "votes": {
+        "DEM": 12802,
+        "LIB": 358,
+        "REP": 11894
+      },
+      "total_votes": 25054
+    },
+    {
+      "scope": "state_house",
+      "district": "49",
+      "votes": {
+        "DEM": 12722,
+        "LIB": 206,
+        "REP": 3768
+      },
+      "total_votes": 16696
+    },
+    {
+      "scope": "state_house",
+      "district": "50",
+      "votes": {
+        "DEM": 9462,
+        "LIB": 411,
+        "REP": 10815
+      },
+      "total_votes": 20688
+    },
+    {
+      "scope": "state_house",
+      "district": "51",
+      "votes": {
+        "DEM": 9078,
+        "LIB": 213,
+        "REP": 10011
+      },
+      "total_votes": 19302
+    },
+    {
+      "scope": "state_house",
+      "district": "52",
+      "votes": {
+        "DEM": 8222,
+        "LIB": 288,
+        "REP": 11465
+      },
+      "total_votes": 19975
+    },
+    {
+      "scope": "state_house",
+      "district": "53",
+      "votes": {
+        "DEM": 18772,
+        "LIB": 313,
+        "REP": 8610
+      },
+      "total_votes": 27695
+    },
+    {
+      "scope": "state_house",
+      "district": "54",
+      "votes": {
+        "DEM": 15511,
+        "LIB": 192,
+        "REP": 3778
+      },
+      "total_votes": 19481
+    },
+    {
+      "scope": "state_house",
+      "district": "55",
+      "votes": {
+        "DEM": 13640,
+        "LIB": 353,
+        "REP": 13464
+      },
+      "total_votes": 27457
+    },
+    {
+      "scope": "state_house",
+      "district": "56",
+      "votes": {
+        "DEM": 13394,
+        "LIB": 376,
+        "REP": 13875
+      },
+      "total_votes": 27645
+    },
+    {
+      "scope": "state_house",
+      "district": "57",
+      "votes": {
+        "DEM": 13660,
+        "LIB": 382,
+        "REP": 12576
+      },
+      "total_votes": 26618
+    },
+    {
+      "scope": "state_house",
+      "district": "58",
+      "votes": {
+        "DEM": 11410,
+        "LIB": 349,
+        "REP": 13189
+      },
+      "total_votes": 24948
+    },
+    {
+      "scope": "state_house",
+      "district": "59",
+      "votes": {
+        "DEM": 11864,
+        "LIB": 418,
+        "REP": 14661
+      },
+      "total_votes": 26943
+    },
+    {
+      "scope": "state_house",
+      "district": "60",
+      "votes": {
+        "DEM": 10324,
+        "LIB": 381,
+        "REP": 13445
+      },
+      "total_votes": 24150
+    },
+    {
+      "scope": "state_house",
+      "district": "61",
+      "votes": {
+        "DEM": 23648,
+        "LIB": 279,
+        "REP": 9062
+      },
+      "total_votes": 32989
+    },
+    {
+      "scope": "state_house",
+      "district": "62",
+      "votes": {
+        "DEM": 10247,
+        "LIB": 370,
+        "REP": 11694
+      },
+      "total_votes": 22311
+    },
+    {
+      "scope": "state_house",
+      "district": "63",
+      "votes": {
+        "DEM": 7189,
+        "LIB": 375,
+        "REP": 15123
+      },
+      "total_votes": 22687
+    },
+    {
+      "scope": "state_house",
+      "district": "64",
+      "votes": {
+        "DEM": 8154,
+        "LIB": 367,
+        "REP": 13016
+      },
+      "total_votes": 21537
+    },
+    {
+      "scope": "state_house",
+      "district": "65",
+      "votes": {
+        "DEM": 8278,
+        "LIB": 392,
+        "REP": 13199
+      },
+      "total_votes": 21869
+    },
+    {
+      "scope": "state_house",
+      "district": "66",
+      "votes": {
+        "DEM": 6309,
+        "LIB": 403,
+        "REP": 13973
+      },
+      "total_votes": 20685
+    },
+    {
+      "scope": "state_house",
+      "district": "67",
+      "votes": {
+        "DEM": 6435,
+        "LIB": 382,
+        "REP": 13523
+      },
+      "total_votes": 20340
+    },
+    {
+      "scope": "state_house",
+      "district": "68",
+      "votes": {
+        "DEM": 4604,
+        "LIB": 271,
+        "REP": 9867
+      },
+      "total_votes": 14742
+    },
+    {
+      "scope": "state_house",
+      "district": "69",
+      "votes": {
+        "DEM": 7374,
+        "LIB": 450,
+        "REP": 16006
+      },
+      "total_votes": 23830
+    },
+    {
+      "scope": "state_house",
+      "district": "70",
+      "votes": {
+        "DEM": 21307,
+        "LIB": 299,
+        "REP": 9512
+      },
+      "total_votes": 31118
+    },
+    {
+      "scope": "state_house",
+      "district": "71",
+      "votes": {
+        "DEM": 8970,
+        "LIB": 387,
+        "REP": 13601
+      },
+      "total_votes": 22958
+    },
+    {
+      "scope": "state_house",
+      "district": "72",
+      "votes": {
+        "DEM": 10873,
+        "LIB": 381,
+        "REP": 11637
+      },
+      "total_votes": 22891
+    },
+    {
+      "scope": "state_house",
+      "district": "73",
+      "votes": {
+        "DEM": 7235,
+        "LIB": 358,
+        "REP": 13832
+      },
+      "total_votes": 21425
+    },
+    {
+      "scope": "state_house",
+      "district": "74",
+      "votes": {
+        "DEM": 15077,
+        "LIB": 259,
+        "REP": 7768
+      },
+      "total_votes": 23104
+    },
+    {
+      "scope": "state_house",
+      "district": "75",
+      "votes": {
+        "DEM": 8280,
+        "LIB": 419,
+        "REP": 14217
+      },
+      "total_votes": 22916
+    },
+    {
+      "scope": "state_house",
+      "district": "76",
+      "votes": {
+        "DEM": 8955,
+        "LIB": 274,
+        "REP": 11843
+      },
+      "total_votes": 21072
+    },
+    {
+      "scope": "state_house",
+      "district": "77",
+      "votes": {
+        "DEM": 14665,
+        "LIB": 263,
+        "REP": 7041
+      },
+      "total_votes": 21969
+    },
+    {
+      "scope": "state_house",
+      "district": "78",
+      "votes": {
+        "DEM": 5585,
+        "LIB": 338,
+        "REP": 18025
+      },
+      "total_votes": 23948
+    },
+    {
+      "scope": "state_house",
+      "district": "79",
+      "votes": {
+        "DEM": 9139,
+        "LIB": 302,
+        "REP": 11186
+      },
+      "total_votes": 20627
+    },
+    {
+      "scope": "state_house",
+      "district": "80",
+      "votes": {
+        "DEM": 7753,
+        "LIB": 296,
+        "REP": 16465
+      },
+      "total_votes": 24514
+    },
+    {
+      "scope": "state_house",
+      "district": "81",
+      "votes": {
+        "DEM": 7332,
+        "LIB": 406,
+        "REP": 15786
+      },
+      "total_votes": 23524
+    },
+    {
+      "scope": "state_house",
+      "district": "82",
+      "votes": {
+        "DEM": 13110,
+        "LIB": 301,
+        "REP": 7924
+      },
+      "total_votes": 21335
+    },
+    {
+      "scope": "state_house",
+      "district": "83",
+      "votes": {
+        "DEM": 8788,
+        "LIB": 310,
+        "REP": 9995
+      },
+      "total_votes": 19093
+    },
+    {
+      "scope": "state_house",
+      "district": "84",
+      "votes": {
+        "DEM": 8167,
+        "LIB": 361,
+        "REP": 17450
+      },
+      "total_votes": 25978
+    },
+    {
+      "scope": "state_house",
+      "district": "85",
+      "votes": {
+        "DEM": 9304,
+        "LIB": 326,
+        "REP": 14246
+      },
+      "total_votes": 23876
+    },
+    {
+      "scope": "state_house",
+      "district": "86",
+      "votes": {
+        "DEM": 8368,
+        "LIB": 515,
+        "REP": 15322
+      },
+      "total_votes": 24205
+    },
+    {
+      "scope": "state_house",
+      "district": "87",
+      "votes": {
+        "DEM": 18269,
+        "LIB": 597,
+        "REP": 14011
+      },
+      "total_votes": 32877
+    },
+    {
+      "scope": "state_house",
+      "district": "88",
+      "votes": {
+        "DEM": 18553,
+        "LIB": 577,
+        "REP": 11404
+      },
+      "total_votes": 30534
+    },
+    {
+      "scope": "state_house",
+      "district": "89",
+      "votes": {
+        "DEM": 10820,
+        "LIB": 352,
+        "REP": 13346
+      },
+      "total_votes": 24518
+    },
+    {
+      "scope": "state_house",
+      "district": "90",
+      "votes": {
+        "DEM": 8337,
+        "LIB": 387,
+        "REP": 15547
+      },
+      "total_votes": 24271
+    },
+    {
+      "scope": "state_house",
+      "district": "91",
+      "votes": {
+        "DEM": 12915,
+        "LIB": 470,
+        "REP": 14085
+      },
+      "total_votes": 27470
+    },
+    {
+      "scope": "state_house",
+      "district": "92",
+      "votes": {
+        "DEM": 13455,
+        "LIB": 519,
+        "REP": 16953
+      },
+      "total_votes": 30927
+    },
+    {
+      "scope": "state_house",
+      "district": "93",
+      "votes": {
+        "DEM": 13636,
+        "LIB": 429,
+        "REP": 14584
+      },
+      "total_votes": 28649
+    },
+    {
+      "scope": "state_house",
+      "district": "94",
+      "votes": {
+        "DEM": 10933,
+        "LIB": 423,
+        "REP": 13455
+      },
+      "total_votes": 24811
+    },
+    {
+      "scope": "state_house",
+      "district": "95",
+      "votes": {
+        "DEM": 11822,
+        "LIB": 301,
+        "REP": 4099
+      },
+      "total_votes": 16222
+    },
+    {
+      "scope": "state_house",
+      "district": "96",
+      "votes": {
+        "DEM": 20189,
+        "LIB": 323,
+        "REP": 8123
+      },
+      "total_votes": 28635
+    },
+    {
+      "scope": "state_house",
+      "district": "97",
+      "votes": {
+        "DEM": 15793,
+        "LIB": 389,
+        "REP": 14379
+      },
+      "total_votes": 30561
+    },
+    {
+      "scope": "state_house",
+      "district": "98",
+      "votes": {
+        "DEM": 14297,
+        "LIB": 452,
+        "REP": 15192
+      },
+      "total_votes": 29941
+    },
+    {
+      "scope": "state_house",
+      "district": "99",
+      "votes": {
+        "DEM": 8419,
+        "LIB": 331,
+        "REP": 13922
+      },
+      "total_votes": 22672
+    },
+    {
+      "scope": "state_house",
+      "district": "100",
+      "votes": {
+        "DEM": 6341,
+        "LIB": 325,
+        "REP": 12280
+      },
+      "total_votes": 18946
+    },
+    {
+      "scope": "state_house",
+      "district": "101",
+      "votes": {
+        "DEM": 10497,
+        "LIB": 321,
+        "REP": 10108
+      },
+      "total_votes": 20926
+    },
+    {
+      "scope": "state_house",
+      "district": "102",
+      "votes": {
+        "DEM": 9942,
+        "LIB": 436,
+        "REP": 14117
+      },
+      "total_votes": 24495
+    },
+    {
+      "scope": "state_house",
+      "district": "103",
+      "votes": {
+        "DEM": 17855,
+        "LIB": 428,
+        "REP": 6646
+      },
+      "total_votes": 24929
+    },
+    {
+      "scope": "state_house",
+      "district": "104",
+      "votes": {
+        "DEM": 13936,
+        "LIB": 330,
+        "REP": 4744
+      },
+      "total_votes": 19010
+    },
+    {
+      "scope": "state_house",
+      "district": "105",
+      "votes": {
+        "DEM": 19739,
+        "LIB": 467,
+        "REP": 7281
+      },
+      "total_votes": 27487
+    },
+    {
+      "scope": "state_house",
+      "district": "106",
+      "votes": {
+        "DEM": 16623,
+        "LIB": 569,
+        "REP": 12221
+      },
+      "total_votes": 29413
+    },
+    {
+      "scope": "state_house",
+      "district": "107",
+      "votes": {
+        "DEM": 7848,
+        "LIB": 361,
+        "REP": 12743
+      },
+      "total_votes": 20952
+    },
+    {
+      "scope": "state_house",
+      "district": "108",
+      "votes": {
+        "DEM": 10024,
+        "LIB": 437,
+        "REP": 11984
+      },
+      "total_votes": 22445
+    },
+    {
+      "scope": "state_house",
+      "district": "109",
+      "votes": {
+        "DEM": 10401,
+        "LIB": 309,
+        "REP": 11803
+      },
+      "total_votes": 22513
+    },
+    {
+      "scope": "state_house",
+      "district": "110",
+      "votes": {
+        "DEM": 4407,
+        "LIB": 204,
+        "REP": 5829
+      },
+      "total_votes": 10440
+    },
+    {
+      "scope": "state_house",
+      "district": "111",
+      "votes": {
+        "DEM": 10115,
+        "LIB": 445,
+        "REP": 15620
+      },
+      "total_votes": 26180
+    },
+    {
+      "scope": "state_house",
+      "district": "112",
+      "votes": {
+        "DEM": 17652,
+        "LIB": 409,
+        "REP": 8893
+      },
+      "total_votes": 26954
+    },
+    {
+      "scope": "state_house",
+      "district": "113",
+      "votes": {
+        "DEM": 13782,
+        "LIB": 294,
+        "REP": 6313
+      },
+      "total_votes": 20389
+    },
+    {
+      "scope": "state_house",
+      "district": "114",
+      "votes": {
+        "DEM": 17442,
+        "LIB": 345,
+        "REP": 8272
+      },
+      "total_votes": 26059
+    },
+    {
+      "scope": "state_house",
+      "district": "115",
+      "votes": {
+        "DEM": 14010,
+        "LIB": 319,
+        "REP": 7396
+      },
+      "total_votes": 21725
+    },
+    {
+      "scope": "state_house",
+      "district": "116",
+      "votes": {
+        "DEM": 6815,
+        "LIB": 184,
+        "REP": 6783
+      },
+      "total_votes": 13782
+    },
+    {
+      "scope": "state_house",
+      "district": "117",
+      "votes": {
+        "DEM": 10060,
+        "LIB": 333,
+        "REP": 14526
+      },
+      "total_votes": 24919
+    },
+    {
+      "scope": "state_house",
+      "district": "118",
+      "votes": {
+        "DEM": 16696,
+        "LIB": 360,
+        "REP": 10325
+      },
+      "total_votes": 27381
+    },
+    {
+      "scope": "state_house",
+      "district": "119",
+      "votes": {
+        "DEM": 11903,
+        "LIB": 316,
+        "REP": 9273
+      },
+      "total_votes": 21492
+    },
+    {
+      "scope": "state_house",
+      "district": "120",
+      "votes": {
+        "DEM": 14628,
+        "LIB": 289,
+        "REP": 10964
+      },
+      "total_votes": 25881
+    },
+    {
+      "scope": "state_house",
+      "district": "121",
+      "votes": {
+        "DEM": 10086,
+        "LIB": 199,
+        "REP": 5900
+      },
+      "total_votes": 16185
+    },
+    {
+      "scope": "state_house",
+      "district": "122",
+      "votes": {
+        "DEM": 11207,
+        "LIB": 520,
+        "REP": 12861
+      },
+      "total_votes": 24588
+    },
+    {
+      "scope": "state_house",
+      "district": "123",
+      "votes": {
+        "DEM": 10473,
+        "LIB": 428,
+        "REP": 11030
+      },
+      "total_votes": 21931
+    },
+    {
+      "scope": "state_house",
+      "district": "124",
+      "votes": {
+        "DEM": 10009,
+        "LIB": 399,
+        "REP": 13292
+      },
+      "total_votes": 23700
+    },
+    {
+      "scope": "state_house",
+      "district": "125",
+      "votes": {
+        "DEM": 14984,
+        "LIB": 539,
+        "REP": 15266
+      },
+      "total_votes": 30789
+    },
+    {
+      "scope": "state_house",
+      "district": "126",
+      "votes": {
+        "DEM": 11827,
+        "LIB": 233,
+        "REP": 5575
+      },
+      "total_votes": 17635
+    },
+    {
+      "scope": "state_house",
+      "district": "127",
+      "votes": {
+        "DEM": 7944,
+        "LIB": 172,
+        "REP": 2578
+      },
+      "total_votes": 10694
+    },
+    {
+      "scope": "state_house",
+      "district": "128",
+      "votes": {
+        "DEM": 14009,
+        "LIB": 379,
+        "REP": 12208
+      },
+      "total_votes": 26596
+    },
+    {
+      "scope": "state_house",
+      "district": "129",
+      "votes": {
+        "DEM": 13047,
+        "LIB": 252,
+        "REP": 5433
+      },
+      "total_votes": 18732
+    },
+    {
+      "scope": "state_house",
+      "district": "130",
+      "votes": {
+        "DEM": 12714,
+        "LIB": 415,
+        "REP": 13808
+      },
+      "total_votes": 26937
+    },
+    {
+      "scope": "state_house",
+      "district": "131",
+      "votes": {
+        "DEM": 18265,
+        "LIB": 405,
+        "REP": 13708
+      },
+      "total_votes": 32378
+    },
+    {
+      "scope": "state_house",
+      "district": "132",
+      "votes": {
+        "DEM": 18616,
+        "LIB": 360,
+        "REP": 8255
+      },
+      "total_votes": 27231
+    },
+    {
+      "scope": "state_house",
+      "district": "133",
+      "votes": {
+        "DEM": 15954,
+        "LIB": 327,
+        "REP": 7126
+      },
+      "total_votes": 23407
+    },
+    {
+      "scope": "state_house",
+      "district": "134",
+      "votes": {
+        "DEM": 12766,
+        "LIB": 261,
+        "REP": 5182
+      },
+      "total_votes": 18209
+    },
+    {
+      "scope": "state_house",
+      "district": "135",
+      "votes": {
+        "DEM": 17934,
+        "LIB": 315,
+        "REP": 5890
+      },
+      "total_votes": 24139
+    },
+    {
+      "scope": "state_house",
+      "district": "136",
+      "votes": {
+        "DEM": 14988,
+        "LIB": 319,
+        "REP": 6557
+      },
+      "total_votes": 21864
+    },
+    {
+      "scope": "state_house",
+      "district": "137",
+      "votes": {
+        "DEM": 18981,
+        "LIB": 412,
+        "REP": 11223
+      },
+      "total_votes": 30616
+    },
+    {
+      "scope": "state_house",
+      "district": "138",
+      "votes": {
+        "DEM": 14801,
+        "LIB": 437,
+        "REP": 13518
+      },
+      "total_votes": 28756
+    },
+    {
+      "scope": "state_house",
+      "district": "139",
+      "votes": {
+        "DEM": 12542,
+        "LIB": 394,
+        "REP": 15391
+      },
+      "total_votes": 28327
+    },
+    {
+      "scope": "state_house",
+      "district": "140",
+      "votes": {
+        "DEM": 16088,
+        "LIB": 346,
+        "REP": 8022
+      },
+      "total_votes": 24456
+    },
+    {
+      "scope": "state_house",
+      "district": "141",
+      "votes": {
+        "DEM": 15756,
+        "LIB": 360,
+        "REP": 7332
+      },
+      "total_votes": 23448
+    },
+    {
+      "scope": "state_house",
+      "district": "142",
+      "votes": {
+        "DEM": 18536,
+        "LIB": 293,
+        "REP": 11098
+      },
+      "total_votes": 29927
+    },
+    {
+      "scope": "state_house",
+      "district": "143",
+      "votes": {
+        "DEM": 19518,
+        "LIB": 420,
+        "REP": 13926
+      },
+      "total_votes": 33864
+    },
+    {
+      "scope": "state_house",
+      "district": "144",
+      "votes": {
+        "DEM": 19351,
+        "LIB": 294,
+        "REP": 11296
+      },
+      "total_votes": 30941
+    },
+    {
+      "scope": "state_house",
+      "district": "145",
+      "votes": {
+        "DEM": 15458,
+        "LIB": 435,
+        "REP": 13720
+      },
+      "total_votes": 29613
+    },
+    {
+      "scope": "state_house",
+      "district": "146",
+      "votes": {
+        "DEM": 17111,
+        "LIB": 328,
+        "REP": 8147
+      },
+      "total_votes": 25586
+    },
+    {
+      "scope": "state_house",
+      "district": "147",
+      "votes": {
+        "DEM": 17717,
+        "LIB": 331,
+        "REP": 13743
+      },
+      "total_votes": 31791
+    },
+    {
+      "scope": "state_house",
+      "district": "148",
+      "votes": {
+        "DEM": 27841,
+        "LIB": 193,
+        "REP": 5168
+      },
+      "total_votes": 33202
+    },
+    {
+      "scope": "state_house",
+      "district": "149",
+      "votes": {
+        "DEM": 23007,
+        "LIB": 284,
+        "REP": 5654
+      },
+      "total_votes": 28945
+    },
+    {
+      "scope": "state_house",
+      "district": "150",
+      "votes": {
+        "DEM": 20063,
+        "LIB": 272,
+        "REP": 8657
+      },
+      "total_votes": 28992
+    },
+    {
+      "scope": "state_house",
+      "district": "151",
+      "votes": {
+        "DEM": 23451,
+        "LIB": 277,
+        "REP": 8317
+      },
+      "total_votes": 32045
+    },
+    {
+      "scope": "state_house",
+      "district": "152",
+      "votes": {
+        "DEM": 19180,
+        "LIB": 243,
+        "REP": 7385
+      },
+      "total_votes": 26808
+    },
+    {
+      "scope": "state_house",
+      "district": "153",
+      "votes": {
+        "DEM": 24359,
+        "LIB": 263,
+        "REP": 6744
+      },
+      "total_votes": 31366
+    },
+    {
+      "scope": "state_house",
+      "district": "154",
+      "votes": {
+        "DEM": 28024,
+        "LIB": 216,
+        "REP": 3804
+      },
+      "total_votes": 32044
+    },
+    {
+      "scope": "state_house",
+      "district": "155",
+      "votes": {
+        "DEM": 21611,
+        "LIB": 336,
+        "REP": 9798
+      },
+      "total_votes": 31745
+    },
+    {
+      "scope": "state_house",
+      "district": "156",
+      "votes": {
+        "DEM": 20700,
+        "LIB": 277,
+        "REP": 8246
+      },
+      "total_votes": 29223
+    },
+    {
+      "scope": "state_house",
+      "district": "157",
+      "votes": {
+        "DEM": 22942,
+        "LIB": 284,
+        "REP": 8659
+      },
+      "total_votes": 31885
+    },
+    {
+      "scope": "state_house",
+      "district": "158",
+      "votes": {
+        "DEM": 20222,
+        "LIB": 286,
+        "REP": 8649
+      },
+      "total_votes": 29157
+    },
+    {
+      "scope": "state_house",
+      "district": "159",
+      "votes": {
+        "DEM": 13492,
+        "LIB": 184,
+        "REP": 3791
+      },
+      "total_votes": 17467
+    },
+    {
+      "scope": "state_house",
+      "district": "160",
+      "votes": {
+        "DEM": 20528,
+        "LIB": 309,
+        "REP": 11922
+      },
+      "total_votes": 32759
+    },
+    {
+      "scope": "state_house",
+      "district": "161",
+      "votes": {
+        "DEM": 19348,
+        "LIB": 284,
+        "REP": 8577
+      },
+      "total_votes": 28209
+    },
+    {
+      "scope": "state_house",
+      "district": "162",
+      "votes": {
+        "DEM": 16698,
+        "LIB": 253,
+        "REP": 7293
+      },
+      "total_votes": 24244
+    },
+    {
+      "scope": "state_house",
+      "district": "163",
+      "votes": {
+        "DEM": 18308,
+        "LIB": 215,
+        "REP": 5643
+      },
+      "total_votes": 24166
+    },
+    {
+      "scope": "state_house",
+      "district": "164",
+      "votes": {
+        "DEM": 16092,
+        "LIB": 146,
+        "REP": 2022
+      },
+      "total_votes": 18260
+    },
+    {
+      "scope": "state_house",
+      "district": "165",
+      "votes": {
+        "DEM": 21914,
+        "LIB": 265,
+        "REP": 9396
+      },
+      "total_votes": 31575
+    },
+    {
+      "scope": "state_house",
+      "district": "166",
+      "votes": {
+        "DEM": 23634,
+        "LIB": 265,
+        "REP": 8565
+      },
+      "total_votes": 32464
+    },
+    {
+      "scope": "state_house",
+      "district": "167",
+      "votes": {
+        "DEM": 21846,
+        "LIB": 338,
+        "REP": 8282
+      },
+      "total_votes": 30466
+    },
+    {
+      "scope": "state_house",
+      "district": "168",
+      "votes": {
+        "DEM": 20458,
+        "LIB": 248,
+        "REP": 8331
+      },
+      "total_votes": 29037
+    },
+    {
+      "scope": "state_house",
+      "district": "169",
+      "votes": {
+        "DEM": 11737,
+        "LIB": 436,
+        "REP": 13848
+      },
+      "total_votes": 26021
+    },
+    {
+      "scope": "state_house",
+      "district": "170",
+      "votes": {
+        "DEM": 11032,
+        "LIB": 178,
+        "REP": 6743
+      },
+      "total_votes": 17953
+    },
+    {
+      "scope": "state_house",
+      "district": "171",
+      "votes": {
+        "DEM": 10013,
+        "LIB": 433,
+        "REP": 13254
+      },
+      "total_votes": 23700
+    },
+    {
+      "scope": "state_house",
+      "district": "172",
+      "votes": {
+        "DEM": 11567,
+        "LIB": 172,
+        "REP": 5285
+      },
+      "total_votes": 17024
+    },
+    {
+      "scope": "state_house",
+      "district": "173",
+      "votes": {
+        "DEM": 9816,
+        "LIB": 174,
+        "REP": 4360
+      },
+      "total_votes": 14350
+    },
+    {
+      "scope": "state_house",
+      "district": "174",
+      "votes": {
+        "DEM": 10804,
+        "LIB": 130,
+        "REP": 4340
+      },
+      "total_votes": 15274
+    },
+    {
+      "scope": "state_house",
+      "district": "175",
+      "votes": {
+        "DEM": 27083,
+        "LIB": 233,
+        "REP": 1919
+      },
+      "total_votes": 29235
+    },
+    {
+      "scope": "state_house",
+      "district": "176",
+      "votes": {
+        "DEM": 12800,
+        "LIB": 454,
+        "REP": 11158
+      },
+      "total_votes": 24412
+    },
+    {
+      "scope": "state_house",
+      "district": "177",
+      "votes": {
+        "DEM": 13421,
+        "LIB": 191,
+        "REP": 3649
+      },
+      "total_votes": 17261
+    },
+    {
+      "scope": "state_house",
+      "district": "178",
+      "votes": {
+        "DEM": 19223,
+        "LIB": 330,
+        "REP": 14424
+      },
+      "total_votes": 33977
+    },
+    {
+      "scope": "state_house",
+      "district": "179",
+      "votes": {
+        "DEM": 10263,
+        "LIB": 111,
+        "REP": 1026
+      },
+      "total_votes": 11400
+    },
+    {
+      "scope": "state_house",
+      "district": "180",
+      "votes": {
+        "DEM": 7955,
+        "LIB": 82,
+        "REP": 1135
+      },
+      "total_votes": 9172
+    },
+    {
+      "scope": "state_house",
+      "district": "181",
+      "votes": {
+        "DEM": 18669,
+        "LIB": 184,
+        "REP": 568
+      },
+      "total_votes": 19421
+    },
+    {
+      "scope": "state_house",
+      "district": "182",
+      "votes": {
+        "DEM": 28541,
+        "LIB": 181,
+        "REP": 1636
+      },
+      "total_votes": 30358
+    },
+    {
+      "scope": "state_house",
+      "district": "183",
+      "votes": {
+        "DEM": 14945,
+        "LIB": 436,
+        "REP": 13369
+      },
+      "total_votes": 28750
+    },
+    {
+      "scope": "state_house",
+      "district": "184",
+      "votes": {
+        "DEM": 16925,
+        "LIB": 186,
+        "REP": 3328
+      },
+      "total_votes": 20439
+    },
+    {
+      "scope": "state_house",
+      "district": "185",
+      "votes": {
+        "DEM": 15080,
+        "LIB": 136,
+        "REP": 3737
+      },
+      "total_votes": 18953
+    },
+    {
+      "scope": "state_house",
+      "district": "186",
+      "votes": {
+        "DEM": 22704,
+        "LIB": 150,
+        "REP": 1152
+      },
+      "total_votes": 24006
+    },
+    {
+      "scope": "state_house",
+      "district": "187",
+      "votes": {
+        "DEM": 17663,
+        "LIB": 403,
+        "REP": 12740
+      },
+      "total_votes": 30806
+    },
+    {
+      "scope": "state_house",
+      "district": "188",
+      "votes": {
+        "DEM": 21061,
+        "LIB": 146,
+        "REP": 453
+      },
+      "total_votes": 21660
+    },
+    {
+      "scope": "state_house",
+      "district": "189",
+      "votes": {
+        "DEM": 14114,
+        "LIB": 328,
+        "REP": 7099
+      },
+      "total_votes": 21541
+    },
+    {
+      "scope": "state_house",
+      "district": "190",
+      "votes": {
+        "DEM": 18263,
+        "LIB": 112,
+        "REP": 427
+      },
+      "total_votes": 18802
+    },
+    {
+      "scope": "state_house",
+      "district": "191",
+      "votes": {
+        "DEM": 18294,
+        "LIB": 88,
+        "REP": 524
+      },
+      "total_votes": 18906
+    },
+    {
+      "scope": "state_house",
+      "district": "192",
+      "votes": {
+        "DEM": 20930,
+        "LIB": 138,
+        "REP": 554
+      },
+      "total_votes": 21622
+    },
+    {
+      "scope": "state_house",
+      "district": "193",
+      "votes": {
+        "DEM": 10243,
+        "LIB": 379,
+        "REP": 13514
+      },
+      "total_votes": 24136
+    },
+    {
+      "scope": "state_house",
+      "district": "194",
+      "votes": {
+        "DEM": 25576,
+        "LIB": 275,
+        "REP": 3148
+      },
+      "total_votes": 28999
+    },
+    {
+      "scope": "state_house",
+      "district": "195",
+      "votes": {
+        "DEM": 21788,
+        "LIB": 183,
+        "REP": 723
+      },
+      "total_votes": 22694
+    },
+    {
+      "scope": "state_house",
+      "district": "196",
+      "votes": {
+        "DEM": 12089,
+        "LIB": 456,
+        "REP": 14426
+      },
+      "total_votes": 26971
+    },
+    {
+      "scope": "state_house",
+      "district": "197",
+      "votes": {
+        "DEM": 12241,
+        "LIB": 106,
+        "REP": 852
+      },
+      "total_votes": 13199
+    },
+    {
+      "scope": "state_house",
+      "district": "198",
+      "votes": {
+        "DEM": 18019,
+        "LIB": 150,
+        "REP": 602
+      },
+      "total_votes": 18771
+    },
+    {
+      "scope": "state_house",
+      "district": "199",
+      "votes": {
+        "DEM": 13819,
+        "LIB": 483,
+        "REP": 11864
+      },
+      "total_votes": 26166
+    },
+    {
+      "scope": "state_house",
+      "district": "200",
+      "votes": {
+        "DEM": 30886,
+        "LIB": 179,
+        "REP": 671
+      },
+      "total_votes": 31736
+    },
+    {
+      "scope": "state_house",
+      "district": "201",
+      "votes": {
+        "DEM": 21195,
+        "LIB": 162,
+        "REP": 410
+      },
+      "total_votes": 21767
+    },
+    {
+      "scope": "state_house",
+      "district": "202",
+      "votes": {
+        "DEM": 7693,
+        "LIB": 90,
+        "REP": 1624
+      },
+      "total_votes": 9407
+    },
+    {
+      "scope": "state_house",
+      "district": "203",
+      "votes": {
+        "DEM": 13597,
+        "LIB": 135,
+        "REP": 1719
+      },
+      "total_votes": 15451
+    },
+    {
+      "scope": "state_senate",
+      "district": "1",
+      "votes": {
+        "DEM": 83775,
+        "LIB": 672,
+        "REP": 8470
+      },
+      "total_votes": 92917
+    },
+    {
+      "scope": "state_senate",
+      "district": "2",
+      "votes": {
+        "DEM": 39696,
+        "LIB": 467,
+        "REP": 7552
+      },
+      "total_votes": 47715
+    },
+    {
+      "scope": "state_senate",
+      "district": "3",
+      "votes": {
+        "DEM": 66562,
+        "LIB": 593,
+        "REP": 2800
+      },
+      "total_votes": 69955
+    },
+    {
+      "scope": "state_senate",
+      "district": "4",
+      "votes": {
+        "DEM": 108092,
+        "LIB": 832,
+        "REP": 11302
+      },
+      "total_votes": 120226
+    },
+    {
+      "scope": "state_senate",
+      "district": "5",
+      "votes": {
+        "DEM": 45297,
+        "LIB": 680,
+        "REP": 21177
+      },
+      "total_votes": 67154
+    },
+    {
+      "scope": "state_senate",
+      "district": "6",
+      "votes": {
+        "DEM": 75014,
+        "LIB": 1259,
+        "REP": 46719
+      },
+      "total_votes": 122992
+    },
+    {
+      "scope": "state_senate",
+      "district": "7",
+      "votes": {
+        "DEM": 88590,
+        "LIB": 788,
+        "REP": 7390
+      },
+      "total_votes": 96768
+    },
+    {
+      "scope": "state_senate",
+      "district": "8",
+      "votes": {
+        "DEM": 77086,
+        "LIB": 553,
+        "REP": 7106
+      },
+      "total_votes": 84745
+    },
+    {
+      "scope": "state_senate",
+      "district": "9",
+      "votes": {
+        "DEM": 31979,
+        "LIB": 463,
+        "REP": 15748
+      },
+      "total_votes": 48190
+    },
+    {
+      "scope": "state_senate",
+      "district": "10",
+      "votes": {
+        "DEM": 87379,
+        "LIB": 1493,
+        "REP": 41446
+      },
+      "total_votes": 130318
+    },
+    {
+      "scope": "state_senate",
+      "district": "11",
+      "votes": {
+        "DEM": 36684,
+        "LIB": 812,
+        "REP": 18488
+      },
+      "total_votes": 55984
+    },
+    {
+      "scope": "state_senate",
+      "district": "12",
+      "votes": {
+        "DEM": 87914,
+        "LIB": 1145,
+        "REP": 36440
+      },
+      "total_votes": 125499
+    },
+    {
+      "scope": "state_senate",
+      "district": "13",
+      "votes": {
+        "DEM": 39157,
+        "LIB": 987,
+        "REP": 33482
+      },
+      "total_votes": 73626
+    },
+    {
+      "scope": "state_senate",
+      "district": "14",
+      "votes": {
+        "DEM": 56671,
+        "LIB": 1271,
+        "REP": 30689
+      },
+      "total_votes": 88631
+    },
+    {
+      "scope": "state_senate",
+      "district": "15",
+      "votes": {
+        "DEM": 56911,
+        "LIB": 1556,
+        "REP": 26986
+      },
+      "total_votes": 85453
+    },
+    {
+      "scope": "state_senate",
+      "district": "16",
+      "votes": {
+        "DEM": 71276,
+        "LIB": 1725,
+        "REP": 52651
+      },
+      "total_votes": 125652
+    },
+    {
+      "scope": "state_senate",
+      "district": "17",
+      "votes": {
+        "DEM": 82963,
+        "LIB": 829,
+        "REP": 19642
+      },
+      "total_votes": 103434
+    },
+    {
+      "scope": "state_senate",
+      "district": "18",
+      "votes": {
+        "DEM": 67780,
+        "LIB": 1466,
+        "REP": 35235
+      },
+      "total_votes": 104481
+    },
+    {
+      "scope": "state_senate",
+      "district": "19",
+      "votes": {
+        "DEM": 61383,
+        "LIB": 880,
+        "REP": 27330
+      },
+      "total_votes": 89593
+    },
+    {
+      "scope": "state_senate",
+      "district": "20",
+      "votes": {
+        "DEM": 51531,
+        "LIB": 1560,
+        "REP": 54916
+      },
+      "total_votes": 108007
+    },
+    {
+      "scope": "state_senate",
+      "district": "21",
+      "votes": {
+        "DEM": 30644,
+        "LIB": 1370,
+        "REP": 48831
+      },
+      "total_votes": 80845
+    },
+    {
+      "scope": "state_senate",
+      "district": "22",
+      "votes": {
+        "DEM": 59896,
+        "LIB": 1170,
+        "REP": 29208
+      },
+      "total_votes": 90274
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "votes": {
+        "DEM": 34982,
+        "LIB": 1360,
+        "REP": 56798
+      },
+      "total_votes": 93140
+    },
+    {
+      "scope": "state_senate",
+      "district": "24",
+      "votes": {
+        "DEM": 70304,
+        "LIB": 1418,
+        "REP": 45256
+      },
+      "total_votes": 116978
+    },
+    {
+      "scope": "state_senate",
+      "district": "25",
+      "votes": {
+        "DEM": 37680,
+        "LIB": 1418,
+        "REP": 46551
+      },
+      "total_votes": 85649
+    },
+    {
+      "scope": "state_senate",
+      "district": "26",
+      "votes": {
+        "DEM": 73871,
+        "LIB": 942,
+        "REP": 28731
+      },
+      "total_votes": 103544
+    },
+    {
+      "scope": "state_senate",
+      "district": "27",
+      "votes": {
+        "DEM": 33270,
+        "LIB": 1239,
+        "REP": 43693
+      },
+      "total_votes": 78202
+    },
+    {
+      "scope": "state_senate",
+      "district": "28",
+      "votes": {
+        "DEM": 50116,
+        "LIB": 1732,
+        "REP": 55290
+      },
+      "total_votes": 107138
+    },
+    {
+      "scope": "state_senate",
+      "district": "29",
+      "votes": {
+        "DEM": 21941,
+        "LIB": 963,
+        "REP": 27596
+      },
+      "total_votes": 50500
+    },
+    {
+      "scope": "state_senate",
+      "district": "30",
+      "votes": {
+        "DEM": 29701,
+        "LIB": 1329,
+        "REP": 56549
+      },
+      "total_votes": 87579
+    },
+    {
+      "scope": "state_senate",
+      "district": "31",
+      "votes": {
+        "DEM": 51212,
+        "LIB": 1714,
+        "REP": 42616
+      },
+      "total_votes": 95542
+    },
+    {
+      "scope": "state_senate",
+      "district": "32",
+      "votes": {
+        "DEM": 31230,
+        "LIB": 1288,
+        "REP": 54166
+      },
+      "total_votes": 86684
+    },
+    {
+      "scope": "state_senate",
+      "district": "33",
+      "votes": {
+        "DEM": 40815,
+        "LIB": 1597,
+        "REP": 57581
+      },
+      "total_votes": 99993
+    },
+    {
+      "scope": "state_senate",
+      "district": "34",
+      "votes": {
+        "DEM": 56703,
+        "LIB": 2130,
+        "REP": 54561
+      },
+      "total_votes": 113394
+    },
+    {
+      "scope": "state_senate",
+      "district": "35",
+      "votes": {
+        "DEM": 38351,
+        "LIB": 1476,
+        "REP": 49190
+      },
+      "total_votes": 89017
+    },
+    {
+      "scope": "state_senate",
+      "district": "36",
+      "votes": {
+        "DEM": 62525,
+        "LIB": 1667,
+        "REP": 56273
+      },
+      "total_votes": 120465
+    },
+    {
+      "scope": "state_senate",
+      "district": "37",
+      "votes": {
+        "DEM": 58583,
+        "LIB": 1002,
+        "REP": 35876
+      },
+      "total_votes": 95461
+    },
+    {
+      "scope": "state_senate",
+      "district": "38",
+      "votes": {
+        "DEM": 78145,
+        "LIB": 1252,
+        "REP": 37608
+      },
+      "total_votes": 117005
+    },
+    {
+      "scope": "state_senate",
+      "district": "39",
+      "votes": {
+        "DEM": 48067,
+        "LIB": 1405,
+        "REP": 50847
+      },
+      "total_votes": 100319
+    },
+    {
+      "scope": "state_senate",
+      "district": "40",
+      "votes": {
+        "DEM": 57906,
+        "LIB": 1597,
+        "REP": 39114
+      },
+      "total_votes": 98617
+    },
+    {
+      "scope": "state_senate",
+      "district": "41",
+      "votes": {
+        "DEM": 35303,
+        "LIB": 1396,
+        "REP": 47785
+      },
+      "total_votes": 84484
+    },
+    {
+      "scope": "state_senate",
+      "district": "42",
+      "votes": {
+        "DEM": 78197,
+        "LIB": 1179,
+        "REP": 20693
+      },
+      "total_votes": 100069
+    },
+    {
+      "scope": "state_senate",
+      "district": "43",
+      "votes": {
+        "DEM": 84831,
+        "LIB": 848,
+        "REP": 12346
+      },
+      "total_votes": 98025
+    },
+    {
+      "scope": "state_senate",
+      "district": "44",
+      "votes": {
+        "DEM": 80438,
+        "LIB": 1389,
+        "REP": 39313
+      },
+      "total_votes": 121140
+    },
+    {
+      "scope": "state_senate",
+      "district": "45",
+      "votes": {
+        "DEM": 57815,
+        "LIB": 1034,
+        "REP": 27924
+      },
+      "total_votes": 86773
+    },
+    {
+      "scope": "state_senate",
+      "district": "46",
+      "votes": {
+        "DEM": 47013,
+        "LIB": 1479,
+        "REP": 47067
+      },
+      "total_votes": 95559
+    },
+    {
+      "scope": "state_senate",
+      "district": "47",
+      "votes": {
+        "DEM": 42863,
+        "LIB": 1321,
+        "REP": 37325
+      },
+      "total_votes": 81509
+    },
+    {
+      "scope": "state_senate",
+      "district": "48",
+      "votes": {
+        "DEM": 43525,
+        "LIB": 1551,
+        "REP": 54295
+      },
+      "total_votes": 99371
+    },
+    {
+      "scope": "state_senate",
+      "district": "49",
+      "votes": {
+        "DEM": 52307,
+        "LIB": 1097,
+        "REP": 29149
+      },
+      "total_votes": 82553
+    },
+    {
+      "scope": "state_senate",
+      "district": "50",
+      "votes": {
+        "DEM": 40411,
+        "LIB": 1480,
+        "REP": 51254
+      },
+      "total_votes": 93145
+    }
+  ],
+  "governor_fallbacks": [
+    {
+      "scope": "congressional",
+      "district": "15",
+      "county": "CLARION",
+      "party": "DEM",
+      "votes": 4394
+    },
+    {
+      "scope": "congressional",
+      "district": "15",
+      "county": "CLARION",
+      "party": "LIB",
+      "votes": 202
+    },
+    {
+      "scope": "congressional",
+      "district": "15",
+      "county": "CLARION",
+      "party": "REP",
+      "votes": 8286
+    },
+    {
+      "scope": "congressional",
+      "district": "15",
+      "county": "MCKEAN",
+      "party": "DEM",
+      "votes": 4304
+    },
+    {
+      "scope": "congressional",
+      "district": "15",
+      "county": "MCKEAN",
+      "party": "LIB",
+      "votes": 228
+    },
+    {
+      "scope": "congressional",
+      "district": "15",
+      "county": "MCKEAN",
+      "party": "REP",
+      "votes": 7970
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "BRADFORD",
+      "party": "DEM",
+      "votes": 7050
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "BRADFORD",
+      "party": "LIB",
+      "votes": 289
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "BRADFORD",
+      "party": "REP",
+      "votes": 13652
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "COLUMBIA",
+      "party": "DEM",
+      "votes": 10401
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "COLUMBIA",
+      "party": "LIB",
+      "votes": 309
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "COLUMBIA",
+      "party": "REP",
+      "votes": 11803
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "SULLIVAN",
+      "party": "DEM",
+      "votes": 993
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "SULLIVAN",
+      "party": "LIB",
+      "votes": 49
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "SULLIVAN",
+      "party": "REP",
+      "votes": 1629
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "WYOMING",
+      "party": "DEM",
+      "votes": 4407
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "WYOMING",
+      "party": "LIB",
+      "votes": 204
+    },
+    {
+      "scope": "congressional",
+      "district": "9",
+      "county": "WYOMING",
+      "party": "REP",
+      "votes": 5829
+    },
+    {
+      "scope": "state_house",
+      "district": "109",
+      "county": "COLUMBIA",
+      "party": "DEM",
+      "votes": 10401
+    },
+    {
+      "scope": "state_house",
+      "district": "109",
+      "county": "COLUMBIA",
+      "party": "LIB",
+      "votes": 309
+    },
+    {
+      "scope": "state_house",
+      "district": "109",
+      "county": "COLUMBIA",
+      "party": "REP",
+      "votes": 11803
+    },
+    {
+      "scope": "state_house",
+      "district": "110",
+      "county": "WYOMING",
+      "party": "DEM",
+      "votes": 4407
+    },
+    {
+      "scope": "state_house",
+      "district": "110",
+      "county": "WYOMING",
+      "party": "LIB",
+      "votes": 204
+    },
+    {
+      "scope": "state_house",
+      "district": "110",
+      "county": "WYOMING",
+      "party": "REP",
+      "votes": 5829
+    },
+    {
+      "scope": "state_house",
+      "district": "63",
+      "county": "CLARION",
+      "party": "DEM",
+      "votes": 4394
+    },
+    {
+      "scope": "state_house",
+      "district": "63",
+      "county": "CLARION",
+      "party": "LIB",
+      "votes": 202
+    },
+    {
+      "scope": "state_house",
+      "district": "63",
+      "county": "CLARION",
+      "party": "REP",
+      "votes": 8286
+    },
+    {
+      "scope": "state_house",
+      "district": "67",
+      "county": "MCKEAN",
+      "party": "DEM",
+      "votes": 4304
+    },
+    {
+      "scope": "state_house",
+      "district": "67",
+      "county": "MCKEAN",
+      "party": "LIB",
+      "votes": 228
+    },
+    {
+      "scope": "state_house",
+      "district": "67",
+      "county": "MCKEAN",
+      "party": "REP",
+      "votes": 7970
+    },
+    {
+      "scope": "state_house",
+      "district": "84",
+      "county": "SULLIVAN",
+      "party": "DEM",
+      "votes": 993
+    },
+    {
+      "scope": "state_house",
+      "district": "84",
+      "county": "SULLIVAN",
+      "party": "LIB",
+      "votes": 49
+    },
+    {
+      "scope": "state_house",
+      "district": "84",
+      "county": "SULLIVAN",
+      "party": "REP",
+      "votes": 1629
+    },
+    {
+      "scope": "state_senate",
+      "district": "20",
+      "county": "WYOMING",
+      "party": "DEM",
+      "votes": 4407
+    },
+    {
+      "scope": "state_senate",
+      "district": "20",
+      "county": "WYOMING",
+      "party": "LIB",
+      "votes": 204
+    },
+    {
+      "scope": "state_senate",
+      "district": "20",
+      "county": "WYOMING",
+      "party": "REP",
+      "votes": 5829
+    },
+    {
+      "scope": "state_senate",
+      "district": "21",
+      "county": "CLARION",
+      "party": "DEM",
+      "votes": 4394
+    },
+    {
+      "scope": "state_senate",
+      "district": "21",
+      "county": "CLARION",
+      "party": "LIB",
+      "votes": 202
+    },
+    {
+      "scope": "state_senate",
+      "district": "21",
+      "county": "CLARION",
+      "party": "REP",
+      "votes": 8286
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "county": "BRADFORD",
+      "party": "DEM",
+      "votes": 7050
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "county": "BRADFORD",
+      "party": "LIB",
+      "votes": 289
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "county": "BRADFORD",
+      "party": "REP",
+      "votes": 13652
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "county": "SULLIVAN",
+      "party": "DEM",
+      "votes": 993
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "county": "SULLIVAN",
+      "party": "LIB",
+      "votes": 49
+    },
+    {
+      "scope": "state_senate",
+      "district": "23",
+      "county": "SULLIVAN",
+      "party": "REP",
+      "votes": 1629
+    },
+    {
+      "scope": "state_senate",
+      "district": "25",
+      "county": "MCKEAN",
+      "party": "DEM",
+      "votes": 4304
+    },
+    {
+      "scope": "state_senate",
+      "district": "25",
+      "county": "MCKEAN",
+      "party": "LIB",
+      "votes": 228
+    },
+    {
+      "scope": "state_senate",
+      "district": "25",
+      "county": "MCKEAN",
+      "party": "REP",
+      "votes": 7970
+    },
+    {
+      "scope": "state_senate",
+      "district": "27",
+      "county": "COLUMBIA",
+      "party": "DEM",
+      "votes": 10401
+    },
+    {
+      "scope": "state_senate",
+      "district": "27",
+      "county": "COLUMBIA",
+      "party": "LIB",
+      "votes": 309
+    },
+    {
+      "scope": "state_senate",
+      "district": "27",
+      "county": "COLUMBIA",
+      "party": "REP",
+      "votes": 11803
+    }
+  ],
+  "governor_unresolved": {
+    "state_senate": [
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - 003E115",
+        "votes": {
+          "DEM": 269,
+          "REP": 126,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - 003E120",
+        "votes": {
+          "DEM": 211,
+          "REP": 145,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - 003E145",
+        "votes": {
+          "DEM": 92,
+          "REP": 130,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Baldwin Br Dist 1",
+        "votes": {
+          "DEM": 265,
+          "REP": 104,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Baldwin Br Dist 2",
+        "votes": {
+          "DEM": 473,
+          "REP": 186,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Baldwin Tp Dist 1",
+        "votes": {
+          "DEM": 350,
+          "REP": 164,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Baldwin Tp Dist 2",
+        "votes": {
+          "DEM": 297,
+          "REP": 129,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Chalfant Dist 1",
+        "votes": {
+          "DEM": 230,
+          "REP": 97,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Collier Dist 1",
+        "votes": {
+          "DEM": 663,
+          "REP": 444,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Collier Dist 2",
+        "votes": {
+          "DEM": 464,
+          "REP": 418,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Collier Dist 3",
+        "votes": {
+          "DEM": 566,
+          "REP": 282,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Collier Dist 4",
+        "votes": {
+          "DEM": 323,
+          "REP": 130,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Collier Dist 5",
+        "votes": {
+          "DEM": 284,
+          "REP": 296,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Collier Dist 6",
+        "votes": {
+          "DEM": 412,
+          "REP": 184,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Coraopolis Ward 2",
+        "votes": {
+          "DEM": 255,
+          "REP": 92,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Elizabeth Tp Ward 3",
+        "votes": {
+          "DEM": 401,
+          "REP": 407,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Elizabeth Tp Ward 5 Dist 1",
+        "votes": {
+          "DEM": 96,
+          "REP": 128,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Elizabeth Tp Ward 5 Dist 2",
+        "votes": {
+          "DEM": 222,
+          "REP": 208,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Elizabeth Tp Ward 6 Dist 1",
+        "votes": {
+          "DEM": 150,
+          "REP": 193,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Elizabeth Tp Ward 6 Dist 2",
+        "votes": {
+          "DEM": 173,
+          "REP": 228,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Franklin Pk Ward 2 Dist 3",
+        "votes": {
+          "DEM": 629,
+          "REP": 356,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Heidelberg",
+        "votes": {
+          "DEM": 295,
+          "REP": 169,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Jefferson Hl Dist 9",
+        "votes": {
+          "DEM": 428,
+          "REP": 323,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Leetsdale",
+        "votes": {
+          "DEM": 309,
+          "REP": 153,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Marshall Dist 4",
+        "votes": {
+          "DEM": 490,
+          "REP": 299,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Marshall Dist 5",
+        "votes": {
+          "DEM": 417,
+          "REP": 196,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Marshall Dist 6",
+        "votes": {
+          "DEM": 417,
+          "REP": 237,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Marshall Dist 7",
+        "votes": {
+          "DEM": 404,
+          "REP": 249,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED McDonald",
+        "votes": {
+          "DEM": 47,
+          "REP": 56,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Moon Dist 14",
+        "votes": {
+          "DEM": 237,
+          "REP": 113,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Moon Dist 15",
+        "votes": {
+          "DEM": 413,
+          "REP": 206,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Moon Dist 16",
+        "votes": {
+          "DEM": 507,
+          "REP": 305,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Oakmont Dist 6",
+        "votes": {
+          "DEM": 584,
+          "REP": 229,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Ohio Dist 3",
+        "votes": {
+          "DEM": 903,
+          "REP": 357,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Rankin Ward 1",
+        "votes": {
+          "DEM": 118,
+          "REP": 9,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Rankin Ward 2",
+        "votes": {
+          "DEM": 147,
+          "REP": 11,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Rankin Ward 3",
+        "votes": {
+          "DEM": 126,
+          "REP": 7,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Fayette Dist 10",
+        "votes": {
+          "DEM": 265,
+          "REP": 158,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Fayette Dist 11",
+        "votes": {
+          "DEM": 354,
+          "REP": 237,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Fayette Dist 12",
+        "votes": {
+          "DEM": 455,
+          "REP": 231,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Fayette Dist 7",
+        "votes": {
+          "DEM": 212,
+          "REP": 171,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Fayette Dist 8",
+        "votes": {
+          "DEM": 617,
+          "REP": 341,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Fayette Dist 9",
+        "votes": {
+          "DEM": 214,
+          "REP": 105,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED South Park Dist 13",
+        "votes": {
+          "DEM": 411,
+          "REP": 313,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Thornburg",
+        "votes": {
+          "DEM": 213,
+          "REP": 87,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - UNMATCHED Trafford",
+        "votes": {
+          "DEM": 15,
+          "REP": 10,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED DARLINGTON BOROUGH",
+        "votes": {
+          "DEM": 37,
+          "REP": 42,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED FRANKLIN TOWNSHIP 1",
+        "votes": {
+          "DEM": 188,
+          "REP": 398,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED FRANKLIN TOWNSHIP 2",
+        "votes": {
+          "DEM": 411,
+          "REP": 536,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED NEW SEWICKLEY TOWNSHIP 1",
+        "votes": {
+          "DEM": 771,
+          "REP": 717,
+          "LIB": 28
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED NEW SEWICKLEY TOWNSHIP 2",
+        "votes": {
+          "DEM": 435,
+          "REP": 501,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED NEW SEWICKLEY TOWNSHIP 3",
+        "votes": {
+          "DEM": 252,
+          "REP": 425,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "BEAVER",
+        "precinct": "BEAVER - UNMATCHED NORTH SEWICKLEY TOWNSHIP 4",
+        "votes": {
+          "DEM": 93,
+          "REP": 80,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Alsace Twp 2",
+        "votes": {
+          "DEM": 318,
+          "REP": 401,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Caernarvon Twp 2",
+        "votes": {
+          "DEM": 457,
+          "REP": 457,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Cumru Twp 7",
+        "votes": {
+          "DEM": 477,
+          "REP": 240,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Exeter Twp 10",
+        "votes": {
+          "DEM": 424,
+          "REP": 355,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Exeter Twp 11",
+        "votes": {
+          "DEM": 484,
+          "REP": 243,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Exeter Twp 8",
+        "votes": {
+          "DEM": 819,
+          "REP": 581,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Exeter Twp 9",
+        "votes": {
+          "DEM": 486,
+          "REP": 328,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Fleetwood Boro 2",
+        "votes": {
+          "DEM": 409,
+          "REP": 349,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Lyons Boro",
+        "votes": {
+          "DEM": 99,
+          "REP": 70,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Mohnton Boro",
+        "votes": {
+          "DEM": 639,
+          "REP": 458,
+          "LIB": 21
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Mt Penn Boro",
+        "votes": {
+          "DEM": 678,
+          "REP": 234,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Muhlenberg Twp 10",
+        "votes": {
+          "DEM": 471,
+          "REP": 261,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Muhlenberg Twp 9",
+        "votes": {
+          "DEM": 518,
+          "REP": 276,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Reading 5-1",
+        "votes": {
+          "DEM": 130,
+          "REP": 19,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Reading 7-1",
+        "votes": {
+          "DEM": 246,
+          "REP": 53,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Reading 8-1",
+        "votes": {
+          "DEM": 217,
+          "REP": 50,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Richmond Twp",
+        "votes": {
+          "DEM": 609,
+          "REP": 626,
+          "LIB": 22
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Robeson Twp 4",
+        "votes": {
+          "DEM": 331,
+          "REP": 426,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Ruscombmanor Twp 2",
+        "votes": {
+          "DEM": 465,
+          "REP": 609,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Sinking Spring Boro 2",
+        "votes": {
+          "DEM": 501,
+          "REP": 276,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Spring Twp 10",
+        "votes": {
+          "DEM": 600,
+          "REP": 328,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Spring Twp 11",
+        "votes": {
+          "DEM": 505,
+          "REP": 399,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Spring Twp 12",
+        "votes": {
+          "DEM": 399,
+          "REP": 519,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Spring Twp 13",
+        "votes": {
+          "DEM": 580,
+          "REP": 286,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Spring Twp 9",
+        "votes": {
+          "DEM": 408,
+          "REP": 186,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED West Reading Boro 1",
+        "votes": {
+          "DEM": 481,
+          "REP": 153,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED West Reading Boro 3",
+        "votes": {
+          "DEM": 550,
+          "REP": 167,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Wyomissing Boro 5",
+        "votes": {
+          "DEM": 789,
+          "REP": 440,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED ADAMS TWP 1",
+        "votes": {
+          "DEM": 1359,
+          "REP": 1037,
+          "LIB": 32
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED ADAMS TWP 2",
+        "votes": {
+          "DEM": 759,
+          "REP": 879,
+          "LIB": 18
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED ADAMS TWP 3",
+        "votes": {
+          "DEM": 805,
+          "REP": 1120,
+          "LIB": 23
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED ADAMS TWP 4",
+        "votes": {
+          "DEM": 556,
+          "REP": 605,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED ADAMS TWP 5",
+        "votes": {
+          "DEM": 447,
+          "REP": 522,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUFFALO TWP 1",
+        "votes": {
+          "DEM": 671,
+          "REP": 774,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUFFALO TWP 2",
+        "votes": {
+          "DEM": 502,
+          "REP": 673,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUFFALO TWP 3",
+        "votes": {
+          "DEM": 551,
+          "REP": 576,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUTLER CITY 1",
+        "votes": {
+          "DEM": 542,
+          "REP": 382,
+          "LIB": 18
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUTLER CITY 2",
+        "votes": {
+          "DEM": 234,
+          "REP": 149,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUTLER CITY 3",
+        "votes": {
+          "DEM": 271,
+          "REP": 181,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUTLER CITY 4",
+        "votes": {
+          "DEM": 517,
+          "REP": 311,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED BUTLER CITY 5",
+        "votes": {
+          "DEM": 521,
+          "REP": 381,
+          "LIB": 25
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CENTER TWP 3",
+        "votes": {
+          "DEM": 518,
+          "REP": 729,
+          "LIB": 20
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CONNOQUENESSING BORO",
+        "votes": {
+          "DEM": 212,
+          "REP": 231,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CONNOQUENESSING TWP 1",
+        "votes": {
+          "DEM": 515,
+          "REP": 777,
+          "LIB": 26
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CONNOQUENESSING TWP 2",
+        "votes": {
+          "DEM": 275,
+          "REP": 406,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CRANBERRY TWP EAST 3",
+        "votes": {
+          "DEM": 1134,
+          "REP": 796,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CRANBERRY TWP WEST 5",
+        "votes": {
+          "DEM": 760,
+          "REP": 506,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CRANBERRY TWP WEST 6",
+        "votes": {
+          "DEM": 905,
+          "REP": 610,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CRANBERRY TWP WEST 7",
+        "votes": {
+          "DEM": 564,
+          "REP": 488,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED CRANBERRY TWP WEST 8",
+        "votes": {
+          "DEM": 436,
+          "REP": 387,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED FAIRVIEW BORO",
+        "votes": {
+          "DEM": 25,
+          "REP": 27,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED JACKSON TWP 1",
+        "votes": {
+          "DEM": 909,
+          "REP": 969,
+          "LIB": 24
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED JACKSON TWP 2",
+        "votes": {
+          "DEM": 624,
+          "REP": 554,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED JEFFERSON TWP 1",
+        "votes": {
+          "DEM": 389,
+          "REP": 741,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED JEFFERSON TWP 2",
+        "votes": {
+          "DEM": 390,
+          "REP": 693,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED MIDDLESEX TWP 1",
+        "votes": {
+          "DEM": 543,
+          "REP": 784,
+          "LIB": 26
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED MIDDLESEX TWP 2",
+        "votes": {
+          "DEM": 530,
+          "REP": 607,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED MIDDLESEX TWP 3",
+        "votes": {
+          "DEM": 403,
+          "REP": 489,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "BUTLER",
+        "precinct": "BUTLER - UNMATCHED SLIPPERY ROCK BORO",
+        "votes": {
+          "DEM": 497,
+          "REP": 308,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - 027150",
+        "votes": {
+          "DEM": 424,
+          "REP": 93,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - 027380",
+        "votes": {
+          "DEM": 1079,
+          "REP": 381,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - 027680",
+        "votes": {
+          "DEM": 474,
+          "REP": 75,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - 027690",
+        "votes": {
+          "DEM": 353,
+          "REP": 54,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - 027700",
+        "votes": {
+          "DEM": 306,
+          "REP": 30,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED FERGUSON NORTH 3",
+        "votes": {
+          "DEM": 629,
+          "REP": 160,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED FERGUSON NORTH CENTRAL",
+        "votes": {
+          "DEM": 456,
+          "REP": 163,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED FERGUSON WEST CENTRAL",
+        "votes": {
+          "DEM": 728,
+          "REP": 291,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED HALFMOON EAST CENTRAL",
+        "votes": {
+          "DEM": 500,
+          "REP": 406,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED HALFMOON PROPER",
+        "votes": {
+          "DEM": 359,
+          "REP": 278,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED RUSH NORTH CENTRAL",
+        "votes": {
+          "DEM": 57,
+          "REP": 88,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED SPRING EAST",
+        "votes": {
+          "DEM": 368,
+          "REP": 424,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "CENTRE",
+        "precinct": "CENTRE - UNMATCHED SPRING SOUTHWEST",
+        "votes": {
+          "DEM": 463,
+          "REP": 360,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - 0291000",
+        "votes": {
+          "DEM": 1262,
+          "REP": 608,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 033 W Bradford 5",
+        "votes": {
+          "DEM": 767,
+          "REP": 377,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 055 East Caln 1",
+        "votes": {
+          "DEM": 980,
+          "REP": 324,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 056 East Caln 2",
+        "votes": {
+          "DEM": 705,
+          "REP": 177,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 070 Coatesville 1",
+        "votes": {
+          "DEM": 753,
+          "REP": 117,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 080 Coatesville 2",
+        "votes": {
+          "DEM": 540,
+          "REP": 40,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 090 Coatesville 3",
+        "votes": {
+          "DEM": 388,
+          "REP": 36,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 100 Coatesville 4-1",
+        "votes": {
+          "DEM": 254,
+          "REP": 44,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 110 Coatesville 4-2",
+        "votes": {
+          "DEM": 309,
+          "REP": 64,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 120 Coatesville 5",
+        "votes": {
+          "DEM": 400,
+          "REP": 22,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 175 E Downingtown E",
+        "votes": {
+          "DEM": 893,
+          "REP": 271,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 180 E Downingtown W",
+        "votes": {
+          "DEM": 565,
+          "REP": 202,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 185 W Downingtown N",
+        "votes": {
+          "DEM": 688,
+          "REP": 201,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 190 W Downingtown S",
+        "votes": {
+          "DEM": 323,
+          "REP": 102,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 251 E Goshen 9",
+        "votes": {
+          "DEM": 458,
+          "REP": 184,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 265 W Goshen M-1",
+        "votes": {
+          "DEM": 629,
+          "REP": 180,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 270 W Goshen M-2",
+        "votes": {
+          "DEM": 785,
+          "REP": 285,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 329 Kennett Township 4",
+        "votes": {
+          "DEM": 812,
+          "REP": 389,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 340 London Grove Ch",
+        "votes": {
+          "DEM": 433,
+          "REP": 283,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 356 E Marlborough S",
+        "votes": {
+          "DEM": 965,
+          "REP": 406,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 390 New Garden S-1",
+        "votes": {
+          "DEM": 985,
+          "REP": 520,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 391 New Garden S-2",
+        "votes": {
+          "DEM": 1023,
+          "REP": 447,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 405 E Nottingham E",
+        "votes": {
+          "DEM": 978,
+          "REP": 901,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 406 E Nottingham W",
+        "votes": {
+          "DEM": 823,
+          "REP": 798,
+          "LIB": 24
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 453 Pennsbury N-1",
+        "votes": {
+          "DEM": 555,
+          "REP": 79,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 456 Pennsbury S-1",
+        "votes": {
+          "DEM": 428,
+          "REP": 197,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 580 Thornbury 1",
+        "votes": {
+          "DEM": 428,
+          "REP": 325,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 581 Thornbury 2",
+        "votes": {
+          "DEM": 590,
+          "REP": 303,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 614 Tredyffrin M-1",
+        "votes": {
+          "DEM": 314,
+          "REP": 94,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 615 Tredyffrin M-2",
+        "votes": {
+          "DEM": 668,
+          "REP": 266,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 616 Tredyffrin M-3",
+        "votes": {
+          "DEM": 521,
+          "REP": 189,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 617 Tredyffrin M-4",
+        "votes": {
+          "DEM": 830,
+          "REP": 250,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 618 Tredyffrin M-5",
+        "votes": {
+          "DEM": 470,
+          "REP": 166,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 619 Tredyffrin M-6",
+        "votes": {
+          "DEM": 793,
+          "REP": 198,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 620 Tredyffrin M-7",
+        "votes": {
+          "DEM": 213,
+          "REP": 64,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 670 Valley N-1",
+        "votes": {
+          "DEM": 630,
+          "REP": 251,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 671 Valley N-2",
+        "votes": {
+          "DEM": 701,
+          "REP": 185,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 672 Valley N-3",
+        "votes": {
+          "DEM": 645,
+          "REP": 299,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "CHESTER",
+        "precinct": "CHESTER - UNMATCHED 820 West Chester 2-E",
+        "votes": {
+          "DEM": 282,
+          "REP": 49,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED LOWER ALLEN 1 ANNEX",
+        "votes": {
+          "DEM": 121,
+          "REP": 78,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED UPPER ALLEN 10",
+        "votes": {
+          "DEM": 486,
+          "REP": 210,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED UPPER ALLEN 5",
+        "votes": {
+          "DEM": 646,
+          "REP": 488,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED UPPER ALLEN 6",
+        "votes": {
+          "DEM": 590,
+          "REP": 522,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED UPPER ALLEN 7",
+        "votes": {
+          "DEM": 519,
+          "REP": 288,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED UPPER ALLEN 8",
+        "votes": {
+          "DEM": 1462,
+          "REP": 906,
+          "LIB": 36
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - UNMATCHED UPPER ALLEN 9",
+        "votes": {
+          "DEM": 638,
+          "REP": 420,
+          "LIB": 24
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED City--12th Ward",
+        "votes": {
+          "DEM": 738,
+          "REP": 98,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Conewago Twp--1st Precinct",
+        "votes": {
+          "DEM": 302,
+          "REP": 454,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Conewago Twp--2nd Precinct",
+        "votes": {
+          "DEM": 363,
+          "REP": 316,
+          "LIB": 20
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Derry Township--15th Precinct",
+        "votes": {
+          "DEM": 1042,
+          "REP": 415,
+          "LIB": 20
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Highspire Borough",
+        "votes": {
+          "DEM": 587,
+          "REP": 265,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Londonderry Twp--3rd Precinct",
+        "votes": {
+          "DEM": 172,
+          "REP": 279,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--21st Precinct",
+        "votes": {
+          "DEM": 1060,
+          "REP": 608,
+          "LIB": 23
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--22nd Precinct",
+        "votes": {
+          "DEM": 503,
+          "REP": 378,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--23rd Precinct",
+        "votes": {
+          "DEM": 679,
+          "REP": 474,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--24th Precinct",
+        "votes": {
+          "DEM": 500,
+          "REP": 353,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--25th Precinct",
+        "votes": {
+          "DEM": 612,
+          "REP": 201,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--26th Precinct",
+        "votes": {
+          "DEM": 659,
+          "REP": 311,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Lower Paxton Twp--27th Precinct",
+        "votes": {
+          "DEM": 593,
+          "REP": 327,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Middletown--2nd Ward",
+        "votes": {
+          "DEM": 715,
+          "REP": 419,
+          "LIB": 20
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Steelton--2nd Ward",
+        "votes": {
+          "DEM": 439,
+          "REP": 108,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Steelton--3rd Ward",
+        "votes": {
+          "DEM": 325,
+          "REP": 84,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Susquehanna Twp--7th Ward",
+        "votes": {
+          "DEM": 1157,
+          "REP": 243,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED Swatara Township--10th Precinct",
+        "votes": {
+          "DEM": 553,
+          "REP": 290,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED West Hanover Twp--5th Precinct",
+        "votes": {
+          "DEM": 528,
+          "REP": 384,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED West Hanover Twp--6th Precinct",
+        "votes": {
+          "DEM": 393,
+          "REP": 244,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DAUPHIN",
+        "precinct": "DAUPHIN - UNMATCHED West Hanover Twp--7th Precinct",
+        "votes": {
+          "DEM": 481,
+          "REP": 364,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BETHEL TWP PRECINCT 04",
+        "votes": {
+          "DEM": 648,
+          "REP": 330,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BETHEL TWP PRECINCT 05",
+        "votes": {
+          "DEM": 473,
+          "REP": 334,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BETHEL TWP PRECINCT 06",
+        "votes": {
+          "DEM": 323,
+          "REP": 236,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BROOKHAVEN BOR PRECINCT 01",
+        "votes": {
+          "DEM": 633,
+          "REP": 334,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BROOKHAVEN BOR PRECINCT 02",
+        "votes": {
+          "DEM": 308,
+          "REP": 158,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BROOKHAVEN BOR PRECINCT 03",
+        "votes": {
+          "DEM": 385,
+          "REP": 204,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BROOKHAVEN BOR PRECINCT 04",
+        "votes": {
+          "DEM": 333,
+          "REP": 267,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BROOKHAVEN BOR PRECINCT 05",
+        "votes": {
+          "DEM": 263,
+          "REP": 157,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED BROOKHAVEN BOR PRECINCT 06",
+        "votes": {
+          "DEM": 355,
+          "REP": 185,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHADDS FORD TWP PRECINCT NORTHEAST",
+        "votes": {
+          "DEM": 576,
+          "REP": 363,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHADDS FORD TWP PRECINCT SOUTHWEST",
+        "votes": {
+          "DEM": 671,
+          "REP": 339,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 01 PRECINCT 01",
+        "votes": {
+          "DEM": 396,
+          "REP": 34,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 01 PRECINCT 02",
+        "votes": {
+          "DEM": 546,
+          "REP": 60,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 01 PRECINCT 03",
+        "votes": {
+          "DEM": 406,
+          "REP": 41,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 01 PRECINCT 04",
+        "votes": {
+          "DEM": 389,
+          "REP": 21,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 01 PRECINCT 05",
+        "votes": {
+          "DEM": 221,
+          "REP": 15,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 01 PRECINCT 06",
+        "votes": {
+          "DEM": 279,
+          "REP": 22,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 02 PRECINCT 01",
+        "votes": {
+          "DEM": 129,
+          "REP": 11,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 02 PRECINCT 02",
+        "votes": {
+          "DEM": 306,
+          "REP": 17,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 02 PRECINCT 03",
+        "votes": {
+          "DEM": 126,
+          "REP": 3,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 02 PRECINCT 04",
+        "votes": {
+          "DEM": 88,
+          "REP": 11,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 03",
+        "votes": {
+          "DEM": 119,
+          "REP": 8,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 04",
+        "votes": {
+          "DEM": 200,
+          "REP": 3,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 05",
+        "votes": {
+          "DEM": 163,
+          "REP": 9,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 06 PRECINCT 01",
+        "votes": {
+          "DEM": 68,
+          "REP": 4,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 06 PRECINCT 02",
+        "votes": {
+          "DEM": 122,
+          "REP": 6,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 07 PRECINCT 01",
+        "votes": {
+          "DEM": 562,
+          "REP": 11,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 07 PRECINCT 02",
+        "votes": {
+          "DEM": 139,
+          "REP": 3,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 08 PRECINCT 01",
+        "votes": {
+          "DEM": 193,
+          "REP": 9,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 08 PRECINCT 02",
+        "votes": {
+          "DEM": 208,
+          "REP": 3,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 09 PRECINCT 01",
+        "votes": {
+          "DEM": 246,
+          "REP": 5,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 09 PRECINCT 02",
+        "votes": {
+          "DEM": 135,
+          "REP": 8,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 09 PRECINCT 03",
+        "votes": {
+          "DEM": 149,
+          "REP": 3,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 10 PRECINCT 01",
+        "votes": {
+          "DEM": 227,
+          "REP": 4,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 10 PRECINCT 02",
+        "votes": {
+          "DEM": 239,
+          "REP": 10,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 11 PRECINCT 01",
+        "votes": {
+          "DEM": 149,
+          "REP": 11,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 11 PRECINCT 02",
+        "votes": {
+          "DEM": 320,
+          "REP": 9,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 11 PRECINCT 03",
+        "votes": {
+          "DEM": 116,
+          "REP": 6,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 11 PRECINCT 04",
+        "votes": {
+          "DEM": 271,
+          "REP": 23,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 11 PRECINCT 05",
+        "votes": {
+          "DEM": 187,
+          "REP": 10,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER CITY WD 11 PRECINCT 06",
+        "votes": {
+          "DEM": 141,
+          "REP": 5,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CHESTER HEIGHTS BOR",
+        "votes": {
+          "DEM": 972,
+          "REP": 483,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 01",
+        "votes": {
+          "DEM": 527,
+          "REP": 264,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 02",
+        "votes": {
+          "DEM": 721,
+          "REP": 374,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 03",
+        "votes": {
+          "DEM": 382,
+          "REP": 269,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 04",
+        "votes": {
+          "DEM": 577,
+          "REP": 230,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 05",
+        "votes": {
+          "DEM": 392,
+          "REP": 166,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 06",
+        "votes": {
+          "DEM": 650,
+          "REP": 491,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 07",
+        "votes": {
+          "DEM": 487,
+          "REP": 278,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 08",
+        "votes": {
+          "DEM": 439,
+          "REP": 253,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 09",
+        "votes": {
+          "DEM": 577,
+          "REP": 398,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 10",
+        "votes": {
+          "DEM": 288,
+          "REP": 203,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED CONCORD TWP PRECINCT 11",
+        "votes": {
+          "DEM": 532,
+          "REP": 382,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED EDDYSTONE BOR",
+        "votes": {
+          "DEM": 468,
+          "REP": 191,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED EDGMONT TWP PRECINCT 01",
+        "votes": {
+          "DEM": 1034,
+          "REP": 589,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED EDGMONT TWP PRECINCT 02",
+        "votes": {
+          "DEM": 742,
+          "REP": 385,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MARCUS HOOK BOR PRECINCT 01",
+        "votes": {
+          "DEM": 104,
+          "REP": 49,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MARCUS HOOK BOR PRECINCT 02",
+        "votes": {
+          "DEM": 275,
+          "REP": 100,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 01 PRECINCT 01",
+        "votes": {
+          "DEM": 512,
+          "REP": 189,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 01 PRECINCT 02",
+        "votes": {
+          "DEM": 456,
+          "REP": 224,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 01 PRECINCT 03",
+        "votes": {
+          "DEM": 417,
+          "REP": 218,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 02 PRECINCT 01",
+        "votes": {
+          "DEM": 513,
+          "REP": 175,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 02 PRECINCT 02",
+        "votes": {
+          "DEM": 410,
+          "REP": 178,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 02 PRECINCT 03",
+        "votes": {
+          "DEM": 492,
+          "REP": 210,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 03 PRECINCT 01",
+        "votes": {
+          "DEM": 488,
+          "REP": 208,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 03 PRECINCT 02",
+        "votes": {
+          "DEM": 576,
+          "REP": 250,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 03 PRECINCT 03",
+        "votes": {
+          "DEM": 729,
+          "REP": 294,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 04 PRECINCT 01",
+        "votes": {
+          "DEM": 351,
+          "REP": 159,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 04 PRECINCT 02",
+        "votes": {
+          "DEM": 387,
+          "REP": 317,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED MIDDLETOWN TWP DISTRICT 04 PRECINCT 03",
+        "votes": {
+          "DEM": 560,
+          "REP": 243,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 01 PRECINCT 01",
+        "votes": {
+          "DEM": 333,
+          "REP": 101,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 01 PRECINCT 02",
+        "votes": {
+          "DEM": 502,
+          "REP": 172,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 04 PRECINCT 01",
+        "votes": {
+          "DEM": 594,
+          "REP": 125,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 04 PRECINCT 02",
+        "votes": {
+          "DEM": 415,
+          "REP": 95,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 06 PRECINCT 01",
+        "votes": {
+          "DEM": 84,
+          "REP": 23,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 06 PRECINCT 02",
+        "votes": {
+          "DEM": 715,
+          "REP": 247,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 07 PRECINCT 01",
+        "votes": {
+          "DEM": 592,
+          "REP": 129,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED NETHER PROVIDENCE TWP WD 07 PRECINCT 02",
+        "votes": {
+          "DEM": 222,
+          "REP": 59,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED PARKSIDE BOR",
+        "votes": {
+          "DEM": 652,
+          "REP": 251,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED RADNOR TWP WD 03 PRECINCT 02",
+        "votes": {
+          "DEM": 707,
+          "REP": 185,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED RADNOR TWP WD 06 PRECINCT 01",
+        "votes": {
+          "DEM": 903,
+          "REP": 264,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED RADNOR TWP WD 07 PRECINCT 03",
+        "votes": {
+          "DEM": 202,
+          "REP": 32,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED ROSE VALLEY BOR",
+        "votes": {
+          "DEM": 547,
+          "REP": 109,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED THORNBURY TWP PRECINCT 01",
+        "votes": {
+          "DEM": 518,
+          "REP": 356,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED THORNBURY TWP PRECINCT 02",
+        "votes": {
+          "DEM": 324,
+          "REP": 347,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED THORNBURY TWP PRECINCT 03",
+        "votes": {
+          "DEM": 496,
+          "REP": 358,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED THORNBURY TWP PRECINCT 04",
+        "votes": {
+          "DEM": 423,
+          "REP": 217,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED THORNBURY TWP PRECINCT 05",
+        "votes": {
+          "DEM": 223,
+          "REP": 215,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED TRAINER BOR",
+        "votes": {
+          "DEM": 341,
+          "REP": 155,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED UPLAND BOR PRECINCT 01",
+        "votes": {
+          "DEM": 336,
+          "REP": 127,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "DELAWARE",
+        "precinct": "DELAWARE - UNMATCHED UPLAND BOR PRECINCT 02",
+        "votes": {
+          "DEM": 283,
+          "REP": 57,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED GIRARD TWP DISTRICT 1",
+        "votes": {
+          "DEM": 248,
+          "REP": 223,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED GIRARD TWP DISTRICT 2",
+        "votes": {
+          "DEM": 358,
+          "REP": 369,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED GIRARD TWP DISTRICT 3",
+        "votes": {
+          "DEM": 339,
+          "REP": 267,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED LEBOEUF TWP",
+        "votes": {
+          "DEM": 260,
+          "REP": 431,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED MCKEAN BOR",
+        "votes": {
+          "DEM": 83,
+          "REP": 77,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED MCKEAN TWP DISTRICT 1",
+        "votes": {
+          "DEM": 464,
+          "REP": 460,
+          "LIB": 21
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED MCKEAN TWP DISTRICT 2",
+        "votes": {
+          "DEM": 533,
+          "REP": 529,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED MILLCREEK TWP DISTRICT 24",
+        "votes": {
+          "DEM": 800,
+          "REP": 577,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED MILLCREEK TWP DISTRICT 25",
+        "votes": {
+          "DEM": 488,
+          "REP": 231,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED UNION CITY BOR DISTRICT 1",
+        "votes": {
+          "DEM": 143,
+          "REP": 217,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED UNION CITY BOR DISTRICT 2",
+        "votes": {
+          "DEM": 151,
+          "REP": 197,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED WATERFORD TWP DISTRICT 1",
+        "votes": {
+          "DEM": 317,
+          "REP": 431,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED WATERFORD TWP DISTRICT 2",
+        "votes": {
+          "DEM": 327,
+          "REP": 386,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED WAYNE TWP",
+        "votes": {
+          "DEM": 222,
+          "REP": 407,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED WESLEYVILLE BOR DISTRICT 1",
+        "votes": {
+          "DEM": 272,
+          "REP": 144,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "ERIE",
+        "precinct": "ERIE - UNMATCHED WESLEYVILLE BOR DISTRICT 2",
+        "votes": {
+          "DEM": 323,
+          "REP": 183,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Brockway Borough",
+        "votes": {
+          "DEM": 293,
+          "REP": 356,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Falls Creek Borough 2",
+        "votes": {
+          "DEM": 4,
+          "REP": 8,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Oliver Township",
+        "votes": {
+          "DEM": 81,
+          "REP": 380,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Perry Township",
+        "votes": {
+          "DEM": 105,
+          "REP": 326,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Punxsutawney Borough 1",
+        "votes": {
+          "DEM": 312,
+          "REP": 417,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Punxsutawney Borough 2",
+        "votes": {
+          "DEM": 228,
+          "REP": 249,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Punxsutawney Borough 3",
+        "votes": {
+          "DEM": 181,
+          "REP": 286,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Reynoldsville Borough",
+        "votes": {
+          "DEM": 273,
+          "REP": 377,
+          "LIB": 18
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Washington Township",
+        "votes": {
+          "DEM": 210,
+          "REP": 517,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Winslow Township",
+        "votes": {
+          "DEM": 239,
+          "REP": 644,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "JEFFERSON",
+        "precinct": "JEFFERSON - UNMATCHED Young Township",
+        "votes": {
+          "DEM": 228,
+          "REP": 470,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 0300 City 3",
+        "votes": {
+          "DEM": 336,
+          "REP": 54,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 0702 City 7-2",
+        "votes": {
+          "DEM": 236,
+          "REP": 28,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 0707 City 7-7",
+        "votes": {
+          "DEM": 267,
+          "REP": 85,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 0708-2 CV",
+        "votes": {
+          "DEM": 108,
+          "REP": 73,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 0708-3 LS",
+        "votes": {
+          "DEM": 160,
+          "REP": 99,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5104 E Lamp-4",
+        "votes": {
+          "DEM": 452,
+          "REP": 214,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5105 E Lamp-5",
+        "votes": {
+          "DEM": 425,
+          "REP": 257,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5106 E Lamp-6",
+        "votes": {
+          "DEM": 343,
+          "REP": 286,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5107 E Lamp-7",
+        "votes": {
+          "DEM": 353,
+          "REP": 614,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5108 E Lamp-8",
+        "votes": {
+          "DEM": 567,
+          "REP": 276,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5207 W Lamp-WHi",
+        "votes": {
+          "DEM": 818,
+          "REP": 777,
+          "LIB": 25
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5807 Manr-Est",
+        "votes": {
+          "DEM": 921,
+          "REP": 627,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5808 Manr-HMi",
+        "votes": {
+          "DEM": 438,
+          "REP": 236,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5900 Mart-Mar",
+        "votes": {
+          "DEM": 442,
+          "REP": 682,
+          "LIB": 24
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 5901 Mart-Hol",
+        "votes": {
+          "DEM": 238,
+          "REP": 521,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 6300 Peque-WW",
+        "votes": {
+          "DEM": 720,
+          "REP": 843,
+          "LIB": 21
+        }
+      },
+      {
+        "county": "LANCASTER",
+        "precinct": "LANCASTER - UNMATCHED 6301 Peque-ND",
+        "votes": {
+          "DEM": 346,
+          "REP": 532,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "LAWRENCE",
+        "precinct": "LAWRENCE - UNMATCHED New Beaver Boro",
+        "votes": {
+          "REP": 325,
+          "DEM": 162,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - 079250",
+        "votes": {
+          "DEM": 196,
+          "REP": 291,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Black Creek Township",
+        "votes": {
+          "DEM": 264,
+          "REP": 503,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Butler Township Dist 02",
+        "votes": {
+          "DEM": 450,
+          "REP": 418,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Butler Township Dist 04",
+        "votes": {
+          "DEM": 414,
+          "REP": 496,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Butler Township Dist 05",
+        "votes": {
+          "DEM": 298,
+          "REP": 511,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Conyngham Boro",
+        "votes": {
+          "DEM": 435,
+          "REP": 413,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Conyngham Township",
+        "votes": {
+          "DEM": 192,
+          "REP": 238,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Fairview Township Dist 01",
+        "votes": {
+          "DEM": 607,
+          "REP": 460,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Fairview Township Dist 02",
+        "votes": {
+          "DEM": 554,
+          "REP": 447,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Foster Township Dist 01",
+        "votes": {
+          "DEM": 234,
+          "REP": 369,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Foster Township Dist 02",
+        "votes": {
+          "DEM": 174,
+          "REP": 324,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Freeland Boro",
+        "votes": {
+          "DEM": 426,
+          "REP": 405,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazle Township Dist 01",
+        "votes": {
+          "DEM": 339,
+          "REP": 455,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazle Township Dist 02",
+        "votes": {
+          "DEM": 332,
+          "REP": 302,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazle Township Dist 03",
+        "votes": {
+          "DEM": 191,
+          "REP": 287,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazle Township Dist 04",
+        "votes": {
+          "DEM": 321,
+          "REP": 410,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazle Township Dist 05",
+        "votes": {
+          "DEM": 204,
+          "REP": 270,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 01",
+        "votes": {
+          "DEM": 322,
+          "REP": 157,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 02",
+        "votes": {
+          "DEM": 213,
+          "REP": 127,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 03",
+        "votes": {
+          "DEM": 213,
+          "REP": 244,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 04",
+        "votes": {
+          "DEM": 225,
+          "REP": 132,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 05",
+        "votes": {
+          "DEM": 208,
+          "REP": 216,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 06",
+        "votes": {
+          "DEM": 258,
+          "REP": 179,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 07",
+        "votes": {
+          "DEM": 282,
+          "REP": 241,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 08",
+        "votes": {
+          "DEM": 267,
+          "REP": 134,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 09",
+        "votes": {
+          "DEM": 293,
+          "REP": 245,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 10",
+        "votes": {
+          "DEM": 180,
+          "REP": 79,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Hazleton City Ward 11",
+        "votes": {
+          "DEM": 296,
+          "REP": 179,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Nescopeck Boro",
+        "votes": {
+          "DEM": 155,
+          "REP": 279,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Rice Township Dist 01",
+        "votes": {
+          "DEM": 532,
+          "REP": 456,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Rice Township Dist 02",
+        "votes": {
+          "DEM": 329,
+          "REP": 366,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Salem Township Dist 01",
+        "votes": {
+          "DEM": 171,
+          "REP": 301,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Salem Township Dist 02",
+        "votes": {
+          "DEM": 373,
+          "REP": 430,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Shickshinny Boro",
+        "votes": {
+          "DEM": 89,
+          "REP": 125,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Sugarloaf Township Dist 01",
+        "votes": {
+          "DEM": 226,
+          "REP": 421,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Sugarloaf Township Dist 02",
+        "votes": {
+          "DEM": 189,
+          "REP": 292,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Sugarloaf Township Dist 03",
+        "votes": {
+          "DEM": 189,
+          "REP": 347,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED West Hazleton Boro Ward 01",
+        "votes": {
+          "DEM": 234,
+          "REP": 120,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED West Hazleton Boro Ward 02",
+        "votes": {
+          "DEM": 299,
+          "REP": 214,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Wright Township Dist 03",
+        "votes": {
+          "DEM": 332,
+          "REP": 305,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Wright Township Dist 04",
+        "votes": {
+          "DEM": 235,
+          "REP": 270,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED Upper Merion Candle 1",
+        "votes": {
+          "DEM": 564,
+          "REP": 144,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED Upper Merion Candle 2",
+        "votes": {
+          "DEM": 888,
+          "REP": 299,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED Upper Merion Town Center",
+        "votes": {
+          "DEM": 1045,
+          "REP": 278,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED West Norriton 1-1",
+        "votes": {
+          "DEM": 891,
+          "REP": 423,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED West Norriton 2-1",
+        "votes": {
+          "DEM": 578,
+          "REP": 220,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED West Norriton 3-1",
+        "votes": {
+          "DEM": 1101,
+          "REP": 284,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED West Norriton 4-1",
+        "votes": {
+          "DEM": 726,
+          "REP": 254,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - 1011517",
+        "votes": {
+          "DEM": 403,
+          "REP": 20,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - 1012910",
+        "votes": {
+          "DEM": 670,
+          "REP": 17,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 02-28",
+        "votes": {
+          "DEM": 468,
+          "REP": 77,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 02-29",
+        "votes": {
+          "DEM": 516,
+          "REP": 32,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-24",
+        "votes": {
+          "DEM": 290,
+          "REP": 24,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-25",
+        "votes": {
+          "DEM": 590,
+          "REP": 24,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-26",
+        "votes": {
+          "DEM": 604,
+          "REP": 22,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-27",
+        "votes": {
+          "DEM": 783,
+          "REP": 47,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-28",
+        "votes": {
+          "DEM": 782,
+          "REP": 32,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-29",
+        "votes": {
+          "DEM": 234,
+          "REP": 12,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-30",
+        "votes": {
+          "DEM": 644,
+          "REP": 48,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-31",
+        "votes": {
+          "DEM": 264,
+          "REP": 17,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-32",
+        "votes": {
+          "DEM": 879,
+          "REP": 40,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-33",
+        "votes": {
+          "DEM": 594,
+          "REP": 45,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-34",
+        "votes": {
+          "DEM": 564,
+          "REP": 48,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-35",
+        "votes": {
+          "DEM": 252,
+          "REP": 20,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-36",
+        "votes": {
+          "DEM": 228,
+          "REP": 21,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 05-37",
+        "votes": {
+          "DEM": 435,
+          "REP": 25,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 08-31",
+        "votes": {
+          "DEM": 681,
+          "REP": 33,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 08-32",
+        "votes": {
+          "DEM": 516,
+          "REP": 14,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 08-33",
+        "votes": {
+          "DEM": 329,
+          "REP": 27,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 08-34",
+        "votes": {
+          "DEM": 381,
+          "REP": 27,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 08-35",
+        "votes": {
+          "DEM": 401,
+          "REP": 28,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 18-18",
+        "votes": {
+          "DEM": 800,
+          "REP": 41,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 18-19",
+        "votes": {
+          "DEM": 494,
+          "REP": 42,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 20-11",
+        "votes": {
+          "DEM": 803,
+          "REP": 7,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 24-18",
+        "votes": {
+          "DEM": 223,
+          "REP": 7,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 24-19",
+        "votes": {
+          "DEM": 288,
+          "REP": 12,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "PHILADELPHIA",
+        "precinct": "PHILADELPHIA - UNMATCHED 49-03",
+        "votes": {
+          "DEM": 385,
+          "REP": 11,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - 107330",
+        "votes": {
+          "DEM": 70,
+          "REP": 205,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 006 Blythe Township",
+        "votes": {
+          "DEM": 123,
+          "REP": 177,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 008 Branch Township",
+        "votes": {
+          "DEM": 384,
+          "REP": 334,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 011 Butler Township Fountain Springs",
+        "votes": {
+          "DEM": 257,
+          "REP": 404,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 019 East Norwegian Township",
+        "votes": {
+          "DEM": 196,
+          "REP": 198,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 024 Frackville Borough South",
+        "votes": {
+          "DEM": 268,
+          "REP": 289,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 027 Gilberton Borough",
+        "votes": {
+          "DEM": 85,
+          "REP": 85,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 028 Girardville Borough",
+        "votes": {
+          "DEM": 171,
+          "REP": 164,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 032 Mahanoy City Borough 1st",
+        "votes": {
+          "DEM": 49,
+          "REP": 39,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 033 Mahanoy City Borough 2nd",
+        "votes": {
+          "DEM": 130,
+          "REP": 107,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 036 Mahanoy City Borough 3rd",
+        "votes": {
+          "DEM": 83,
+          "REP": 68,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 037 Mahanoy City Borough 4th",
+        "votes": {
+          "DEM": 151,
+          "REP": 127,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 039 Mahanoy Township",
+        "votes": {
+          "DEM": 132,
+          "REP": 181,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 052 Norwegian Township Marlin",
+        "votes": {
+          "DEM": 184,
+          "REP": 209,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 060 St. Clair Borough Middle",
+        "votes": {
+          "DEM": 137,
+          "REP": 95,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 061 St. Clair Borough South",
+        "votes": {
+          "DEM": 203,
+          "REP": 159,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 063 St. Clair Borough North",
+        "votes": {
+          "DEM": 160,
+          "REP": 139,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 076 West Mahanoy Township 2nd",
+        "votes": {
+          "DEM": 209,
+          "REP": 231,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 079 West Mahanoy Township 1st",
+        "votes": {
+          "DEM": 55,
+          "REP": 63,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 088 East Union Township",
+        "votes": {
+          "DEM": 247,
+          "REP": 458,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 089 Kline Township",
+        "votes": {
+          "DEM": 210,
+          "REP": 329,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 103 Rush Township Elixir",
+        "votes": {
+          "DEM": 72,
+          "REP": 115,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 105 Schuylkill Township",
+        "votes": {
+          "DEM": 152,
+          "REP": 262,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 107 Tamaqua Borough 1st",
+        "votes": {
+          "DEM": 201,
+          "REP": 244,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 109 Tamaqua Borough 2nd",
+        "votes": {
+          "DEM": 206,
+          "REP": 224,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 111 Tamaqua Borough 3rd",
+        "votes": {
+          "DEM": 250,
+          "REP": 251,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 112 Tamaqua Borough 4th",
+        "votes": {
+          "DEM": 124,
+          "REP": 188,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 117 West Penn Township 2nd",
+        "votes": {
+          "DEM": 135,
+          "REP": 319,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 118 West Penn Township 1st",
+        "votes": {
+          "DEM": 282,
+          "REP": 543,
+          "LIB": 22
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 120 Cressona Borough",
+        "votes": {
+          "DEM": 184,
+          "REP": 324,
+          "LIB": 21
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 129 Mount Carbon Borough",
+        "votes": {
+          "DEM": 20,
+          "REP": 12,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 130 North Manheim Township 3rd",
+        "votes": {
+          "DEM": 127,
+          "REP": 223,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 131 North Manheim Township 2nd",
+        "votes": {
+          "DEM": 214,
+          "REP": 296,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 137 Pine Grove Township 1st",
+        "votes": {
+          "DEM": 239,
+          "REP": 539,
+          "LIB": 25
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 138 Pine Grove Township 2nd",
+        "votes": {
+          "DEM": 217,
+          "REP": 492,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 141 City of Pottsville 1st",
+        "votes": {
+          "DEM": 62,
+          "REP": 76,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 144 City of Pottsville 2nd",
+        "votes": {
+          "DEM": 197,
+          "REP": 106,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 146 City of Pottsville 3-2",
+        "votes": {
+          "DEM": 92,
+          "REP": 51,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 147 City of Pottsville 3-1",
+        "votes": {
+          "DEM": 190,
+          "REP": 144,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 148 City of Pottsville 3-3",
+        "votes": {
+          "DEM": 125,
+          "REP": 112,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 150 City of Pottsville 4th",
+        "votes": {
+          "DEM": 268,
+          "REP": 139,
+          "LIB": 13
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 153 City of Pottsville 5-1",
+        "votes": {
+          "DEM": 148,
+          "REP": 94,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 155 City of Pottsville 5-2",
+        "votes": {
+          "DEM": 217,
+          "REP": 154,
+          "LIB": 3
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 157 City of Pottsville 6th",
+        "votes": {
+          "DEM": 186,
+          "REP": 169,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 159 City of Pottsville 7-1",
+        "votes": {
+          "DEM": 382,
+          "REP": 235,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 161 City of Pottsville 7-2",
+        "votes": {
+          "DEM": 417,
+          "REP": 211,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 162 Schuylkill Haven Borough North",
+        "votes": {
+          "DEM": 188,
+          "REP": 193,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 163 Schuylkill Haven Borough East",
+        "votes": {
+          "DEM": 244,
+          "REP": 232,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 164 Schuylkill Haven Borough South",
+        "votes": {
+          "DEM": 196,
+          "REP": 213,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 165 Schuylkill Haven Borough West",
+        "votes": {
+          "DEM": 187,
+          "REP": 263,
+          "LIB": 11
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 167 Tower City Borough",
+        "votes": {
+          "DEM": 115,
+          "REP": 250,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 169 Tremont Borough",
+        "votes": {
+          "DEM": 170,
+          "REP": 264,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 171 Tremont Township",
+        "votes": {
+          "DEM": 25,
+          "REP": 57,
+          "LIB": 0
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 172 Upper Mahantongo Township",
+        "votes": {
+          "DEM": 57,
+          "REP": 174,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 176 Wayne Township 1st",
+        "votes": {
+          "DEM": 278,
+          "REP": 429,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 177 Wayne Township 2nd",
+        "votes": {
+          "DEM": 262,
+          "REP": 472,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 178 North Manheim Township 1st",
+        "votes": {
+          "DEM": 286,
+          "REP": 365,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 179 West Penn Township 3rd",
+        "votes": {
+          "DEM": 189,
+          "REP": 455,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "SCHUYLKILL",
+        "precinct": "SCHUYLKILL - UNMATCHED 180 Wayne Township 3rd",
+        "votes": {
+          "DEM": 288,
+          "REP": 469,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - 1292890",
+        "votes": {
+          "DEM": 187,
+          "REP": 250,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - 1292960",
+        "votes": {
+          "DEM": 464,
+          "REP": 665,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - 1292980",
+        "votes": {
+          "DEM": 251,
+          "REP": 376,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED HEMPFIELD TOWNSHIP WEST HEMPFIELD",
+        "votes": {
+          "DEM": 402,
+          "REP": 451,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED LIGONIER BORO",
+        "votes": {
+          "DEM": 419,
+          "REP": 333,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED MURRYSVILLE NEWLONSBURG 1",
+        "votes": {
+          "DEM": 544,
+          "REP": 497,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED MURRYSVILLE NEWLONSBURG 2",
+        "votes": {
+          "DEM": 604,
+          "REP": 586,
+          "LIB": 14
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED MURRYSVILLE SARDIS 1",
+        "votes": {
+          "DEM": 755,
+          "REP": 488,
+          "LIB": 15
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED MURRYSVILLE SARDIS 2",
+        "votes": {
+          "DEM": 492,
+          "REP": 574,
+          "LIB": 10
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED PENN TOWNSHIP 3-1",
+        "votes": {
+          "DEM": 635,
+          "REP": 735,
+          "LIB": 19
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED PENN TOWNSHIP 4-1",
+        "votes": {
+          "DEM": 492,
+          "REP": 626,
+          "LIB": 17
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - UNMATCHED PENN TOWNSHIP 5-3",
+        "votes": {
+          "DEM": 161,
+          "REP": 195,
+          "LIB": 2
+        }
+      },
+      {
+        "county": "YORK",
+        "precinct": "YORK - UNMATCHED Mount Wolf Borough",
+        "votes": {
+          "DEM": 316,
+          "REP": 274,
+          "LIB": 10
+        }
+      }
+    ],
+    "congressional": [
+      {
+        "county": "ALLEGHENY",
+        "precinct": "ALLEGHENY - 003F750",
+        "votes": {
+          "DEM": 328,
+          "REP": 31,
+          "LIB": 1
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - 011840",
+        "votes": {
+          "DEM": 324,
+          "REP": 640,
+          "LIB": 16
+        }
+      },
+      {
+        "county": "BERKS",
+        "precinct": "BERKS - UNMATCHED Exeter Twp 10",
+        "votes": {
+          "DEM": 424,
+          "REP": 355,
+          "LIB": 9
+        }
+      },
+      {
+        "county": "CUMBERLAND",
+        "precinct": "CUMBERLAND - 041630",
+        "votes": {
+          "DEM": 240,
+          "REP": 584,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "INDIANA",
+        "precinct": "INDIANA - UNMATCHED SOUTH MAHONING",
+        "votes": {
+          "DEM": 113,
+          "REP": 353,
+          "LIB": 6
+        }
+      },
+      {
+        "county": "LUZERNE",
+        "precinct": "LUZERNE - UNMATCHED Butler Township Dist 05",
+        "votes": {
+          "DEM": 298,
+          "REP": 511,
+          "LIB": 12
+        }
+      },
+      {
+        "county": "LYCOMING",
+        "precinct": "LYCOMING - UNMATCHED Williamsport 5th Ward",
+        "votes": {
+          "DEM": 245,
+          "REP": 255,
+          "LIB": 7
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - 0911710",
+        "votes": {
+          "DEM": 732,
+          "REP": 189,
+          "LIB": 8
+        }
+      },
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - UNMATCHED Horsham 4-1",
+        "votes": {
+          "DEM": 510,
+          "REP": 234,
+          "LIB": 4
+        }
+      },
+      {
+        "county": "VENANGO",
+        "precinct": "VENANGO - 121740",
+        "votes": {
+          "DEM": 46,
+          "REP": 97,
+          "LIB": 5
+        }
+      },
+      {
+        "county": "WESTMORELAND",
+        "precinct": "WESTMORELAND - 129820",
+        "votes": {
+          "DEM": 146,
+          "REP": 289,
+          "LIB": 10
+        }
+      }
+    ],
+    "state_house": [
+      {
+        "county": "MONTGOMERY",
+        "precinct": "MONTGOMERY - 0913060",
+        "votes": {
+          "DEM": 549,
+          "REP": 152,
+          "LIB": 6
+        }
+      }
+    ]
+  },
+  "governor_unresolved_votes": {
+    "state_senate": {
+      "DEM": 195454,
+      "REP": 125447,
+      "LIB": 4120
+    },
+    "congressional": {
+      "DEM": 3406,
+      "REP": 3538,
+      "LIB": 90
+    },
+    "state_house": {
+      "DEM": 549,
+      "REP": 152,
+      "LIB": 6
+    }
+  },
+  "assignment_votes_by_method": {
+    "congressional": {
+      "whole_county": 2221414,
+      "precinct_2026": 2708888,
+      "certified_missing_county": 81999
+    },
+    "state_house": {
+      "precinct_2026": 4742494,
+      "whole_county": 194135,
+      "certified_missing_county": 61008
+    },
+    "state_senate": {
+      "whole_county": 924028,
+      "precinct_2024": 1577091,
+      "precinct_2026": 2111196,
+      "certified_missing_county": 81999
+    }
+  },
+  "bradford_state_house_county_votes_unassigned": {
+    "DEM": 7050,
+    "REP": 13652,
+    "LIB": 289
+  }
+}
