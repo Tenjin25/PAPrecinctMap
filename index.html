@@ -10552,8 +10552,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-21-tooltip-wrap-v9';
-    const APP_BUILD_ID = '2026-12-21-tooltip-wrap-v9';
+    const DATA_CACHE_BUSTER = '2026-12-21-candidate-name-v10';
+    const APP_BUILD_ID = '2026-12-21-candidate-name-v10';
 
     function ensurePageCacheBuster() {
       return false;
@@ -21017,11 +21017,11 @@ document.addEventListener('DOMContentLoaded', function() {
         norm === 'wagner bartos' ||
         norm === 'scott wagner jeff bartos' ||
         norm === 'wagner scott bartos jeff' ||
-        norm === 'wagner scott'
+        norm === 'wagner scott' ||
+        norm === 'scott wagner' ||
+        norm === 'scott r wagner' ||
+        norm === 'wagner scott r'
       ) {
-        return 'Scott R. Wagner';
-      }
-      if (hasToken('wagner') && !hasToken('kathy')) {
         return 'Scott R. Wagner';
       }
       if (
