@@ -17,6 +17,7 @@
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
     "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
+    "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -742,6 +743,29 @@
       },
       "source_status": "county_marked_official"
     },
+    "NORTHUMBERLAND": {
+      "precincts_with_district_races": 74,
+      "matched_precincts": 44,
+      "rows": 444,
+      "contests": {
+        "U.S. House 9": {
+          "DEM": 10497,
+          "REP": 17850,
+          "WRI": 35
+        },
+        "State House 107": {
+          "DEM": 4235,
+          "REP": 8583,
+          "WRI": 29
+        },
+        "State House 108": {
+          "DEM": 5265,
+          "REP": 10181,
+          "WRI": 20
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "DELAWARE": {
       "precincts_with_district_races": 383,
       "matched_precincts": 153,
@@ -913,11 +937,6 @@
       "matched_precincts": 87,
       "rows": 969,
       "contests": {
-        "State House 103": {
-          "DEM": 9540,
-          "REP": 6969,
-          "WRI": 41
-        },
         "U.S. House 10": {
           "DEM": 58858,
           "REP": 49618,
@@ -927,6 +946,11 @@
           "DEM": 41372,
           "REP": 44581,
           "WRI": 119
+        },
+        "State House 103": {
+          "DEM": 9540,
+          "REP": 6969,
+          "WRI": 41
         },
         "State House 199": {
           "DEM": 12564,

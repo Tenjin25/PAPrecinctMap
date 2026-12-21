@@ -18,6 +18,7 @@
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
     "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
+    "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -2380,6 +2381,168 @@
         "DEM": 56748,
         "REP": 28385,
         "LIB": 1221
+      },
+      "source_status": "county_marked_official"
+    },
+    "NORTHUMBERLAND": {
+      "precincts": 74,
+      "matched_precincts": 44,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Mount Carmel Borough 1",
+          "normalized": "MOUNT CARMEL 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Mount Carmel Borough 2",
+          "normalized": "MOUNT CARMEL 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Mount Carmel Borough 3",
+          "normalized": "MOUNT CARMEL 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Mount Carmel Borough 4",
+          "normalized": "MOUNT CARMEL 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Diamond/Exchange Township",
+          "normalized": "DIAMOND EXCHANGE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Locust Gap Township",
+          "normalized": "LOCUST GAP",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Natalie/Strong Township",
+          "normalized": "NATALIE STRONG",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Township",
+          "normalized": "WEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Shamokin City 2",
+          "normalized": "SHAMOKIN WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Shamokin City 4",
+          "normalized": "SHAMOKIN WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Shamokin City 5",
+          "normalized": "SHAMOKIN WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Zerbe Township",
+          "normalized": "ZERBE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Mahanoy Township",
+          "normalized": "LOWER MAHANOY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "McEwensville Borough",
+          "normalized": "MCEWENSVILLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Milton Borough 1",
+          "normalized": "MILTON 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Milton Borough 2",
+          "normalized": "MILTON 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Milton Borough 3",
+          "normalized": "MILTON 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Milton Borough 4",
+          "normalized": "MILTON 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Milton Borough 5",
+          "normalized": "MILTON 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Northumberland Borough 1",
+          "normalized": "NORTHUMBERLAND 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Northumberland Borough 2",
+          "normalized": "NORTHUMBERLAND 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Northumberland Borough 3",
+          "normalized": "NORTHUMBERLAND 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sunbury City 1",
+          "normalized": "SUNBURY CITY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sunbury City 2",
+          "normalized": "SUNBURY CITY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sunbury City 5",
+          "normalized": "SUNBURY CITY 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sunbury City 6",
+          "normalized": "SUNBURY CITY 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sunbury City 4",
+          "normalized": "SUNBURY CITY 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Sunbury City 3",
+          "normalized": "SUNBURY CITY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Watsontown Borough 1",
+          "normalized": "WATSONTOWN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Watsontown Borough 2",
+          "normalized": "WATSONTOWN 2",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 11749,
+        "REP": 16125,
+        "LIB": 526
       },
       "source_status": "county_marked_official"
     },
@@ -7226,7 +7389,6 @@
     "FOREST",
     "FULTON",
     "MCKEAN",
-    "NORTHUMBERLAND",
     "SULLIVAN",
     "UNION",
     "WAYNE",
