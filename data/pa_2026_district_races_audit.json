@@ -20,6 +20,11 @@
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
     "BUTLER": "https://www.butlercountypa.gov/812/Current-Election-Returns",
+    "CAMERON": "https://cms8.revize.com/revize/cameronpa/2026%20OFFICIAL%20RESULTS%20BY%20PRECINCT%20BY%20GROUP.pdf?t=202611231459160",
+    "UNION": "https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-by-precinct",
+    "FULTON": "https://www.co.fulton.pa.us/files/elections/results/2026b%20General%20Certified%20Results.pdf",
+    "CARBON": "https://cms5.revize.com/revize/carboncounty/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20ELection%20Nov/StatementOfVotesCastRPT%20OFFICIAL.pdf?t=202611200948110",
+    "FOREST": "https://cms6.revize.com/revize/forestcounty/departments/docs/Official%20Precinct%20Report.pdf?t=202611190917130",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -828,6 +833,108 @@
         "State House 11": {
           "REP": 19427,
           "WRI": 3175
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "CAMERON": {
+      "precincts_with_district_races": 10,
+      "matched_precincts": 5,
+      "rows": 60,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 437,
+          "REP": 1180,
+          "WRI": 1
+        },
+        "State House 67": {
+          "DEM": 376,
+          "REP": 1234,
+          "WRI": 2
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "UNION": {
+      "precincts_with_district_races": 26,
+      "matched_precincts": 22,
+      "rows": 146,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 6409,
+          "REP": 7877,
+          "WRI": 17
+        },
+        "State House 76": {
+          "DEM": 3485,
+          "REP": 4911,
+          "WRI": 8
+        },
+        "State House 85": {
+          "REP": 2115,
+          "WRI": 552
+        },
+        "State House 83": {
+          "REP": 1658,
+          "WRI": 46
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "FULTON": {
+      "precincts_with_district_races": 13,
+      "matched_precincts": 12,
+      "rows": 104,
+      "contests": {
+        "U.S. House 13": {
+          "DEM": 892,
+          "REP": 4182,
+          "WRI": 8
+        },
+        "State Senate 30": {
+          "DEM": 849,
+          "REP": 4226,
+          "WRI": 2
+        },
+        "State House 78": {
+          "REP": 4537,
+          "WRI": 73
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "CARBON": {
+      "precincts_with_district_races": 51,
+      "matched_precincts": 23,
+      "rows": 306,
+      "contests": {
+        "U.S. House 7": {
+          "DEM": 9799,
+          "REP": 14715,
+          "WRI": 19
+        },
+        "State House 122": {
+          "DEM": 9925,
+          "REP": 14682,
+          "WRI": 20
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "FOREST": {
+      "precincts_with_district_races": 9,
+      "matched_precincts": 8,
+      "rows": 54,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 605,
+          "REP": 1272,
+          "WRI": 4
+        },
+        "State House 65": {
+          "DEM": 540,
+          "REP": 1328,
+          "WRI": 0
         }
       },
       "source_status": "county_marked_official"

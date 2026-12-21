@@ -21,6 +21,11 @@
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
     "BUTLER": "https://www.butlercountypa.gov/812/Current-Election-Returns",
+    "CAMERON": "https://cms8.revize.com/revize/cameronpa/2026%20OFFICIAL%20RESULTS%20BY%20PRECINCT%20BY%20GROUP.pdf?t=202611231459160",
+    "UNION": "https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-by-precinct",
+    "FULTON": "https://www.co.fulton.pa.us/files/elections/results/2026b%20General%20Certified%20Results.pdf",
+    "CARBON": "https://cms5.revize.com/revize/carboncounty/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20ELection%20Nov/StatementOfVotesCastRPT%20OFFICIAL.pdf?t=202611200948110",
+    "FOREST": "https://cms6.revize.com/revize/forestcounty/departments/docs/Official%20Precinct%20Report.pdf?t=202611190917130",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -2732,6 +2737,264 @@
         "DEM": 39147,
         "REP": 45339,
         "LIB": 1285
+      },
+      "source_status": "county_marked_official"
+    },
+    "CAMERON": {
+      "precincts": 10,
+      "matched_precincts": 5,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "East Ward Emporium Borough",
+          "normalized": "EAST WD EMPORIUM",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Middle Ward Emporium Borough",
+          "normalized": "MIDDLE WD EMPORIUM",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Ward Emporium Borough",
+          "normalized": "WEST WD EMPORIUM",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "East Shippen Township",
+          "normalized": "EAST SHIPPEN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "West Shippen Township",
+          "normalized": "WEST SHIPPEN",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 537,
+        "REP": 1043,
+        "LIB": 31
+      },
+      "source_status": "county_marked_official"
+    },
+    "UNION": {
+      "precincts": 26,
+      "matched_precincts": 22,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "LEWISBURG 1",
+          "normalized": "LEWISBURG 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LEWISBURG 2",
+          "normalized": "LEWISBURG 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LEWISBURG 3",
+          "normalized": "LEWISBURG 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LEWISBURG 4",
+          "normalized": "LEWISBURG 4",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 6949,
+        "REP": 7166,
+        "LIB": 167
+      },
+      "source_status": "county_marked_official"
+    },
+    "FULTON": {
+      "precincts": 13,
+      "matched_precincts": 12,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "MCCONNELLSBURG BOROUGH",
+          "normalized": "MCCONNELLSBURG",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 1015,
+        "REP": 3950,
+        "LIB": 72
+      },
+      "source_status": "county_marked_official"
+    },
+    "CARBON": {
+      "precincts": 51,
+      "matched_precincts": 23,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Banks Township",
+          "normalized": "BANKS",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "East Penn Township - South",
+          "normalized": "EAST PENN SOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "East Penn Township - North",
+          "normalized": "EAST PENN NORTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Franklin Township - Independent",
+          "normalized": "FRANKLIN INDEPENDENT",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jim Thorpe Borough - First Ward",
+          "normalized": "JIM THORPE 1 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jim Thorpe Borough - Second Ward",
+          "normalized": "JIM THORPE 2 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jim Thorpe Borough - Third Ward",
+          "normalized": "JIM THORPE 3 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jim Thorpe Borough - Fourth Ward",
+          "normalized": "JIM THORPE FOURTH WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Jim Thorpe Borough - Fifth Ward",
+          "normalized": "JIM THORPE FIFTH WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lansford Borough - East",
+          "normalized": "LANSFORD EAST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lehighton Borough - First Ward",
+          "normalized": "LEHIGHTON 1 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lehighton Borough - Second Ward",
+          "normalized": "LEHIGHTON 2 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lehighton Borough - Third Ward",
+          "normalized": "LEHIGHTON 3 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Towamensing Township - North",
+          "normalized": "LOWER TOWAMENSING NORTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Lower Towamensing Township - South",
+          "normalized": "LOWER TOWAMENSING SOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Mahoning Township - Packerton/Jamestown",
+          "normalized": "MAHONING PACKERTON JAMESTOWN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Palmerton Borough - East",
+          "normalized": "PALMERTON EAST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Palmerton Borough - West",
+          "normalized": "PALMERTON WEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Penn Forest Township - Southwest",
+          "normalized": "PENN FOREST SOUTHWEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Penn Forest Township - Northwest",
+          "normalized": "PENN FOREST NORTHWEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Penn Forest Township - Middle",
+          "normalized": "PENN FOREST MIDDLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Penn Forest Township - Northeast",
+          "normalized": "PENN FOREST NORTHEAST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Summit Hill Borough - First Ward",
+          "normalized": "SUMMIT HILL 1 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Summit Hill Borough - Second Ward",
+          "normalized": "SUMMIT HILL 2 WD",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Summit Hill Borough - Third Ward/First",
+          "normalized": "SUMMIT HILL 3 WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Summit Hill Borough - Third Ward/Second",
+          "normalized": "SUMMIT HILL 3 WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Towamensing Township - South-1",
+          "normalized": "TOWAMENSING SOUTH 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Towamensing Township - South-2",
+          "normalized": "TOWAMENSING SOUTH 2",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 11207,
+        "REP": 12861,
+        "LIB": 520
+      },
+      "source_status": "county_marked_official"
+    },
+    "FOREST": {
+      "precincts": 9,
+      "matched_precincts": 8,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "TIONESTA BOROUGH",
+          "normalized": "TIONESTA",
+          "candidate_geometry": [
+            "FOREST - 053110",
+            "FOREST - 053100"
+          ]
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 718,
+        "REP": 1123,
+        "LIB": 37
       },
       "source_status": "county_marked_official"
     },
@@ -7570,15 +7833,10 @@
   },
   "counties_without_verified_precinct_report": [
     "BRADFORD",
-    "CAMERON",
-    "CARBON",
     "CLARION",
     "COLUMBIA",
-    "FOREST",
-    "FULTON",
     "MCKEAN",
     "SULLIVAN",
-    "UNION",
     "WYOMING"
   ]
 }

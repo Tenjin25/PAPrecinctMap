@@ -50,6 +50,11 @@ from pa_2026_lackawanna import read_lackawanna
 from pa_2026_northumberland import read_northumberland
 from pa_2026_wayne import read_wayne
 from pa_2026_butler import read_butler
+from pa_2026_cameron import read_cameron
+from pa_2026_union import read_union
+from pa_2026_fulton import read_fulton
+from pa_2026_carbon import read_carbon
+from pa_2026_forest import read_forest
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,6 +82,11 @@ SOURCES = {
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
     "BUTLER": "https://www.butlercountypa.gov/812/Current-Election-Returns",
+    "CAMERON": "https://cms8.revize.com/revize/cameronpa/2026%20OFFICIAL%20RESULTS%20BY%20PRECINCT%20BY%20GROUP.pdf?t=202611231459160",
+    "UNION": "https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-by-precinct",
+    "FULTON": "https://www.co.fulton.pa.us/files/elections/results/2026b%20General%20Certified%20Results.pdf",
+    "CARBON": "https://cms5.revize.com/revize/carboncounty/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20ELection%20Nov/StatementOfVotesCastRPT%20OFFICIAL.pdf?t=202611200948110",
+    "FOREST": "https://cms6.revize.com/revize/forestcounty/departments/docs/Official%20Precinct%20Report.pdf?t=202611190917130",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -721,7 +731,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_butler() if county == "BUTLER" else read_wayne() if county == "WAYNE" else read_northumberland() if county == "NORTHUMBERLAND" else read_lackawanna() if county == "LACKAWANNA" else read_schuylkill() if county == "SCHUYLKILL" else read_jefferson() if county == "JEFFERSON" else read_clinton() if county == "CLINTON" else read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "DELAWARE", "FAYETTE", "LUZERNE", "PIKE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_forest() if county == "FOREST" else read_carbon() if county == "CARBON" else read_fulton() if county == "FULTON" else read_union() if county == "UNION" else read_cameron() if county == "CAMERON" else read_butler() if county == "BUTLER" else read_wayne() if county == "WAYNE" else read_northumberland() if county == "NORTHUMBERLAND" else read_lackawanna() if county == "LACKAWANNA" else read_schuylkill() if county == "SCHUYLKILL" else read_jefferson() if county == "JEFFERSON" else read_clinton() if county == "CLINTON" else read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "DELAWARE", "FAYETTE", "LUZERNE", "PIKE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -738,7 +748,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"BUTLER", "WAYNE", "ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CLINTON", "CRAWFORD", "CUMBERLAND", "DELAWARE", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JEFFERSON", "JUNIATA", "LACKAWANNA", "SCHUYLKILL", "LANCASTER", "LUZERNE", "PIKE", "LEHIGH", "MONTGOMERY", "MONTOUR", "NORTHUMBERLAND", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"FOREST", "CARBON", "FULTON", "UNION", "CAMERON", "BUTLER", "WAYNE", "ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CLINTON", "CRAWFORD", "CUMBERLAND", "DELAWARE", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JEFFERSON", "JUNIATA", "LACKAWANNA", "SCHUYLKILL", "LANCASTER", "LUZERNE", "PIKE", "LEHIGH", "MONTGOMERY", "MONTOUR", "NORTHUMBERLAND", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)

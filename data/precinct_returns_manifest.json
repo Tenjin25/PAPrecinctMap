@@ -375,6 +375,11 @@
         "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
         "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
         "BUTLER": "https://www.butlercountypa.gov/812/Current-Election-Returns",
+        "CAMERON": "https://cms8.revize.com/revize/cameronpa/2026%20OFFICIAL%20RESULTS%20BY%20PRECINCT%20BY%20GROUP.pdf?t=202611231459160",
+        "UNION": "https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-by-precinct",
+        "FULTON": "https://www.co.fulton.pa.us/files/elections/results/2026b%20General%20Certified%20Results.pdf",
+        "CARBON": "https://cms5.revize.com/revize/carboncounty/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20ELection%20Nov/StatementOfVotesCastRPT%20OFFICIAL.pdf?t=202611200948110",
+        "FOREST": "https://cms6.revize.com/revize/forestcounty/departments/docs/Official%20Precinct%20Report.pdf?t=202611190917130",
         "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
         "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
         "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -414,14 +419,16 @@
         "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
       },
       "output": "data/Openelections/2026/20261103__pa__general__precinct_county_official.csv",
-      "rows": 26184,
-      "counties": 56,
-      "precincts": 8728,
-      "matched_precincts": 7378,
+      "rows": 26511,
+      "counties": 61,
+      "precincts": 8837,
+      "matched_precincts": 7448,
       "audit": "data/pa_2026_county_precinct_audit.json",
       "district_race_output": "data/Openelections/2026/20261103__pa__general__district_races_county_official.csv",
-      "district_race_rows": 55961,
-      "district_race_audit": "data/pa_2026_district_races_audit.json"
+      "district_race_rows": 56631,
+      "district_race_audit": "data/pa_2026_district_races_audit.json",
+      "openelections_output": "data/Openelections/2026/20261103__pa__general__precinct_official.csv",
+      "openelections_rows": 83142
     }
   ]
 }
