@@ -19,6 +19,7 @@
     "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
+    "BUTLER": "https://www.butlercountypa.gov/812/Current-Election-Returns",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -796,6 +797,37 @@
           "DEM": 3489,
           "REP": 7114,
           "WRI": 25
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "BUTLER": {
+      "precincts_with_district_races": 95,
+      "matched_precincts": 64,
+      "rows": 524,
+      "contests": {
+        "U.S. House 16": {
+          "DEM": 35560,
+          "REP": 50199,
+          "WRI": 137
+        },
+        "State House 12": {
+          "DEM": 16088,
+          "REP": 16634,
+          "WRI": 55
+        },
+        "State House 17": {
+          "REP": 5125,
+          "WRI": 356
+        },
+        "State House 8": {
+          "DEM": 7290,
+          "REP": 13155,
+          "WRI": 34
+        },
+        "State House 11": {
+          "REP": 19427,
+          "WRI": 3175
         }
       },
       "source_status": "county_marked_official"

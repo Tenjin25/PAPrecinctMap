@@ -20,6 +20,7 @@
     "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
     "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
+    "BUTLER": "https://www.butlercountypa.gov/812/Current-Election-Returns",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -2555,6 +2556,182 @@
         "DEM": 8975,
         "REP": 12201,
         "LIB": 343
+      },
+      "source_status": "county_marked_official"
+    },
+    "BUTLER": {
+      "precincts": 95,
+      "matched_precincts": 64,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "ADAMS TWP 1",
+          "normalized": "ADAMS 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "ADAMS TWP 2",
+          "normalized": "ADAMS 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "ADAMS TWP 3",
+          "normalized": "ADAMS 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "ADAMS TWP 4",
+          "normalized": "ADAMS 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "ADAMS TWP 5",
+          "normalized": "ADAMS 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUFFALO TWP 1",
+          "normalized": "BUFFALO 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUFFALO TWP 2",
+          "normalized": "BUFFALO 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUFFALO TWP 3",
+          "normalized": "BUFFALO 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUTLER CITY 1",
+          "normalized": "BUTLER CITY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUTLER CITY 2",
+          "normalized": "BUTLER CITY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUTLER CITY 3",
+          "normalized": "BUTLER CITY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUTLER CITY 4",
+          "normalized": "BUTLER CITY 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BUTLER CITY 5",
+          "normalized": "BUTLER CITY 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CENTER TWP 3",
+          "normalized": "CENTER 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONNOQUENESSING BORO",
+          "normalized": "CONNOQUENESSING",
+          "candidate_geometry": [
+            "BUTLER - 019340",
+            "BUTLER - 019330"
+          ]
+        },
+        {
+          "source_precinct": "CONNOQUENESSING TWP 1",
+          "normalized": "CONNOQUENESSING 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONNOQUENESSING TWP 2",
+          "normalized": "CONNOQUENESSING 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CRANBERRY TWP EAST 3",
+          "normalized": "CRANBERRY EAST 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CRANBERRY TWP WEST 5",
+          "normalized": "CRANBERRY WEST 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CRANBERRY TWP WEST 6",
+          "normalized": "CRANBERRY WEST 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CRANBERRY TWP WEST 7",
+          "normalized": "CRANBERRY WEST 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CRANBERRY TWP WEST 8",
+          "normalized": "CRANBERRY WEST 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FAIRVIEW BORO",
+          "normalized": "FAIRVIEW",
+          "candidate_geometry": [
+            "BUTLER - 019430",
+            "BUTLER - 019420"
+          ]
+        },
+        {
+          "source_precinct": "JACKSON TWP 1",
+          "normalized": "JACKSON 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "JACKSON TWP 2",
+          "normalized": "JACKSON 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "JEFFERSON TWP 1",
+          "normalized": "JEFFERSON 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "JEFFERSON TWP 2",
+          "normalized": "JEFFERSON 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLESEX TWP 1",
+          "normalized": "MIDDLESEX 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLESEX TWP 2",
+          "normalized": "MIDDLESEX 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLESEX TWP 3",
+          "normalized": "MIDDLESEX 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SLIPPERY ROCK BORO",
+          "normalized": "SLIPPERY ROCK",
+          "candidate_geometry": [
+            "BUTLER - 019670",
+            "BUTLER - 019680"
+          ]
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 39147,
+        "REP": 45339,
+        "LIB": 1285
       },
       "source_status": "county_marked_official"
     },
@@ -7393,7 +7570,6 @@
   },
   "counties_without_verified_precinct_report": [
     "BRADFORD",
-    "BUTLER",
     "CAMERON",
     "CARBON",
     "CLARION",
