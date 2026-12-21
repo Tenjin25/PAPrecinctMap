@@ -14,6 +14,8 @@
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
+    "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
+    "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
@@ -47,8 +49,7 @@
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
     "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
-    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
-    "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/"
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
   "counties": {
     "ADAMS": {
@@ -614,6 +615,61 @@
       },
       "source_status": "county_marked_official"
     },
+    "JEFFERSON": {
+      "precincts_with_district_races": 38,
+      "matched_precincts": 27,
+      "rows": 228,
+      "contests": {
+        "U.S. House 15": {
+          "DEM": 3782,
+          "REP": 11322,
+          "WRI": 29
+        },
+        "State House 66": {
+          "DEM": 3792,
+          "REP": 11293,
+          "WRI": 15
+        },
+        "State House 75": {
+          "DEM": 4,
+          "REP": 9,
+          "WRI": 0
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "SCHUYLKILL": {
+      "precincts_with_district_races": 125,
+      "matched_precincts": 67,
+      "rows": 732,
+      "contests": {
+        "U.S. House 9": {
+          "DEM": 18934,
+          "REP": 29281,
+          "WRI": 79
+        },
+        "State House 123": {
+          "DEM": 8397,
+          "REP": 13601,
+          "WRI": 35
+        },
+        "State House 124": {
+          "DEM": 4101,
+          "REP": 8987,
+          "WRI": 15
+        },
+        "State House 116": {
+          "REP": 4062,
+          "WRI": 239
+        },
+        "State House 107": {
+          "DEM": 1888,
+          "REP": 6173,
+          "WRI": 14
+        }
+      },
+      "source_status": "county_marked_official"
+    },
     "CRAWFORD": {
       "precincts_with_district_races": 61,
       "matched_precincts": 56,
@@ -652,11 +708,6 @@
       "matched_precincts": 87,
       "rows": 969,
       "contests": {
-        "State House 103": {
-          "DEM": 9540,
-          "REP": 6969,
-          "WRI": 41
-        },
         "U.S. House 10": {
           "DEM": 58858,
           "REP": 49618,
@@ -666,6 +717,11 @@
           "DEM": 41372,
           "REP": 44581,
           "WRI": 119
+        },
+        "State House 103": {
+          "DEM": 9540,
+          "REP": 6969,
+          "WRI": 41
         },
         "State House 199": {
           "DEM": 12564,
@@ -1897,29 +1953,6 @@
           "DEM": 11296,
           "REP": 4871,
           "WRI": 62
-        }
-      },
-      "source_status": "county_marked_official"
-    },
-    "JEFFERSON": {
-      "precincts_with_district_races": 38,
-      "matched_precincts": 27,
-      "rows": 228,
-      "contests": {
-        "U.S. House 15": {
-          "DEM": 3782,
-          "REP": 11322,
-          "WRI": 29
-        },
-        "State House 66": {
-          "DEM": 3792,
-          "REP": 11293,
-          "WRI": 15
-        },
-        "State House 75": {
-          "DEM": 4,
-          "REP": 9,
-          "WRI": 0
         }
       },
       "source_status": "county_marked_official"

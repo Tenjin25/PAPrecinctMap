@@ -15,6 +15,8 @@
     "CHESTER": "https://www.chesco.org/DocumentCenter/View/86455/CHESTER_2026-GENERAL_OFFICIAL-PRECINCT-RESULTS?bidId=",
     "CLEARFIELD": "https://clearfieldcountypa.gov/DocumentCenter/View/1202/Precinct-Summary",
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
+    "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
+    "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
     "CUMBERLAND": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54411/Official-Precinct-Results?bidId=",
     "LANCASTER": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection/reports",
@@ -48,8 +50,7 @@
     "VENANGO": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Official%20precinct%20Results.pdf?t=202611201059060",
     "WARREN": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
     "WESTMORELAND": "https://results.enr.clarityelections.com/PA/Westmoreland/127568/387422/reports/detailtxt.zip",
-    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip",
-    "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/"
+    "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
   },
   "counties": {
     "ADAMS": {
@@ -1642,6 +1643,381 @@
         "DEM": 5127,
         "REP": 7387,
         "LIB": 173
+      },
+      "source_status": "county_marked_official"
+    },
+    "JEFFERSON": {
+      "precincts": 38,
+      "matched_precincts": 27,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "Brockway Borough",
+          "normalized": "BROCKWAY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Falls Creek Borough 2",
+          "normalized": "FALLS CREEK 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Oliver Township",
+          "normalized": "OLIVER",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Perry Township",
+          "normalized": "PERRY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Punxsutawney Borough 1",
+          "normalized": "PUNXSUTAWNEY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Punxsutawney Borough 2",
+          "normalized": "PUNXSUTAWNEY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Punxsutawney Borough 3",
+          "normalized": "PUNXSUTAWNEY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Reynoldsville Borough",
+          "normalized": "REYNOLDSVILLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Washington Township",
+          "normalized": "WASHINGTON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Winslow Township",
+          "normalized": "WINSLOW",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "Young Township",
+          "normalized": "YOUNG",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 4722,
+        "REP": 10073,
+        "LIB": 287
+      },
+      "source_status": "county_marked_official"
+    },
+    "SCHUYLKILL": {
+      "precincts": 125,
+      "matched_precincts": 67,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "006 Blythe Township",
+          "normalized": "BLYTHE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "008 Branch Township",
+          "normalized": "BRANCH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "011 Butler Township Fountain Springs",
+          "normalized": "BUTLER FOUNTAIN SPRINGS",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "019 East Norwegian Township",
+          "normalized": "EAST NORWEGIAN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "024 Frackville Borough South",
+          "normalized": "FRACKVILLE SOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "027 Gilberton Borough",
+          "normalized": "GILBERTON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "028 Girardville Borough",
+          "normalized": "GIRARDVILLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "032 Mahanoy City Borough 1st",
+          "normalized": "MAHANOY CITY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "033 Mahanoy City Borough 2nd",
+          "normalized": "MAHANOY CITY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "036 Mahanoy City Borough 3rd",
+          "normalized": "MAHANOY CITY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "037 Mahanoy City Borough 4th",
+          "normalized": "MAHANOY CITY 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "039 Mahanoy Township",
+          "normalized": "MAHANOY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "052 Norwegian Township Marlin",
+          "normalized": "NORWEGIAN MARLIN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "060 St. Clair Borough Middle",
+          "normalized": "ST CLAIR MIDDLE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "061 St. Clair Borough South",
+          "normalized": "ST CLAIR SOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "063 St. Clair Borough North",
+          "normalized": "ST CLAIR NORTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "076 West Mahanoy Township 2nd",
+          "normalized": "WEST MAHANOY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "079 West Mahanoy Township 1st",
+          "normalized": "WEST MAHANOY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "088 East Union Township",
+          "normalized": "EAST UNION",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "089 Kline Township",
+          "normalized": "KLINE",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "103 Rush Township Elixir",
+          "normalized": "RUSH ELIXIR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "105 Schuylkill Township",
+          "normalized": "SCHUYLKILL",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "107 Tamaqua Borough 1st",
+          "normalized": "TAMAQUA 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "109 Tamaqua Borough 2nd",
+          "normalized": "TAMAQUA 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "111 Tamaqua Borough 3rd",
+          "normalized": "TAMAQUA 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "112 Tamaqua Borough 4th",
+          "normalized": "TAMAQUA 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "117 West Penn Township 2nd",
+          "normalized": "WEST PENN 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "118 West Penn Township 1st",
+          "normalized": "WEST PENN 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "120 Cressona Borough",
+          "normalized": "CRESSONA",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "129 Mount Carbon Borough",
+          "normalized": "MOUNT CARBON",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "130 North Manheim Township 3rd",
+          "normalized": "NORTH MANHEIM 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "131 North Manheim Township 2nd",
+          "normalized": "NORTH MANHEIM 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "137 Pine Grove Township 1st",
+          "normalized": "PINE GROVE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "138 Pine Grove Township 2nd",
+          "normalized": "PINE GROVE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "141 City of Pottsville 1st",
+          "normalized": "CITY OF POTTSVILLE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "144 City of Pottsville 2nd",
+          "normalized": "CITY OF POTTSVILLE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "146 City of Pottsville 3-2",
+          "normalized": "CITY OF POTTSVILLE 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "147 City of Pottsville 3-1",
+          "normalized": "CITY OF POTTSVILLE 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "148 City of Pottsville 3-3",
+          "normalized": "CITY OF POTTSVILLE 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "150 City of Pottsville 4th",
+          "normalized": "CITY OF POTTSVILLE 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "153 City of Pottsville 5-1",
+          "normalized": "CITY OF POTTSVILLE 5 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "155 City of Pottsville 5-2",
+          "normalized": "CITY OF POTTSVILLE 5 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "157 City of Pottsville 6th",
+          "normalized": "CITY OF POTTSVILLE 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "159 City of Pottsville 7-1",
+          "normalized": "CITY OF POTTSVILLE 7 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "161 City of Pottsville 7-2",
+          "normalized": "CITY OF POTTSVILLE 7 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "162 Schuylkill Haven Borough North",
+          "normalized": "SCHUYLKILL HAVEN NORTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "163 Schuylkill Haven Borough East",
+          "normalized": "SCHUYLKILL HAVEN EAST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "164 Schuylkill Haven Borough South",
+          "normalized": "SCHUYLKILL HAVEN SOUTH",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "165 Schuylkill Haven Borough West",
+          "normalized": "SCHUYLKILL HAVEN WEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "167 Tower City Borough",
+          "normalized": "TOWER CITY",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "169 Tremont Borough",
+          "normalized": "TREMONT",
+          "candidate_geometry": [
+            "SCHUYLKILL - 1071595",
+            "SCHUYLKILL - 1071580"
+          ]
+        },
+        {
+          "source_precinct": "171 Tremont Township",
+          "normalized": "TREMONT",
+          "candidate_geometry": [
+            "SCHUYLKILL - 1071595",
+            "SCHUYLKILL - 1071580"
+          ]
+        },
+        {
+          "source_precinct": "172 Upper Mahantongo Township",
+          "normalized": "UPPER MAHANTONGO",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "176 Wayne Township 1st",
+          "normalized": "WAYNE 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "177 Wayne Township 2nd",
+          "normalized": "WAYNE 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "178 North Manheim Township 1st",
+          "normalized": "NORTH MANHEIM 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "179 West Penn Township 3rd",
+          "normalized": "WEST PENN 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "180 Wayne Township 3rd",
+          "normalized": "WAYNE 3",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 20311,
+        "REP": 26848,
+        "LIB": 878
       },
       "source_status": "county_marked_official"
     },
@@ -4961,73 +5337,6 @@
         "LIB": 2990
       },
       "source_status": "county_marked_official"
-    },
-    "JEFFERSON": {
-      "precincts": 38,
-      "matched_precincts": 27,
-      "unmatched_precincts": [
-        {
-          "source_precinct": "Brockway Borough",
-          "normalized": "BROCKWAY",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Falls Creek Borough 2",
-          "normalized": "FALLS CREEK 2",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Oliver Township",
-          "normalized": "OLIVER",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Perry Township",
-          "normalized": "PERRY",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Punxsutawney Borough 1",
-          "normalized": "PUNXSUTAWNEY 1",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Punxsutawney Borough 2",
-          "normalized": "PUNXSUTAWNEY 2",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Punxsutawney Borough 3",
-          "normalized": "PUNXSUTAWNEY 3",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Reynoldsville Borough",
-          "normalized": "REYNOLDSVILLE",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Washington Township",
-          "normalized": "WASHINGTON",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Winslow Township",
-          "normalized": "WINSLOW",
-          "candidate_geometry": []
-        },
-        {
-          "source_precinct": "Young Township",
-          "normalized": "YOUNG",
-          "candidate_geometry": []
-        }
-      ],
-      "votes_by_party": {
-        "DEM": 4722,
-        "REP": 10073,
-        "LIB": 287
-      },
-      "source_status": "county_marked_official"
     }
   },
   "counties_without_verified_precinct_report": [
@@ -5045,7 +5354,6 @@
     "MCKEAN",
     "NORTHUMBERLAND",
     "PIKE",
-    "SCHUYLKILL",
     "SULLIVAN",
     "UNION",
     "WAYNE",
