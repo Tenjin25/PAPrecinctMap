@@ -11,12 +11,12 @@ from zipfile import ZipFile
 
 
 BASE = Path(__file__).resolve().parents[1] / "data/source_reports/2026_general"
-EXPECTED_PRECINCTS = {"ALLEGHENY": 1327, "FAYETTE": 66, "LUZERNE": 186, "PIKE": 17, "YORK": 162}
+EXPECTED_PRECINCTS = {"ALLEGHENY": 1327, "DELAWARE": 383, "FAYETTE": 66, "LUZERNE": 186, "PIKE": 17, "YORK": 162}
 
 
 def contest_key(label: str) -> tuple[str, str] | None:
     label = re.sub(r"\s*\((?:Vote For )?\s*1\s*\)$", "", label.strip(), flags=re.I)
-    upper = label.upper()
+    upper = " ".join(label.upper().split())
     if upper in {"GOVERNOR AND LIEUTENANT GOVERNOR", "GOVERNOR/LIEUTENANT GOVERNOR"}:
         return "Governor", ""
     match = re.search(r"\b(\d+)(?:ST|ND|RD|TH)?\b", upper)
@@ -32,10 +32,11 @@ def contest_key(label: str) -> tuple[str, str] | None:
 
 
 def cells(line: str) -> list[str]:
-    if line.startswith("South Connellsville Borough - 66-01"):
-        return [line[:35]] + cells(line[35:])
     if len(line) % 30:
-        raise ValueError(f"Clarity report has unexpected row width: {len(line)}")
+        first_width = 30 + len(line) % 30
+        if not line[first_width:first_width + 30].strip().replace(",", "").isdigit():
+            raise ValueError(f"Clarity report has unexpected row width: {len(line)}")
+        return [line[:first_width].strip()] + cells(line[first_width:])
     return [line[i:i + 30].strip() for i in range(0, len(line), 30)]
 
 
@@ -45,7 +46,7 @@ def read_clarity(county: str) -> dict[str, dict[tuple[str, str], list[dict]]]:
     stem = county.lower()
     with ZipFile(BASE / f"{stem}_summary.zip") as archive:
         summary = list(csv.DictReader(io.StringIO(archive.read("summary.csv").decode("utf-8-sig"))))
-    with ZipFile(BASE / f"{stem}_detailtxt.zip" if county in {"LUZERNE", "PIKE"} else BASE / f"{stem}_detail.zip") as archive:
+    with ZipFile(BASE / f"{stem}_detailtxt.zip" if county in {"DELAWARE", "LUZERNE", "PIKE"} else BASE / f"{stem}_detail.zip") as archive:
         lines = archive.read("detail.txt").decode("utf-8-sig").splitlines()
     expected = defaultdict(list)
     for row in summary:

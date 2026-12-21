@@ -371,6 +371,7 @@
         "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
         "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
         "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+        "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
         "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
         "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
         "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -409,13 +410,13 @@
         "YORK": "https://results.enr.clarityelections.com/PA/York/127397/387266/reports/detailtxt.zip"
       },
       "output": "data/Openelections/2026/20261103__pa__general__precinct_county_official.csv",
-      "rows": 23934,
-      "counties": 51,
-      "precincts": 7978,
-      "matched_precincts": 6931,
+      "rows": 25083,
+      "counties": 52,
+      "precincts": 8361,
+      "matched_precincts": 7084,
       "audit": "data/pa_2026_county_precinct_audit.json",
       "district_race_output": "data/Openelections/2026/20261103__pa__general__district_races_county_official.csv",
-      "district_race_rows": 50822,
+      "district_race_rows": 53211,
       "district_race_audit": "data/pa_2026_district_races_audit.json"
     }
   ]

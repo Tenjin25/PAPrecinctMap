@@ -69,6 +69,7 @@ SOURCES = {
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -697,7 +698,7 @@ def extract_erie() -> dict[str, list[dict]]:
 
 
 def extract_table_county(county: str) -> dict[str, list[dict]]:
-    source = read_schuylkill() if county == "SCHUYLKILL" else read_jefferson() if county == "JEFFERSON" else read_clinton() if county == "CLINTON" else read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "FAYETTE", "LUZERNE", "PIKE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
+    source = read_schuylkill() if county == "SCHUYLKILL" else read_jefferson() if county == "JEFFERSON" else read_clinton() if county == "CLINTON" else read_lancaster() if county == "LANCASTER" else read_cumberland() if county == "CUMBERLAND" else read_warren() if county == "WARREN" else read_clearfield() if county == "CLEARFIELD" else read_armstrong() if county == "ARMSTRONG" else read_clarity(county) if county in {"ALLEGHENY", "DELAWARE", "FAYETTE", "LUZERNE", "PIKE", "YORK"} else read_beaver() if county == "BEAVER" else read_bedford() if county == "BEDFORD" else read_blair() if county == "BLAIR" else read_cambria() if county == "CAMBRIA" else read_elk() if county == "ELK" else read_centre() if county == "CENTRE" else read_greene() if county == "GREENE" else read_juniata() if county == "JUNIATA" else read_montour() if county == "MONTOUR" else read_tioga() if county == "TIOGA" else read_perry() if county == "PERRY" else read_huntingdon() if county == "HUNTINGDON" else read_westmoreland() if county == "WESTMORELAND" else read_venango() if county == "VENANGO" else read_crawford() if county == "CRAWFORD" else read_lehigh() if county == "LEHIGH" else read_montgomery()
     result = {}
     for precinct, contests in source.items():
         candidates = [row for row in contests[("Governor", "")] if row["party"] != "WRI"]
@@ -714,7 +715,7 @@ def main() -> None:
     audit = {"status": "county_published_partial", "election": "2026-11-03 general", "sources": SOURCES, "counties": {}}
     for county in SOURCES:
         pdf_path = PDF_DIR / f"{county.lower()}.pdf"
-        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CLINTON", "CRAWFORD", "CUMBERLAND", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JEFFERSON", "JUNIATA", "SCHUYLKILL", "LANCASTER", "LUZERNE", "PIKE", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
+        precincts = (extract_table_county(county) if county in {"ALLEGHENY", "ARMSTRONG", "BEAVER", "BEDFORD", "BLAIR", "CAMBRIA", "CENTRE", "CLEARFIELD", "CLINTON", "CRAWFORD", "CUMBERLAND", "DELAWARE", "ELK", "FAYETTE", "GREENE", "HUNTINGDON", "JEFFERSON", "JUNIATA", "SCHUYLKILL", "LANCASTER", "LUZERNE", "PIKE", "LEHIGH", "MONTGOMERY", "MONTOUR", "PERRY", "TIOGA", "VENANGO", "WARREN", "WESTMORELAND", "YORK"} else extract_philadelphia() if county == "PHILADELPHIA" else extract_bucks() if county == "BUCKS" else extract_dauphin() if county == "DAUPHIN" else extract_erie() if county == "ERIE" else extract_snyder() if county == "SNYDER" else extract_washington() if county == "WASHINGTON" else extract_monroe() if county == "MONROE" else extract_lycoming(pdf_path) if county == "LYCOMING" else extract_susquehanna(pdf_path) if county == "SUSQUEHANNA" else extract_electionware(pdf_path, county))
         unmatched = []
         matched = 0
         county_votes = defaultdict(int)
@@ -737,7 +738,7 @@ def main() -> None:
                 county_votes[candidate["party"]] += candidate["votes"]
                 rows.append({"county": county, "precinct": output_name, "office": "Governor", "district": "", **candidate})
         audit["counties"][county] = {"precincts": len(precincts), "matched_precincts": matched, "unmatched_precincts": unmatched, "votes_by_party": dict(county_votes),
-            "source_status": "county_archive_without_explicit_certification_label" if county == "PHILADELPHIA" else "county_final_pdf_labeled_unofficial_state_reconciled" if county == "HUNTINGDON" else "county_clarity_export_state_county_total_reconciled" if county == "PIKE" else "county_marked_official"}
+            "source_status": "county_archive_without_explicit_certification_label" if county == "PHILADELPHIA" else "county_final_pdf_labeled_unofficial_state_reconciled" if county == "HUNTINGDON" else "county_clarity_export_state_county_total_reconciled" if county in {"DELAWARE", "PIKE"} else "county_marked_official"}
     county_rows = {row["county"]: row for row in json.loads((ROOT / "data" / "contests" / "governor_2026.json").read_text(encoding="utf-8"))["rows"]}
     audit["counties_without_verified_precinct_report"] = sorted(set(county_rows) - set(SOURCES))
     for county, info in audit["counties"].items():

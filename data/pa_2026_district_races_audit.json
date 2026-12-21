@@ -16,6 +16,7 @@
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -696,6 +697,79 @@
         }
       },
       "source_status": "county_marked_official"
+    },
+    "DELAWARE": {
+      "precincts_with_district_races": 383,
+      "matched_precincts": 153,
+      "rows": 2389,
+      "contests": {
+        "U.S. House 5": {
+          "DEM": 164438,
+          "REP": 71136,
+          "WRI": 273
+        },
+        "State Senate 26": {
+          "DEM": 70646,
+          "REP": 32424,
+          "WRI": 126
+        },
+        "State House 163": {
+          "DEM": 18463,
+          "WRI": 1073
+        },
+        "State House 161": {
+          "DEM": 18848,
+          "REP": 9200,
+          "WRI": 26
+        },
+        "State House 160": {
+          "DEM": 10889,
+          "REP": 9870,
+          "WRI": 29
+        },
+        "State House 159": {
+          "DEM": 13152,
+          "REP": 4143,
+          "WRI": 38
+        },
+        "State Senate 8": {
+          "DEM": 18225,
+          "WRI": 468
+        },
+        "State House 185": {
+          "DEM": 1441,
+          "WRI": 70
+        },
+        "State House 191": {
+          "DEM": 6959,
+          "WRI": 36
+        },
+        "State House 162": {
+          "DEM": 16096,
+          "REP": 7989,
+          "WRI": 27
+        },
+        "State House 164": {
+          "DEM": 16225,
+          "WRI": 355
+        },
+        "State House 168": {
+          "DEM": 19188,
+          "REP": 9695,
+          "WRI": 38
+        },
+        "State House 166": {
+          "DEM": 21843,
+          "REP": 10449,
+          "WRI": 52
+        },
+        "State House 165": {
+          "DEM": 21416,
+          "REP": 10049,
+          "WRI": 70
+        }
+      },
+      "source_status": "county_clarity_export_state_county_total_reconciled"
     },
     "PIKE": {
       "precincts_with_district_races": 17,

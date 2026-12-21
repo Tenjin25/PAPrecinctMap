@@ -17,6 +17,7 @@
     "CLINTON": "https://www.clintoncountypa.gov/departments/voter-registration/county-map-election-results",
     "JEFFERSON": "https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/",
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
+    "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
     "CRAWFORD": "https://results.enr.clarityelections.com/PA/Crawford/127288/387333/reports/detailtxt.zip",
@@ -2308,6 +2309,1168 @@
         "LIB": 1414
       },
       "source_status": "county_marked_official"
+    },
+    "DELAWARE": {
+      "precincts": 383,
+      "matched_precincts": 153,
+      "unmatched_precincts": [
+        {
+          "source_precinct": "ALDAN BOR PRECINCT EASTERN",
+          "normalized": "ALDAN BOR EASTERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "ALDAN BOR PRECINCT WESTERN",
+          "normalized": "ALDAN BOR WESTERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BETHEL TWP PRECINCT 04",
+          "normalized": "BETHEL 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BETHEL TWP PRECINCT 05",
+          "normalized": "BETHEL 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BETHEL TWP PRECINCT 06",
+          "normalized": "BETHEL 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHADDS FORD TWP PRECINCT NORTHEAST",
+          "normalized": "CHADDS FORD NORTHEAST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHADDS FORD TWP PRECINCT SOUTHWEST",
+          "normalized": "CHADDS FORD SOUTHWEST",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BROOKHAVEN BOR PRECINCT 01",
+          "normalized": "BROOKHAVEN BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BROOKHAVEN BOR PRECINCT 02",
+          "normalized": "BROOKHAVEN BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BROOKHAVEN BOR PRECINCT 03",
+          "normalized": "BROOKHAVEN BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BROOKHAVEN BOR PRECINCT 04",
+          "normalized": "BROOKHAVEN BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BROOKHAVEN BOR PRECINCT 05",
+          "normalized": "BROOKHAVEN BOR 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "BROOKHAVEN BOR PRECINCT 06",
+          "normalized": "BROOKHAVEN BOR 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER HEIGHTS BOR",
+          "normalized": "CHESTER HEIGHTS BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CLIFTON HEIGHTS BOR WD 01",
+          "normalized": "CLIFTON HEIGHTS BOR WD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CLIFTON HEIGHTS BOR WD 02",
+          "normalized": "CLIFTON HEIGHTS BOR WD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CLIFTON HEIGHTS BOR WD 03",
+          "normalized": "CLIFTON HEIGHTS BOR WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CLIFTON HEIGHTS BOR WD 04",
+          "normalized": "CLIFTON HEIGHTS BOR WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLLINGDALE BOR PRECINCT 01",
+          "normalized": "COLLINGDALE BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLLINGDALE BOR PRECINCT 02",
+          "normalized": "COLLINGDALE BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLLINGDALE BOR PRECINCT 03",
+          "normalized": "COLLINGDALE BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLLINGDALE BOR PRECINCT 04",
+          "normalized": "COLLINGDALE BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLLINGDALE BOR PRECINCT 05",
+          "normalized": "COLLINGDALE BOR 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLWYN BOR PRECINCT 01",
+          "normalized": "COLWYN BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "COLWYN BOR PRECINCT 02",
+          "normalized": "COLWYN BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 01",
+          "normalized": "CONCORD 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 02",
+          "normalized": "CONCORD 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 03",
+          "normalized": "CONCORD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 04",
+          "normalized": "CONCORD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 05",
+          "normalized": "CONCORD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 06",
+          "normalized": "CONCORD 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 07",
+          "normalized": "CONCORD 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 08",
+          "normalized": "CONCORD 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 09",
+          "normalized": "CONCORD 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 10",
+          "normalized": "CONCORD 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CONCORD TWP PRECINCT 11",
+          "normalized": "CONCORD 11",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY BOR WD 01 PRECINCT 01",
+          "normalized": "DARBY BOR WD 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY BOR WD 01 PRECINCT 02",
+          "normalized": "DARBY BOR WD 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY BOR WD 02 PRECINCT 01",
+          "normalized": "DARBY BOR WD 2 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY BOR WD 02 PRECINCT 02",
+          "normalized": "DARBY BOR WD 2 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY BOR WD 03 PRECINCT 01",
+          "normalized": "DARBY BOR WD 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY BOR WD 03 PRECINCT 02",
+          "normalized": "DARBY BOR WD 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY TWP WD 03",
+          "normalized": "DARBY WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "DARBY TWP WD 05",
+          "normalized": "DARBY WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 1 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 1 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 1 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 1 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 01 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 1 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 2 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 2 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 2 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 2 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 2 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 2 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 02 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 2 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 3 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 3 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 3 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 3 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 08",
+          "normalized": "UPPER DARBY DISTRICT 3 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 09",
+          "normalized": "UPPER DARBY DISTRICT 3 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 03 PRECINCT 10",
+          "normalized": "UPPER DARBY DISTRICT 3 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 4 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 4 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 4 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 4 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 4 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 4 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 04 PRECINCT 08",
+          "normalized": "UPPER DARBY DISTRICT 4 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 5 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 5 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 5 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 5 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 5 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 5 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 5 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 08",
+          "normalized": "UPPER DARBY DISTRICT 5 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 09",
+          "normalized": "UPPER DARBY DISTRICT 5 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 05 PRECINCT 10",
+          "normalized": "UPPER DARBY DISTRICT 5 10",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 6 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 6 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 6 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 6 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 6 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 6 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 6 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 08",
+          "normalized": "UPPER DARBY DISTRICT 6 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 06 PRECINCT 09",
+          "normalized": "UPPER DARBY DISTRICT 6 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 01",
+          "normalized": "UPPER DARBY DISTRICT 7 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 02",
+          "normalized": "UPPER DARBY DISTRICT 7 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 03",
+          "normalized": "UPPER DARBY DISTRICT 7 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 04",
+          "normalized": "UPPER DARBY DISTRICT 7 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 05",
+          "normalized": "UPPER DARBY DISTRICT 7 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 06",
+          "normalized": "UPPER DARBY DISTRICT 7 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 07",
+          "normalized": "UPPER DARBY DISTRICT 7 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 08",
+          "normalized": "UPPER DARBY DISTRICT 7 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER DARBY TWP DISTRICT 07 PRECINCT 09",
+          "normalized": "UPPER DARBY DISTRICT 7 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EAST LANSDOWNE BOR",
+          "normalized": "EAST LANSDOWNE BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EDDYSTONE BOR",
+          "normalized": "EDDYSTONE BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EDGMONT TWP PRECINCT 01",
+          "normalized": "EDGMONT 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "EDGMONT TWP PRECINCT 02",
+          "normalized": "EDGMONT 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FOLCROFT BOR PRECINCT 01",
+          "normalized": "FOLCROFT BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FOLCROFT BOR PRECINCT 02",
+          "normalized": "FOLCROFT BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "FOLCROFT BOR PRECINCT 03",
+          "normalized": "FOLCROFT BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GLENOLDEN BOR PRECINCT 01",
+          "normalized": "GLENOLDEN BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GLENOLDEN BOR PRECINCT 02",
+          "normalized": "GLENOLDEN BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GLENOLDEN BOR PRECINCT 03",
+          "normalized": "GLENOLDEN BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GLENOLDEN BOR PRECINCT 04",
+          "normalized": "GLENOLDEN BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "GLENOLDEN BOR PRECINCT 05",
+          "normalized": "GLENOLDEN BOR 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 01",
+          "normalized": "LANSDOWNE BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 02",
+          "normalized": "LANSDOWNE BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 03",
+          "normalized": "LANSDOWNE BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 04",
+          "normalized": "LANSDOWNE BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 05",
+          "normalized": "LANSDOWNE BOR 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 06",
+          "normalized": "LANSDOWNE BOR 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 07",
+          "normalized": "LANSDOWNE BOR 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "LANSDOWNE BOR PRECINCT 08",
+          "normalized": "LANSDOWNE BOR 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MARCUS HOOK BOR PRECINCT 01",
+          "normalized": "MARCUS HOOK BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MARCUS HOOK BOR PRECINCT 02",
+          "normalized": "MARCUS HOOK BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MEDIA BOR PRECINCT EASTERN",
+          "normalized": "MEDIA BOR EASTERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MEDIA BOR PRECINCT NORTHERN",
+          "normalized": "MEDIA BOR NORTHERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MEDIA BOR PRECINCT SOUTHERN",
+          "normalized": "MEDIA BOR SOUTHERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MEDIA BOR PRECINCT WESTERN",
+          "normalized": "MEDIA BOR WESTERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 01 PRECINCT 01",
+          "normalized": "MIDDLETOWN DISTRICT 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 01 PRECINCT 02",
+          "normalized": "MIDDLETOWN DISTRICT 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 01 PRECINCT 03",
+          "normalized": "MIDDLETOWN DISTRICT 1 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 02 PRECINCT 01",
+          "normalized": "MIDDLETOWN DISTRICT 2 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 02 PRECINCT 02",
+          "normalized": "MIDDLETOWN DISTRICT 2 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 02 PRECINCT 03",
+          "normalized": "MIDDLETOWN DISTRICT 2 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 03 PRECINCT 01",
+          "normalized": "MIDDLETOWN DISTRICT 3 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 03 PRECINCT 02",
+          "normalized": "MIDDLETOWN DISTRICT 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 03 PRECINCT 03",
+          "normalized": "MIDDLETOWN DISTRICT 3 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 04 PRECINCT 01",
+          "normalized": "MIDDLETOWN DISTRICT 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 04 PRECINCT 02",
+          "normalized": "MIDDLETOWN DISTRICT 4 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MIDDLETOWN TWP DISTRICT 04 PRECINCT 03",
+          "normalized": "MIDDLETOWN DISTRICT 4 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MILLBOURNE BOR",
+          "normalized": "MILLBOURNE BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "MORTON BOR",
+          "normalized": "MORTON BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NORWOOD BOR PRECINCT 01",
+          "normalized": "NORWOOD BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NORWOOD BOR PRECINCT 02",
+          "normalized": "NORWOOD BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NORWOOD BOR PRECINCT 03",
+          "normalized": "NORWOOD BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NORWOOD BOR PRECINCT 04",
+          "normalized": "NORWOOD BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NORWOOD BOR PRECINCT 05",
+          "normalized": "NORWOOD BOR 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PARKSIDE BOR",
+          "normalized": "PARKSIDE BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PROSPECT PARK BOR PRECINCT 01",
+          "normalized": "PROSPECT PARK BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PROSPECT PARK BOR PRECINCT 02",
+          "normalized": "PROSPECT PARK BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PROSPECT PARK BOR PRECINCT 03",
+          "normalized": "PROSPECT PARK BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "PROSPECT PARK BOR PRECINCT 04",
+          "normalized": "PROSPECT PARK BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 01 PRECINCT 01",
+          "normalized": "NETHER PROVIDENCE WD 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 01 PRECINCT 02",
+          "normalized": "NETHER PROVIDENCE WD 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 04 PRECINCT 01",
+          "normalized": "NETHER PROVIDENCE WD 4 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 04 PRECINCT 02",
+          "normalized": "NETHER PROVIDENCE WD 4 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 06 PRECINCT 01",
+          "normalized": "NETHER PROVIDENCE WD 6 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 06 PRECINCT 02",
+          "normalized": "NETHER PROVIDENCE WD 6 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 07 PRECINCT 01",
+          "normalized": "NETHER PROVIDENCE WD 7 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "NETHER PROVIDENCE TWP WD 07 PRECINCT 02",
+          "normalized": "NETHER PROVIDENCE WD 7 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER PROVIDENCE TWP DISTRICT 01",
+          "normalized": "UPPER PROVIDENCE DISTRICT 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER PROVIDENCE TWP DISTRICT 02",
+          "normalized": "UPPER PROVIDENCE DISTRICT 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER PROVIDENCE TWP DISTRICT 03",
+          "normalized": "UPPER PROVIDENCE DISTRICT 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER PROVIDENCE TWP DISTRICT 04",
+          "normalized": "UPPER PROVIDENCE DISTRICT 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPPER PROVIDENCE TWP DISTRICT 05",
+          "normalized": "UPPER PROVIDENCE DISTRICT 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RADNOR TWP WD 03 PRECINCT 02",
+          "normalized": "RADNOR WD 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RADNOR TWP WD 06 PRECINCT 01",
+          "normalized": "RADNOR WD 6 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RADNOR TWP WD 07 PRECINCT 03",
+          "normalized": "RADNOR WD 7 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RIDLEY PARK BOR PRECINCT 01",
+          "normalized": "RIDLEY PARK BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RIDLEY PARK BOR PRECINCT 02",
+          "normalized": "RIDLEY PARK BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RIDLEY PARK BOR PRECINCT 03",
+          "normalized": "RIDLEY PARK BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RIDLEY PARK BOR PRECINCT 04",
+          "normalized": "RIDLEY PARK BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "ROSE VALLEY BOR",
+          "normalized": "ROSE VALLEY BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "RUTLEDGE BOR",
+          "normalized": "RUTLEDGE BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SHARON HILL BOR PRECINCT 01",
+          "normalized": "SHARON HILL BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SHARON HILL BOR PRECINCT 02",
+          "normalized": "SHARON HILL BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SHARON HILL BOR PRECINCT 03",
+          "normalized": "SHARON HILL BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SPRINGFIELD TWP WD 03 PRECINCT 02",
+          "normalized": "SPRINGFIELD WD 3 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SWARTHMORE BOR PRECINCT EASTERN",
+          "normalized": "SWARTHMORE BOR EASTERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SWARTHMORE BOR PRECINCT NORTHERN",
+          "normalized": "SWARTHMORE BOR NORTHERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "SWARTHMORE BOR PRECINCT WESTERN",
+          "normalized": "SWARTHMORE BOR WESTERN",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "THORNBURY TWP PRECINCT 01",
+          "normalized": "THORNBURY 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "THORNBURY TWP PRECINCT 02",
+          "normalized": "THORNBURY 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "THORNBURY TWP PRECINCT 03",
+          "normalized": "THORNBURY 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "THORNBURY TWP PRECINCT 04",
+          "normalized": "THORNBURY 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "THORNBURY TWP PRECINCT 05",
+          "normalized": "THORNBURY 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "TRAINER BOR",
+          "normalized": "TRAINER BOR",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPLAND BOR PRECINCT 01",
+          "normalized": "UPLAND BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "UPLAND BOR PRECINCT 02",
+          "normalized": "UPLAND BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 01",
+          "normalized": "YEADON BOR 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 02",
+          "normalized": "YEADON BOR 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 03",
+          "normalized": "YEADON BOR 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 04",
+          "normalized": "YEADON BOR 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 05",
+          "normalized": "YEADON BOR 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 06",
+          "normalized": "YEADON BOR 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 07",
+          "normalized": "YEADON BOR 7",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 08",
+          "normalized": "YEADON BOR 8",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "YEADON BOR PRECINCT 09",
+          "normalized": "YEADON BOR 9",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 01 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 1 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 01 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 1 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 01 PRECINCT 03",
+          "normalized": "CHESTER CITY WD 1 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 01 PRECINCT 04",
+          "normalized": "CHESTER CITY WD 1 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 01 PRECINCT 05",
+          "normalized": "CHESTER CITY WD 1 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 01 PRECINCT 06",
+          "normalized": "CHESTER CITY WD 1 6",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 02 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 2 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 02 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 2 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 02 PRECINCT 03",
+          "normalized": "CHESTER CITY WD 2 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 02 PRECINCT 04",
+          "normalized": "CHESTER CITY WD 2 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 03",
+          "normalized": "CHESTER CITY WD 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 04",
+          "normalized": "CHESTER CITY WD 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 05",
+          "normalized": "CHESTER CITY WD 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 06 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 6 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 06 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 6 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 07 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 7 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 07 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 7 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 08 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 8 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 08 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 8 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 09 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 9 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 09 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 9 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 09 PRECINCT 03",
+          "normalized": "CHESTER CITY WD 9 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 10 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 10 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 10 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 10 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 11 PRECINCT 01",
+          "normalized": "CHESTER CITY WD 11 1",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 11 PRECINCT 02",
+          "normalized": "CHESTER CITY WD 11 2",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 11 PRECINCT 03",
+          "normalized": "CHESTER CITY WD 11 3",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 11 PRECINCT 04",
+          "normalized": "CHESTER CITY WD 11 4",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 11 PRECINCT 05",
+          "normalized": "CHESTER CITY WD 11 5",
+          "candidate_geometry": []
+        },
+        {
+          "source_precinct": "CHESTER CITY WD 11 PRECINCT 06",
+          "normalized": "CHESTER CITY WD 11 6",
+          "candidate_geometry": []
+        }
+      ],
+      "votes_by_party": {
+        "DEM": 171146,
+        "REP": 62439,
+        "LIB": 2125
+      },
+      "source_status": "county_clarity_export_state_county_total_reconciled"
     },
     "PIKE": {
       "precincts": 17,
@@ -5987,7 +7150,6 @@
     "CARBON",
     "CLARION",
     "COLUMBIA",
-    "DELAWARE",
     "FOREST",
     "FULTON",
     "LACKAWANNA",
