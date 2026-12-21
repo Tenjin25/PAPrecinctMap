@@ -10551,8 +10551,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-21-district-races-v7';
-    const APP_BUILD_ID = '2026-12-21-district-races-v7';
+    const DATA_CACHE_BUSTER = '2026-12-21-senate-flips-v8';
+    const APP_BUILD_ID = '2026-12-21-senate-flips-v8';
 
     function ensurePageCacheBuster() {
       return false;
@@ -34003,6 +34003,19 @@ document.addEventListener('DOMContentLoaded', function() {
         if (results && Object.keys(results).length) return { year: modeledDef.baseYear, node };
         return null;
       }
+      // Senate seats have four-year terms. The intervening election is for the
+      // other half of the chamber, so compare each seat with its own last race.
+      // This map starts with 2022 lines; older Senate races are not comparable.
+      if (scope === 'state_senate' && contestType === 'state_senate' && y >= 2022) {
+        const priorYear = y - 4;
+        if (priorYear >= 2022) {
+          const node = await tryLoadDistrictSliceStrict(scope, contestType, priorYear, linesYear);
+          return node?.general?.results && Object.keys(node.general.results).length
+            ? { year: priorYear, node }
+            : null;
+        }
+        return null;
+      }
       const candidates = getPriorContestYearsFromAvailableYears(
         contestType,
         y,
@@ -35444,12 +35457,15 @@ document.addEventListener('DOMContentLoaded', function() {
             currentVizMode = 'margins';
             setVizModeUI('margins');
             renderLegendForVizMode('margins');
-          } else if (mode === 'flips' && !prevYear) {
+          } else if (mode === 'flips' && !prevYear && districtScope !== 'state_senate') {
             setStatus(`Flip mode needs a prior year for ${formatContestName(contestType, year)} in ${districtScope}. Falling back to Margins.`);
             mode = 'margins';
             currentVizMode = 'margins';
             setVizModeUI('margins');
             renderLegendForVizMode('margins');
+          } else if (mode === 'flips' && !prevYear && districtScope === 'state_senate') {
+            setStatus('No earlier State Senate election on these district lines; seats have no comparable flip result.');
+            renderLegendForVizMode('flips');
           } else if (mode === 'shift' && prevYear) {
             renderLegendForVizMode('shift', { fromYear: prevYear, toYear: Number(year) });
           } else if (mode === 'flips') {
