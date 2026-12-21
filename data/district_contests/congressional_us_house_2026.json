@@ -1,0 +1,207 @@
+{
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "year": 2026,
+  "meta": {
+    "districts_observed": 17,
+    "districts_expected": 17,
+    "coverage_percent": 100.0,
+    "status": "official",
+    "source": "Pennsylvania Department of State county district returns",
+    "source_url": "https://www.electionreturns.pa.gov/api/ElectionReturn/GetCountyData",
+    "retrieved_at": "2026-12-21T21:40:59.270663+00:00",
+    "vote_note": "State API named-candidate totals; write-ins are not consistently reported in county data",
+    "county_controls_file": "../source_reports/2026_general/pa_official_district_race_county_controls.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 189926,
+        "rep_votes": 169255,
+        "other_votes": 0,
+        "total_votes": 359181,
+        "dem_candidate": "Bob Harvie",
+        "rep_candidate": "Brian Fitzpatrick",
+        "winner": "D",
+        "margin": 20671,
+        "margin_pct": 5.755037153969726
+      },
+      "2": {
+        "dem_votes": 150784,
+        "rep_votes": 35663,
+        "other_votes": 0,
+        "total_votes": 186447,
+        "dem_candidate": "Brendan F Boyle",
+        "rep_candidate": "Jessica Arriaga",
+        "winner": "D",
+        "margin": 115121,
+        "margin_pct": 61.74462447773362
+      },
+      "3": {
+        "dem_votes": 258437,
+        "rep_votes": 0,
+        "other_votes": 17628,
+        "total_votes": 276065,
+        "dem_candidate": "Chris Rabb",
+        "rep_candidate": "",
+        "winner": "D",
+        "margin": 258437,
+        "margin_pct": 93.61454729864343
+      },
+      "4": {
+        "dem_votes": 234271,
+        "rep_votes": 114012,
+        "other_votes": 0,
+        "total_votes": 348283,
+        "dem_candidate": "Madeleine Dean",
+        "rep_candidate": "Aurora Stuski",
+        "winner": "D",
+        "margin": 120259,
+        "margin_pct": 34.52910420548807
+      },
+      "5": {
+        "dem_votes": 215985,
+        "rep_votes": 83075,
+        "other_votes": 0,
+        "total_votes": 299060,
+        "dem_candidate": "Mary Gay Scanlon",
+        "rep_candidate": "Nick Manganaro",
+        "winner": "D",
+        "margin": 132910,
+        "margin_pct": 44.44258677188524
+      },
+      "6": {
+        "dem_votes": 201244,
+        "rep_votes": 110843,
+        "other_votes": 0,
+        "total_votes": 312087,
+        "dem_candidate": "Chrissy Houlahan",
+        "rep_candidate": "Marty Young",
+        "winner": "D",
+        "margin": 90401,
+        "margin_pct": 28.966602261548864
+      },
+      "7": {
+        "dem_votes": 166667,
+        "rep_votes": 129432,
+        "other_votes": 0,
+        "total_votes": 296099,
+        "dem_candidate": "Bob Brooks",
+        "rep_candidate": "Ryan Mackenzie",
+        "winner": "D",
+        "margin": 37235,
+        "margin_pct": 12.57518600197907
+      },
+      "8": {
+        "dem_votes": 154060,
+        "rep_votes": 128739,
+        "other_votes": 0,
+        "total_votes": 282799,
+        "dem_candidate": "Paige Cognetti",
+        "rep_candidate": "Rob Bresnahan Jr",
+        "winner": "D",
+        "margin": 25321,
+        "margin_pct": 8.953709171531724
+      },
+      "9": {
+        "dem_votes": 104078,
+        "rep_votes": 165916,
+        "other_votes": 0,
+        "total_votes": 269994,
+        "dem_candidate": "Rachel Wallace",
+        "rep_candidate": "Dan Meuser",
+        "winner": "R",
+        "margin": 61838,
+        "margin_pct": 22.903471929005832
+      },
+      "10": {
+        "dem_votes": 175175,
+        "rep_votes": 142253,
+        "other_votes": 0,
+        "total_votes": 317428,
+        "dem_candidate": "Janelle Stelson",
+        "rep_candidate": "Scott Perry",
+        "winner": "D",
+        "margin": 32922,
+        "margin_pct": 10.371485817256197
+      },
+      "11": {
+        "dem_votes": 135225,
+        "rep_votes": 167894,
+        "other_votes": 0,
+        "total_votes": 303119,
+        "dem_candidate": "Nancy Mannion",
+        "rep_candidate": "Lloyd K Smucker",
+        "winner": "R",
+        "margin": 32669,
+        "margin_pct": 10.77761539197477
+      },
+      "12": {
+        "dem_votes": 197115,
+        "rep_votes": 102980,
+        "other_votes": 0,
+        "total_votes": 300095,
+        "dem_candidate": "Summer Lee",
+        "rep_candidate": "James Hayes",
+        "winner": "D",
+        "margin": 94135,
+        "margin_pct": 31.368400006664555
+      },
+      "13": {
+        "dem_votes": 91726,
+        "rep_votes": 189920,
+        "other_votes": 0,
+        "total_votes": 281646,
+        "dem_candidate": "Beth Farnham",
+        "rep_candidate": "John Joyce",
+        "winner": "R",
+        "margin": 98194,
+        "margin_pct": 34.86433324101887
+      },
+      "14": {
+        "dem_votes": 118167,
+        "rep_votes": 159503,
+        "other_votes": 0,
+        "total_votes": 277670,
+        "dem_candidate": "Alan Bradstock",
+        "rep_candidate": "Guy Reschenthaler",
+        "winner": "R",
+        "margin": 41336,
+        "margin_pct": 14.886736053588793
+      },
+      "15": {
+        "dem_votes": 97263,
+        "rep_votes": 171287,
+        "other_votes": 0,
+        "total_votes": 268550,
+        "dem_candidate": "Ray Bilger",
+        "rep_candidate": "Glenn Gt Thompson",
+        "winner": "R",
+        "margin": 74024,
+        "margin_pct": 27.564326940979335
+      },
+      "16": {
+        "dem_votes": 132690,
+        "rep_votes": 154693,
+        "other_votes": 0,
+        "total_votes": 287383,
+        "dem_candidate": "Justin Wagner",
+        "rep_candidate": "Mike Kelly",
+        "winner": "R",
+        "margin": 22003,
+        "margin_pct": 7.656333186027009
+      },
+      "17": {
+        "dem_votes": 209838,
+        "rep_votes": 123420,
+        "other_votes": 0,
+        "total_votes": 333258,
+        "dem_candidate": "Chris Deluzio",
+        "rep_candidate": "Tony Guy",
+        "winner": "D",
+        "margin": 86418,
+        "margin_pct": 25.93126046486506
+      }
+    }
+  }
+}
