@@ -19,6 +19,7 @@
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
     "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
+    "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -2543,6 +2544,17 @@
         "DEM": 11749,
         "REP": 16125,
         "LIB": 526
+      },
+      "source_status": "county_marked_official"
+    },
+    "WAYNE": {
+      "precincts": 35,
+      "matched_precincts": 35,
+      "unmatched_precincts": [],
+      "votes_by_party": {
+        "DEM": 8975,
+        "REP": 12201,
+        "LIB": 343
       },
       "source_status": "county_marked_official"
     },
@@ -7391,7 +7403,6 @@
     "MCKEAN",
     "SULLIVAN",
     "UNION",
-    "WAYNE",
     "WYOMING"
   ]
 }

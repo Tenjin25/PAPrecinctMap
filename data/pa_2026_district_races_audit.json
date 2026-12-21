@@ -18,6 +18,7 @@
     "LUZERNE": "https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/detailtxt.zip",
     "LACKAWANNA": "https://www.lackawannacounty.org/Document_center/Department/Elections/G26.PCT.CERT.pdf?t=202611230945520",
     "NORTHUMBERLAND": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_1103_official/precinct.pdf",
+    "WAYNE": "https://www.waynecountypa.gov/DocumentCenter/View/8661/Statement-of-Votes-Cast-by-Precincts-for-NOVEMBER_3_2026_GENERALELECTION_bdfx-35",
     "DELAWARE": "https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/detailtxt.zip",
     "PIKE": "https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/detailtxt.zip",
     "SCHUYLKILL": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
@@ -762,6 +763,39 @@
           "DEM": 5265,
           "REP": 10181,
           "WRI": 20
+        }
+      },
+      "source_status": "county_marked_official"
+    },
+    "WAYNE": {
+      "precincts_with_district_races": 35,
+      "matched_precincts": 35,
+      "rows": 315,
+      "contests": {
+        "U.S. House 8": {
+          "DEM": 8213,
+          "REP": 13362,
+          "WRI": 38
+        },
+        "State Senate 20": {
+          "DEM": 3186,
+          "REP": 7106,
+          "WRI": 14
+        },
+        "State House 111": {
+          "DEM": 3208,
+          "REP": 7682,
+          "WRI": 18
+        },
+        "State Senate 40": {
+          "DEM": 4158,
+          "REP": 7039,
+          "WRI": 19
+        },
+        "State House 139": {
+          "DEM": 3489,
+          "REP": 7114,
+          "WRI": 25
         }
       },
       "source_status": "county_marked_official"
