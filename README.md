@@ -77,8 +77,8 @@ The app is Pages-aware and auto-detects this project base path at runtime so dat
 
 Based on the current manifests in this repository:
 
-- Statewide contest years: `2000` to `2024`
-- District-scope years: `2000` to `2024`
+- Statewide contest years: `2000` to `2026`
+- District-scope years: `2000` to `2026`
 - Statewide contest types currently present:
   - `president`
   - `governor`
@@ -89,14 +89,14 @@ Based on the current manifests in this repository:
 
 Election-cycle rules reflected in the manifests and build pipeline:
 
-- Governor: midterm years only (`2002`, `2006`, `2010`, `2014`, `2018`, `2022`).
+- Governor: midterm years only (`2002`, `2006`, `2010`, `2014`, `2018`, `2022`, `2026`).
 - Attorney General, Auditor General, and State Treasurer: presidential years only (`2000`, `2004`, `2008`, `2012`, `2016`, `2020`, `2024`).
 - Secretary of the Commonwealth: omitted because it is appointed, not elected.
 - Pennsylvania had no U.S. Senate general election in `2008`.
 - Actual district race slices currently present:
-  - `us_house`: `2022`, `2024`
-  - `state_house`: `2022`, `2024`
-  - `state_senate`: `2022`, `2024`
+  - `us_house`: `2022`, `2024`, `2026`
+  - `state_house`: `2022`, `2024`, `2026`
+  - `state_senate`: `2022`, `2024`, `2026` (even-numbered districts only)
 
 Note: district views can include both actual district races and statewide contests reallocated to current district lines, depending on contest type/year coverage.
 
@@ -146,13 +146,14 @@ Note: district views can include both actual district races and statewide contes
   - block assignment file (`BlockAssign_ST42_PA.zip`)
 - `allocate_votes_by_block_counts(...)` allocates each precinct row across districts proportional to block counts, then resolves rounding via largest remainder.
 - Result: districtized statewide slices that are comparable on current lines.
+- The 2026 governor district slices use the audited allocation in `Scripts/estimate_pa_2026_district_blocks.py`. Three split areas are calibrated to the user-provided State Navigate district totals in `data/source_reports/2026_general/state_navigate_governor_district_controls.csv`: Bradford House 68/110, Montgomery House 151/153, and Centre Senate 25/35. The CSV supplies district totals, not precinct returns, so these split allocations remain labeled as estimates. All district totals conserve the statewide vote by party.
 
 ### 5. Actual District Races vs Reallocated Statewide Contests
 
 - Actual district races are kept when directly available:
-  - `us_house` (2022, 2024)
-  - `state_house` (2022, 2024)
-  - `state_senate` (2022, 2024)
+  - `us_house` (2022, 2024, 2026)
+  - `state_house` (2022, 2024, 2026)
+  - `state_senate` (2022, 2024, 2026; even-numbered districts in 2026)
 - Other district-view contest displays are reallocated statewide results.
 - District coverage metadata is emitted per slice (`districts_observed`, `districts_expected`, `coverage_percent`, `source`).
 

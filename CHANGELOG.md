@@ -1,5 +1,11 @@
 # Change history
 
+## 2026-12-23
+
+- Calibrated the 2026 governor allocations for Bradford House 68/110, Montgomery House 151/153, and Centre Senate 25/35 to user-provided State Navigate district totals.
+- Preserved the split allocations as estimates, recorded the six district controls and their source in the audit, and verified that all 203 House and 50 Senate governor totals match the CSV while statewide votes remain conserved.
+- Refreshed the app build and data cache tokens for the corrected district results.
+
 ## 2026-10-06
 
 - Unlock the contest selector as soon as its manifest is ready instead of waiting for optional district geometry and demographic files.
