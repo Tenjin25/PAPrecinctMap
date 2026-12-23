@@ -23,19 +23,25 @@ def main():
         payload["meta"]["allocation_audit"]["detail_file"] = (
             "../district_aggregation_work/2026/governor_block_estimate_audit.json"
         )
+        if "district_calibration_source" in payload["meta"]["allocation_audit"]:
+            payload["meta"]["allocation_audit"]["district_calibration_source"] = (
+                "../source_reports/2026_general/state_navigate_governor_district_controls.csv"
+            )
         (TARGET / filename).write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-        manifest["files"] = [
-            row for row in manifest["files"]
-            if not (row["scope"] == scope and row["contest_type"] == "governor" and row["year"] == 2026)
-        ]
-        manifest["files"].append({
+        entry = {
             "scope": scope,
             "contest_type": "governor",
             "year": 2026,
             "file": filename,
             "districts": count,
             "rows": count,
-        })
+        }
+        matches = [index for index, row in enumerate(manifest["files"])
+                   if row["scope"] == scope and row["contest_type"] == "governor"
+                   and row["year"] == 2026]
+        if len(matches) != 1:
+            raise ValueError(f"{scope}: expected one manifest entry, got {len(matches)}")
+        manifest["files"][matches[0]] = entry
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
 

@@ -1,7 +1,8 @@
 {
   "status": "estimated_not_certified_district_totals",
-  "weight_source": "2020 Census block voting-age population, Montgomery County split precinct registered voters, and 2026 congressional race turnout",
+  "weight_source": "2020 Census block voting-age population, Montgomery County split precinct registered voters, 2026 congressional race turnout, and user-provided State Navigate district controls for three split areas",
   "exact_source": "governor_allocation_audit.json",
+  "district_calibration_source": "../source_reports/2026_general/state_navigate_governor_district_controls.csv",
   "districts": [
     {
       "scope": "congressional",
@@ -847,11 +848,11 @@
       "scope": "state_house",
       "district": "68",
       "votes": {
-        "DEM": 7268,
-        "LIB": 380,
-        "REP": 15025
+        "DEM": 6935,
+        "LIB": 381,
+        "REP": 15336
       },
-      "total_votes": 22673
+      "total_votes": 22652
     },
     {
       "scope": "state_house",
@@ -1267,11 +1268,11 @@
       "scope": "state_house",
       "district": "110",
       "votes": {
-        "DEM": 8793,
-        "LIB": 384,
-        "REP": 14323
+        "DEM": 9126,
+        "LIB": 383,
+        "REP": 14012
       },
-      "total_votes": 23500
+      "total_votes": 23521
     },
     {
       "scope": "state_house",
@@ -1677,11 +1678,11 @@
       "scope": "state_house",
       "district": "151",
       "votes": {
-        "DEM": 23808,
-        "LIB": 281,
-        "REP": 8416
+        "DEM": 23805,
+        "LIB": 280,
+        "REP": 8408
       },
-      "total_votes": 32505
+      "total_votes": 32493
     },
     {
       "scope": "state_house",
@@ -1697,11 +1698,11 @@
       "scope": "state_house",
       "district": "153",
       "votes": {
-        "DEM": 24551,
-        "LIB": 265,
-        "REP": 6797
+        "DEM": 24554,
+        "LIB": 266,
+        "REP": 6805
       },
-      "total_votes": 31613
+      "total_votes": 31625
     },
     {
       "scope": "state_house",
@@ -2447,11 +2448,11 @@
       "scope": "state_senate",
       "district": "25",
       "votes": {
-        "DEM": 41086,
+        "DEM": 41087,
         "LIB": 1514,
         "REP": 49489
       },
-      "total_votes": 92089
+      "total_votes": 92090
     },
     {
       "scope": "state_senate",
@@ -2547,11 +2548,11 @@
       "scope": "state_senate",
       "district": "35",
       "votes": {
-        "DEM": 42160,
+        "DEM": 42159,
         "LIB": 1518,
         "REP": 50957
       },
-      "total_votes": 94635
+      "total_votes": 94634
     },
     {
       "scope": "state_senate",
@@ -2792,8 +2793,8 @@
       "precinct": "CENTRE - 027150",
       "district": "35",
       "party": "DEM",
-      "votes": 1,
-      "method": "2020_block_vap_estimate"
+      "votes": 0,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_senate",
@@ -2801,8 +2802,8 @@
       "precinct": "CENTRE - 027150",
       "district": "25",
       "party": "DEM",
-      "votes": 423,
-      "method": "2020_block_vap_estimate"
+      "votes": 424,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_senate",
@@ -2811,7 +2812,7 @@
       "district": "35",
       "party": "REP",
       "votes": 0,
-      "method": "2020_block_vap_estimate"
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_senate",
@@ -2820,7 +2821,7 @@
       "district": "25",
       "party": "REP",
       "votes": 93,
-      "method": "2020_block_vap_estimate"
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_senate",
@@ -2829,7 +2830,7 @@
       "district": "35",
       "party": "LIB",
       "votes": 0,
-      "method": "2020_block_vap_estimate"
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_senate",
@@ -2838,7 +2839,7 @@
       "district": "25",
       "party": "LIB",
       "votes": 4,
-      "method": "2020_block_vap_estimate"
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_senate",
@@ -3737,8 +3738,8 @@
       "precinct": "MONTGOMERY - 0913060",
       "district": "153",
       "party": "DEM",
-      "votes": 192,
-      "method": "county_registered_voter_estimate"
+      "votes": 195,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3746,8 +3747,8 @@
       "precinct": "MONTGOMERY - 0913060",
       "district": "151",
       "party": "DEM",
-      "votes": 357,
-      "method": "county_registered_voter_estimate"
+      "votes": 354,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3755,8 +3756,8 @@
       "precinct": "MONTGOMERY - 0913060",
       "district": "153",
       "party": "REP",
-      "votes": 53,
-      "method": "county_registered_voter_estimate"
+      "votes": 61,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3764,8 +3765,8 @@
       "precinct": "MONTGOMERY - 0913060",
       "district": "151",
       "party": "REP",
-      "votes": 99,
-      "method": "county_registered_voter_estimate"
+      "votes": 91,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3773,8 +3774,8 @@
       "precinct": "MONTGOMERY - 0913060",
       "district": "153",
       "party": "LIB",
-      "votes": 2,
-      "method": "county_registered_voter_estimate"
+      "votes": 3,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3782,8 +3783,8 @@
       "precinct": "MONTGOMERY - 0913060",
       "district": "151",
       "party": "LIB",
-      "votes": 4,
-      "method": "county_registered_voter_estimate"
+      "votes": 3,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3791,8 +3792,8 @@
       "precinct": "",
       "district": "110",
       "party": "DEM",
-      "votes": 4386,
-      "method": "2020_county_block_vap_estimate"
+      "votes": 4719,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3800,8 +3801,8 @@
       "precinct": "",
       "district": "68",
       "party": "DEM",
-      "votes": 2664,
-      "method": "2020_county_block_vap_estimate"
+      "votes": 2331,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3809,8 +3810,8 @@
       "precinct": "",
       "district": "110",
       "party": "REP",
-      "votes": 8494,
-      "method": "2020_county_block_vap_estimate"
+      "votes": 8183,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3818,8 +3819,8 @@
       "precinct": "",
       "district": "68",
       "party": "REP",
-      "votes": 5158,
-      "method": "2020_county_block_vap_estimate"
+      "votes": 5469,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3827,8 +3828,8 @@
       "precinct": "",
       "district": "110",
       "party": "LIB",
-      "votes": 180,
-      "method": "2020_county_block_vap_estimate"
+      "votes": 179,
+      "method": "state_navigate_district_control_calibrated_estimate"
     },
     {
       "scope": "state_house",
@@ -3836,8 +3837,8 @@
       "precinct": "",
       "district": "68",
       "party": "LIB",
-      "votes": 109,
-      "method": "2020_county_block_vap_estimate"
+      "votes": 110,
+      "method": "state_navigate_district_control_calibrated_estimate"
     }
   ],
   "still_unresolved": {},

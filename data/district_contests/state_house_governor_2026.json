@@ -16,7 +16,8 @@
       "unallocated_votes": 0,
       "unallocated_votes_by_party": {},
       "estimated_vote_contributions": 21698,
-      "detail_file": "../district_aggregation_work/2026/governor_block_estimate_audit.json"
+      "detail_file": "../district_aggregation_work/2026/governor_block_estimate_audit.json",
+      "district_calibration_source": "../source_reports/2026_general/state_navigate_governor_district_controls.csv"
     }
   },
   "general": {
@@ -759,15 +760,15 @@
         "margin_pct": 34.84759095378565
       },
       "68": {
-        "dem_votes": 7268,
-        "rep_votes": 15025,
-        "other_votes": 380,
-        "total_votes": 22673,
+        "dem_votes": 6935,
+        "rep_votes": 15336,
+        "other_votes": 381,
+        "total_votes": 22652,
         "dem_candidate": "Josh Shapiro",
         "rep_candidate": "Stacy Garrity",
         "winner": "R",
-        "margin": 7757.0,
-        "margin_pct": 34.21249944868346
+        "margin": 8401.0,
+        "margin_pct": 37.08723291541586
       },
       "69": {
         "dem_votes": 7374,
@@ -1221,15 +1222,15 @@
         "margin_pct": 6.227512992493226
       },
       "110": {
-        "dem_votes": 8793,
-        "rep_votes": 14323,
-        "other_votes": 384,
-        "total_votes": 23500,
+        "dem_votes": 9126,
+        "rep_votes": 14012,
+        "other_votes": 383,
+        "total_votes": 23521,
         "dem_candidate": "Josh Shapiro",
         "rep_candidate": "Stacy Garrity",
         "winner": "R",
-        "margin": 5530.0,
-        "margin_pct": 23.53191489361702
+        "margin": 4886.0,
+        "margin_pct": 20.772926321159815
       },
       "111": {
         "dem_votes": 10115,
@@ -1672,15 +1673,15 @@
         "margin_pct": 39.341887417218544
       },
       "151": {
-        "dem_votes": 23808,
-        "rep_votes": 8416,
-        "other_votes": 281,
-        "total_votes": 32505,
+        "dem_votes": 23805,
+        "rep_votes": 8408,
+        "other_votes": 280,
+        "total_votes": 32493,
         "dem_candidate": "Josh Shapiro",
         "rep_candidate": "Stacy Garrity",
         "winner": "D",
-        "margin": 15392.0,
-        "margin_pct": 47.35271496692817
+        "margin": 15397.0,
+        "margin_pct": 47.38559074262149
       },
       "152": {
         "dem_votes": 19180,
@@ -1694,15 +1695,15 @@
         "margin_pct": 43.99806028051328
       },
       "153": {
-        "dem_votes": 24551,
-        "rep_votes": 6797,
-        "other_votes": 265,
-        "total_votes": 31613,
+        "dem_votes": 24554,
+        "rep_votes": 6805,
+        "other_votes": 266,
+        "total_votes": 31625,
         "dem_candidate": "Josh Shapiro",
         "rep_candidate": "Stacy Garrity",
         "winner": "D",
-        "margin": 17754.0,
-        "margin_pct": 56.160440325182684
+        "margin": 17749.0,
+        "margin_pct": 56.123320158102764
       },
       "154": {
         "dem_votes": 28024,

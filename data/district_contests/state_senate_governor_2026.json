@@ -16,7 +16,8 @@
       "unallocated_votes": 0,
       "unallocated_votes_by_party": {},
       "estimated_vote_contributions": 10008,
-      "detail_file": "../district_aggregation_work/2026/governor_block_estimate_audit.json"
+      "detail_file": "../district_aggregation_work/2026/governor_block_estimate_audit.json",
+      "district_calibration_source": "../source_reports/2026_general/state_navigate_governor_district_controls.csv"
     }
   },
   "general": {
@@ -286,15 +287,15 @@
         "margin_pct": 21.412573304382022
       },
       "25": {
-        "dem_votes": 41086,
+        "dem_votes": 41087,
         "rep_votes": 49489,
         "other_votes": 1514,
-        "total_votes": 92089,
+        "total_votes": 92090,
         "dem_candidate": "Josh Shapiro",
         "rep_candidate": "Stacy Garrity",
         "winner": "R",
-        "margin": 8403.0,
-        "margin_pct": 9.124868333894383
+        "margin": 8402.0,
+        "margin_pct": 9.123683353241395
       },
       "26": {
         "dem_votes": 73871,
@@ -396,15 +397,15 @@
         "margin_pct": 1.8889888353881157
       },
       "35": {
-        "dem_votes": 42160,
+        "dem_votes": 42159,
         "rep_votes": 50957,
         "other_votes": 1518,
-        "total_votes": 94635,
+        "total_votes": 94634,
         "dem_candidate": "Josh Shapiro",
         "rep_candidate": "Stacy Garrity",
         "winner": "R",
-        "margin": 8797.0,
-        "margin_pct": 9.295715115971891
+        "margin": 8798.0,
+        "margin_pct": 9.296870046706259
       },
       "36": {
         "dem_votes": 62525,

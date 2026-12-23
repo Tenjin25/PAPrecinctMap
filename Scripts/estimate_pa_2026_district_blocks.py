@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Estimate unresolved 2026 governor district votes using 2020 block VAP."""
+"""Estimate unresolved 2026 governor district votes and calibrate split areas."""
 
 from __future__ import annotations
 
@@ -20,6 +20,14 @@ MONTGOMERY_SPLIT_IDS = {
     ("congressional", "MONTGOMERY - UNMATCHED Horsham 4-1"): "360401",
     ("state_house", "MONTGOMERY - 0913060"): "540201",  # Upper Dublin 2-1
 }
+DISTRICT_CONTROLS = DATA / "source_reports/2026_general/state_navigate_governor_district_controls.csv"
+# The user-provided State Navigate CSV supplies district totals, not precinct returns.
+# Each pair below changes only the estimate for the named split county/precinct.
+CALIBRATION_GROUPS = (
+    ("state_house", ("68", "110"), "BRADFORD", ""),
+    ("state_house", ("151", "153"), "MONTGOMERY", "MONTGOMERY - 0913060"),
+    ("state_senate", ("25", "35"), "CENTRE", "CENTRE - 027150"),
+)
 
 
 def csv_rows(path: Path):
@@ -37,6 +45,45 @@ def allocations(votes: int, weights: dict[str, int]) -> dict[str, int]:
         base[district] += 1
     assert sum(base.values()) == votes
     return base
+
+
+def calibrate_estimates(estimate, estimated_rows):
+    controls = {}
+    for row in csv_rows(DISTRICT_CONTROLS):
+        dem = int(row["dem_votes"])
+        rep = int(row["rep_votes"])
+        total = int(row["total_votes"])
+        if min(dem, rep, total - dem - rep) < 0:
+            raise ValueError(f"Invalid district control: {row}")
+        key = (row["scope"], row["district"])
+        if key in controls:
+            raise ValueError(f"Duplicate district control: {key}")
+        controls[key] = {"DEM": dem, "REP": rep, "LIB": total - dem - rep}
+
+    used = set()
+    for scope, districts, county, precinct in CALIBRATION_GROUPS:
+        for party in ("DEM", "REP", "LIB"):
+            deltas = {
+                district: controls[(scope, district)][party] - estimate[(scope, district)][party]
+                for district in districts
+            }
+            if sum(deltas.values()) != 0:
+                raise ValueError(f"District controls do not conserve {scope} {party}: {deltas}")
+            for district, delta in deltas.items():
+                matches = [row for row in estimated_rows if row["scope"] == scope
+                           and row["district"] == district and row["party"] == party
+                           and row["county"] == county and row["precinct"] == precinct]
+                if len(matches) != 1 or matches[0]["votes"] + delta < 0:
+                    raise ValueError(f"Cannot calibrate {(scope, district, party)}: {matches}")
+                matches[0]["votes"] += delta
+                matches[0]["method"] = "state_navigate_district_control_calibrated_estimate"
+                estimate[(scope, district)][party] += delta
+        used.update((scope, district) for district in districts)
+    if used != set(controls):
+        raise ValueError(f"Unexpected district controls: {set(controls) - used}")
+    for key, votes in controls.items():
+        if dict(estimate[key]) != votes:
+            raise ValueError(f"District control mismatch: {key}")
 
 
 def main() -> None:
@@ -132,10 +179,13 @@ def main() -> None:
                                    "district": district, "party": party, "votes": votes,
                                    "method": "2020_county_block_vap_estimate"})
 
+    calibrate_estimates(estimate, estimated_rows)
+
     result = {
         "status": "estimated_not_certified_district_totals",
-        "weight_source": "2020 Census block voting-age population, Montgomery County split precinct registered voters, and 2026 congressional race turnout",
+        "weight_source": "2020 Census block voting-age population, Montgomery County split precinct registered voters, 2026 congressional race turnout, and user-provided State Navigate district controls for three split areas",
         "exact_source": "governor_allocation_audit.json",
+        "district_calibration_source": "../source_reports/2026_general/state_navigate_governor_district_controls.csv",
         "districts": [{"scope": scope, "district": district, "votes": dict(sorted(votes.items())),
                        "total_votes": sum(votes.values())}
                       for (scope, district), votes in sorted(estimate.items(), key=lambda item: (item[0][0], int(item[0][1])))],
@@ -199,6 +249,8 @@ def main() -> None:
                     "unallocated_votes_by_party": unassigned,
                     "estimated_vote_contributions": estimated_total,
                     "detail_file": "governor_block_estimate_audit.json",
+                    **({"district_calibration_source": "../../source_reports/2026_general/state_navigate_governor_district_controls.csv"}
+                       if scope != "congressional" else {}),
                 },
             },
             "general": {"results": formatted},
